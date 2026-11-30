@@ -9,7 +9,7 @@ from pydantic import BaseModel, StrictStr
 TypIdentifikatoru = Literal[
     "ico", "zuj", "nuts3", "lau1", "ruian_kraj", "ruian_okres", "qcode",
     "geonames", "momc", "kod_cobce", "psc", "mesta_obce", "kod_ku",
-    "csu_obec", "ruian_obec", "lau",
+    "csu_obec", "ruian_obec", "lau", "csu_kraj", "csu_okres",
 ]
 
 TYPY_KODU_OBCE = ("csu_obec", "ruian_obec", "lau")
@@ -21,6 +21,8 @@ FORMATY: Dict[str, Tuple[str, str]] = {
     "csu_obec": FORMAT_KODU_OBCE,
     "ruian_obec": FORMAT_KODU_OBCE,
     "lau": FORMAT_KODU_OBCE,
+    "csu_kraj": (r"3[0-9]{3}", "Kód kraje ČSÚ musí mít 4 číslice a začínat číslicí 3."),
+    "csu_okres": (r"4[0-9]{4}", "Kód okresu ČSÚ musí mít 5 číslic a začínat číslicí 4."),
     "kod_ku": (r"[0-9]{6}", "Kód katastrálního území musí obsahovat přesně 6 číslic; přijímají se i nuly na začátku."),
     "ico": (r"[0-9]{8}", "IČO musí obsahovat přesně 8 číslic včetně úvodních nul."),
     "zuj": (r"[0-9]{6}", "Kód ZÚJ musí obsahovat přesně 6 číslic."),
@@ -75,7 +77,7 @@ def normalizovat_zapis(typ: str, hodnota: str) -> Tuple[Optional[str], bool]:
         upravena = normalizovat_sestimisty_kod(vstup)
         if upravena != vstup:
             return upravena, False
-    if typ in ("kod_cobce", "mesta_obce", "ruian_kraj", "ruian_okres", "geonames"):
+    if typ in ("csu_kraj", "csu_okres", "kod_cobce", "mesta_obce", "ruian_kraj", "ruian_okres", "geonames"):
         upravena = vstup.lstrip("0")
         if re.fullmatch(vzor, upravena):
             return upravena, False

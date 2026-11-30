@@ -114,7 +114,7 @@ def overit_strom(
     skutecne = {(typ, typ_id): pocet for typ, typ_id, pocet in cursor.fetchall()}
     ocekavane = {}
     for typ, typy_id in (
-        ("KRAJ", ("NUTS3", "RUIAN_KRAJ")), ("OKRES", ("LAU1", "RUIAN_OKRES")),
+        ("KRAJ", ("NUTS3", "CSU_KRAJ", "RUIAN_KRAJ")), ("OKRES", ("LAU1", "CSU_OKRES", "RUIAN_OKRES")),
         ("OBEC", ("KOD_OBCE",)), ("MESTSKA_CAST", ("MOMC",)), ("CAST_OBCE", ("KOD_COBCE",)),
         ("KATASTRALNI_UZEMI", ("KOD_KU",)),
     ):
@@ -134,11 +134,11 @@ def sestavit_uzemni_zaklad(
     """Sestaví nové schéma; transakci a případný rollback řídí volající."""
     kraje = nacist_csv(slozka / "CIS0100_CS.csv",
         ["chodnota", "text", "cznuts", "kod_ruian"], ["chodnota", "cznuts", "kod_ruian"], extra_regio=True,
-        formaty_kodu={"chodnota": r"[0-9]{4}", "cznuts": r"CZ[0-9]{3}", "kod_ruian": r"[0-9]{1,3}"})
+        formaty_kodu={"chodnota": r"3[0-9]{3}", "cznuts": r"CZ[0-9]{3}", "kod_ruian": r"[0-9]{1,3}"})
     okresy = nacist_csv(slozka / "CIS0101_CS.csv",
         ["chodnota", "text", "cznuts", "okres_lau"],
         ["chodnota", "cznuts", "okres_lau", "kod_ruian"], extra_regio=True, nepovinne_hodnoty=["kod_ruian"],
-        formaty_kodu={"chodnota": r"[0-9]{5}", "cznuts": r"CZ[0-9]{3}[0-9A-Z]",
+        formaty_kodu={"chodnota": r"4[0-9]{4}", "cznuts": r"CZ[0-9]{3}[0-9A-Z]",
                       "okres_lau": r"CZ[0-9]{3}[0-9A-Z]", "kod_ruian": r"[0-9]{1,4}"})
     okresy_bez_ruian = [
         {"kod_csu": row["chodnota"], "nazev": row["text"], "lau1": row["okres_lau"]}
@@ -187,13 +187,14 @@ def sestavit_uzemni_zaklad(
     kraje_podle_nuts = {}
     for row in kraje:
         kraje_podle_nuts[row["cznuts"]] = vlozit_uzel(cursor, "KRAJ", row["text"], None,
-            [("NUTS3", row["cznuts"], 80), ("RUIAN_KRAJ", row["kod_ruian"], 80)])
+            [("NUTS3", row["cznuts"], 80), ("CSU_KRAJ", row["chodnota"], 80),
+             ("RUIAN_KRAJ", row["kod_ruian"], 80)])
     okresy_podle_kodu = {}
     for row in okresy:
         rodice = [uzel for nuts, uzel in kraje_podle_nuts.items() if row["cznuts"].startswith(nuts)]
         if len(rodice) != 1:
             raise ValueError(f"Okres {row['chodnota']} nemá právě jeden kraj podle cznuts {row['cznuts']}.")
-        identifikatory = [("LAU1", row["okres_lau"], 80)]
+        identifikatory = [("LAU1", row["okres_lau"], 80), ("CSU_OKRES", row["chodnota"], 80)]
         if row["kod_ruian"]:
             identifikatory.append(("RUIAN_OKRES", row["kod_ruian"], 80))
         okresy_podle_kodu[row["chodnota"]] = vlozit_uzel(cursor, "OKRES", row["text"], rodice[0], identifikatory)
