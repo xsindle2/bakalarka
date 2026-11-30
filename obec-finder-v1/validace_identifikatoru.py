@@ -14,7 +14,8 @@ TypIdentifikatoru = Literal[
 
 TYPY_KODU_OBCE = ("csu_obec", "ruian_obec", "lau")
 SESTIMISTNE_TYPY = (*TYPY_KODU_OBCE, "zuj", "momc", "kod_ku")
-FORMAT_KODU_OBCE = (r"[0-9]{6}", "Kód obce musí obsahovat přesně 6 číslic.")
+TYPY_S_KONTROLNI_CISLICI = ("ico", *SESTIMISTNE_TYPY, "kod_cobce", "csu_kraj", "csu_okres")
+FORMAT_KODU_OBCE = (r"5[0-9]{5}", "Kód obce musí mít 6 číslic a začínat číslicí 5.")
 
 # Pravidla přesného vstupního zápisu.
 FORMATY: Dict[str, Tuple[str, str]] = {
@@ -23,19 +24,20 @@ FORMATY: Dict[str, Tuple[str, str]] = {
     "lau": FORMAT_KODU_OBCE,
     "csu_kraj": (r"3[0-9]{3}", "Kód kraje ČSÚ musí mít 4 číslice a začínat číslicí 3."),
     "csu_okres": (r"4[0-9]{4}", "Kód okresu ČSÚ musí mít 5 číslic a začínat číslicí 4."),
-    "kod_ku": (r"[0-9]{6}", "Kód katastrálního území musí obsahovat přesně 6 číslic; přijímají se i nuly na začátku."),
+    "kod_ku": (r"[679][0-9]{5}", "Kód katastrálního území musí mít 6 číslic a začínat číslicí 6, 7 nebo 9."),
     "ico": (r"[0-9]{8}", "IČO musí obsahovat přesně 8 číslic včetně úvodních nul."),
-    "zuj": (r"[0-9]{6}", "Kód ZÚJ musí obsahovat přesně 6 číslic."),
+    "zuj": (r"5[0-9]{5}", "Kód ZÚJ musí mít 6 číslic a začínat číslicí 5."),
     "nuts3": (r"[Cc][Zz][0-9]{3}", "NUTS3 musí mít tvar CZ a 3 číslice."),
     "lau1": (r"[Cc][Zz][0-9]{3}[0-9A-Za-z]", "LAU1 musí mít tvar CZ, 3 číslice a číslici nebo písmeno."),
     "ruian_kraj": (r"[1-9][0-9]{0,2}", "Kód kraje v RÚIAN musí být kladné číslo s nejvýše 3 číslicemi po odstranění úvodních nul."),
     "ruian_okres": (r"[1-9][0-9]{0,3}", "Kód okresu v RÚIAN musí být kladné číslo s nejvýše 4 číslicemi po odstranění úvodních nul."),
     "qcode": (r"[Qq][1-9][0-9]*", "QCODE musí obsahovat Q a kladné celé číslo bez úvodních nul."),
     "geonames": (r"[1-9][0-9]*", "GEONAMES musí být kladné celé číslo bez úvodních nul; přijímají se i nuly na začátku."),
-    "momc": (r"[0-9]{6}", "MOMC musí obsahovat přesně 6 číslic; přijímají se i nuly na začátku."),
+    "momc": (r"5[0-9]{5}", "Kód MOMC musí mít 6 číslic a začínat číslicí 5."),
+    # Kratší zápis má v šestimístném tvaru na začátku nulu.
     "kod_cobce": (
-        r"[0-9]{6}|[1-9][0-9]{0,5}",
-        "Kód části obce musí být kladné číslo s nejvýše 6 číslicemi po odstranění úvodních nul.",
+        r"[0134][0-9]{5}|[1-9][0-9]{0,4}",
+        "Kód části obce musí být kladný a v šestimístném zápisu začínat číslicí 0, 1, 3 nebo 4.",
     ),
     "psc": (r"[0-9]{3}[ \u00a0\u202f]?[0-9]{2}", "PSČ musí mít tvar 123 45 nebo 12345."),
     "mesta_obce": (r"[1-9][0-9]*", "MESTA_OBCE musí být kladné celé číslo."),
@@ -50,11 +52,6 @@ class VysledekValidace(BaseModel):
     checksum_valid: Optional[bool] = None
     valid: bool
     errors: List[Dict[str, str]] = []
-
-
-def normalizovat_sestimisty_kod(hodnota: str) -> str:
-    """Z úplného šestimístného kódu odstraní nuly přidané před něj."""
-    return hodnota[-6:] if re.fullmatch(r"0+[0-9]{6}", hodnota) else hodnota
 
 
 def normalizovat_zapis(typ: str, hodnota: str) -> Tuple[Optional[str], bool]:
@@ -73,11 +70,10 @@ def normalizovat_zapis(typ: str, hodnota: str) -> Tuple[Optional[str], bool]:
 
     if typ == "ico" and re.fullmatch(r"[0-9]{1,7}|0+[0-9]{8}", vstup):
         return vstup[-8:].zfill(8), False
-    if typ in SESTIMISTNE_TYPY:
-        upravena = normalizovat_sestimisty_kod(vstup)
-        if upravena != vstup:
-            return upravena, False
-    if typ in ("csu_kraj", "csu_okres", "kod_cobce", "mesta_obce", "ruian_kraj", "ruian_okres", "geonames"):
+    if typ in (
+        *SESTIMISTNE_TYPY, "csu_kraj", "csu_okres", "kod_cobce",
+        "mesta_obce", "ruian_kraj", "ruian_okres", "geonames",
+    ):
         upravena = vstup.lstrip("0")
         if re.fullmatch(vzor, upravena):
             return upravena, False
@@ -112,7 +108,7 @@ def pripravit_presne_kandidaty(
 
 
 def overit_identifikator(typ: TypIdentifikatoru, hodnota: str) -> VysledekValidace:
-    """Ověří zápis, u IČO i kontrolní číslici; valid nevyjadřuje existenci."""
+    """Ověří zápis a případnou kontrolní číslici; valid nevyjadřuje existenci."""
     upravena, format_valid = normalizovat_zapis(typ, hodnota)
     accepted = upravena is not None
     vysledek = VysledekValidace(
@@ -124,12 +120,14 @@ def overit_identifikator(typ: TypIdentifikatoru, hodnota: str) -> VysledekValida
         vysledek.errors.append({"code": "invalid_format", "message": popis})
         return vysledek
 
-    if typ == "ico":
-        # Váhy 8 až 2 a modulo 11 odhalují překlep i u správné délky IČO
-        soucet = sum(int(cislice) * vaha for cislice, vaha in zip(upravena[:7], range(8, 1, -1)))
+    if typ in TYPY_S_KONTROLNI_CISLICI:
+        # Váhy MODULO 11-ADDO rostou zprava od 2. Úvodní nuly u části obce
+        # mají nulový příspěvek, takže je pro kontrolu nemusíme doplňovat.
+        soucet = sum(int(cislice) * vaha for vaha, cislice in enumerate(reversed(upravena[:-1]), 2))
         kontrolni_cislice = (11 - soucet % 11) % 10
         vysledek.checksum_valid = int(upravena[-1]) == kontrolni_cislice
         vysledek.valid = vysledek.checksum_valid
         if not vysledek.checksum_valid:
-            vysledek.errors.append({"code": "invalid_checksum", "message": "Kontrolní číslice IČO neodpovídá."})
+            oznaceni = "IČO" if typ == "ico" else "územního kódu"
+            vysledek.errors.append({"code": "invalid_checksum", "message": f"Kontrolní číslice {oznaceni} neodpovídá."})
     return vysledek

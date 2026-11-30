@@ -85,7 +85,7 @@ def validate_id(
     type: TypIdentifikatoru = Query(...),
     value: str = Query(...),
 ) -> VysledekValidace:
-    """Ověří formát vstupu a kontrolní číslici IČO.
+    """Ověří formát vstupu a kontrolní číslici u podporovaných typů.
 
     'format_valid' kontroluje přesný formát, 'accepted' povoluje i drobné úpravy.
     'valid' navíc zohledňuje kontrolní číslici.
