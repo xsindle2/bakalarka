@@ -178,8 +178,9 @@ def sestavit_uzemni_zaklad(
         );
         CREATE TABLE ids (
             pk SERIAL PRIMARY KEY,
-            location_pk INTEGER REFERENCES geo_locations(pk_id) ON DELETE CASCADE,
-            value VARCHAR(50) NOT NULL, type VARCHAR(20) NOT NULL
+            location_pk INTEGER NOT NULL REFERENCES geo_locations(pk_id) ON DELETE CASCADE,
+            value VARCHAR(50) NOT NULL, type VARCHAR(20) NOT NULL,
+            UNIQUE (location_pk, type, value)
         );
     """)
 
