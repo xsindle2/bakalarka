@@ -7,24 +7,36 @@ from pydantic import BaseModel, StrictStr
 
 
 TypIdentifikatoru = Literal[
-    "ico", "zuj", "lau2", "nuts3", "lau1", "ruian", "qcode",
+    "ico", "zuj", "nuts3", "lau1", "ruian_kraj", "ruian_okres", "qcode",
     "geonames", "momc", "kod_cobce", "psc", "mesta_obce", "kod_ku",
+    "csu_obec", "ruian_obec", "lau",
 ]
+
+TYPY_KODU_OBCE = ("csu_obec", "ruian_obec", "lau")
+SESTIMISTNE_TYPY = (*TYPY_KODU_OBCE, "zuj", "momc", "kod_ku")
+FORMAT_KODU_OBCE = (r"[0-9]{6}", "Kód obce musí obsahovat přesně 6 číslic.")
 
 # Pravidla přesného vstupního zápisu.
 FORMATY: Dict[str, Tuple[str, str]] = {
+    "csu_obec": FORMAT_KODU_OBCE,
+    "ruian_obec": FORMAT_KODU_OBCE,
+    "lau": FORMAT_KODU_OBCE,
     "kod_ku": (r"[0-9]{6}", "Kód katastrálního území musí obsahovat přesně 6 číslic; přijímají se i nuly na začátku."),
     "ico": (r"[0-9]{8}", "IČO musí obsahovat přesně 8 číslic včetně úvodních nul."),
-    "lau2": (r"[0-9]{6}", "LAU2/ZÚJ musí obsahovat přesně 6 číslic; přijímají se i nuly na začátku."),
-    "nuts3": (r"CZ[0-9]{3}", "NUTS3 musí mít tvar CZ a 3 číslice."),
-    "lau1": (r"CZ[0-9]{3}[0-9A-Z]", "LAU1 musí mít tvar CZ, 3 číslice a číslici nebo velké písmeno."),
-    "ruian": (r"[1-9][0-9]*", "Kód RÚIAN musí být kladné celé číslo bez úvodních nul; přijímají se i nuly na začátku."),
-    "qcode": (r"Q[1-9][0-9]*", "QCODE musí obsahovat velké Q a kladné celé číslo bez úvodních nul."),
+    "zuj": (r"[0-9]{6}", "Kód ZÚJ musí obsahovat přesně 6 číslic."),
+    "nuts3": (r"[Cc][Zz][0-9]{3}", "NUTS3 musí mít tvar CZ a 3 číslice."),
+    "lau1": (r"[Cc][Zz][0-9]{3}[0-9A-Za-z]", "LAU1 musí mít tvar CZ, 3 číslice a číslici nebo písmeno."),
+    "ruian_kraj": (r"[1-9][0-9]{0,2}", "Kód kraje v RÚIAN musí být kladné číslo s nejvýše 3 číslicemi po odstranění úvodních nul."),
+    "ruian_okres": (r"[1-9][0-9]{0,3}", "Kód okresu v RÚIAN musí být kladné číslo s nejvýše 4 číslicemi po odstranění úvodních nul."),
+    "qcode": (r"[Qq][1-9][0-9]*", "QCODE musí obsahovat Q a kladné celé číslo bez úvodních nul."),
     "geonames": (r"[1-9][0-9]*", "GEONAMES musí být kladné celé číslo bez úvodních nul; přijímají se i nuly na začátku."),
     "momc": (r"[0-9]{6}", "MOMC musí obsahovat přesně 6 číslic; přijímají se i nuly na začátku."),
-    "kod_cobce": (r"[0-9]{6}", "Kód části obce musí obsahovat přesně 6 číslic včetně úvodních nul; přijímají se i nuly na začátku."),
-    "psc": (r"[0-9]{3}[ ][0-9]{2}", "PSČ musí mít tvar 123 45; přijímá se také 12345."),
-    "mesta_obce": (r"0*[1-9][0-9]*", "MESTA_OBCE musí být kladné celé číslo; úvodní nuly jsou povolené."),
+    "kod_cobce": (
+        r"[0-9]{6}|[1-9][0-9]{0,5}",
+        "Kód části obce musí být kladné číslo s nejvýše 6 číslicemi po odstranění úvodních nul.",
+    ),
+    "psc": (r"[0-9]{3}[ \u00a0\u202f]?[0-9]{2}", "PSČ musí mít tvar 123 45 nebo 12345."),
+    "mesta_obce": (r"[1-9][0-9]*", "MESTA_OBCE musí být kladné celé číslo."),
 }
 
 
@@ -38,65 +50,75 @@ class VysledekValidace(BaseModel):
     errors: List[Dict[str, str]] = []
 
 
-def normalizovat_zapis(typ: str, hodnota: str) -> str:
-    """Odstraní běžné mezery a upraví zápis podle typu identifikátoru."""
-    upravena = hodnota.replace(" ", "")
+def normalizovat_sestimisty_kod(hodnota: str) -> str:
+    """Z úplného šestimístného kódu odstraní nuly přidané před něj."""
+    return hodnota[-6:] if re.fullmatch(r"0+[0-9]{6}", hodnota) else hodnota
 
-    if typ == "ico":
-        if re.fullmatch(r"0*[0-9]{8}", upravena):
-            upravena = upravena[-8:]
-        elif re.fullmatch(r"[0-9]{1,7}", upravena):
-            upravena = upravena.zfill(8)
 
-    elif typ in ("lau2", "kod_ku"):
-        if re.fullmatch(r"0*[0-9]{6}", upravena):
-            upravena = upravena[-6:]
+def normalizovat_zapis(typ: str, hodnota: str) -> Tuple[Optional[str], bool]:
+    """Vrátí hodnotu v databázovém zápisu a příznak plně platného formátu."""
+    vstup = hodnota.strip()
+    vzor, _ = FORMATY[typ]
+    if re.fullmatch(vzor, vstup):
+        if typ == "psc":
+            return vstup[:3] + vstup[-2:], True
+        if typ == "kod_cobce":
+            kod = vstup.lstrip("0")
+            if not kod:
+                return None, False
+            return kod, True
+        return vstup.upper(), True
 
-    elif typ == "nuts3":
-        upravena = upravena.upper()
+    if typ == "ico" and re.fullmatch(r"[0-9]{1,7}|0+[0-9]{8}", vstup):
+        return vstup[-8:].zfill(8), False
+    if typ in SESTIMISTNE_TYPY:
+        upravena = normalizovat_sestimisty_kod(vstup)
+        if upravena != vstup:
+            return upravena, False
+    if typ in ("kod_cobce", "mesta_obce", "ruian_kraj", "ruian_okres", "geonames"):
+        upravena = vstup.lstrip("0")
+        if re.fullmatch(vzor, upravena):
+            return upravena, False
+    return None, False
 
-    elif typ == "lau1":
-        upravena = upravena.upper()
 
-    elif typ == "ruian":
-        upravena = upravena.lstrip("0") or "0"
+def typ_v_databazi(typ: str) -> str:
+    """Přeloží veřejný název typu na označení uložené v ids."""
+    return "KOD_OBCE" if typ in TYPY_KODU_OBCE else typ.upper()
 
-    elif typ == "qcode":
-        upravena = upravena.upper()
 
-    elif typ == "geonames":
-        upravena = upravena.lstrip("0") or "0"
+def pripravit_presne_kandidaty(
+    hodnota: str, zadany_typ: Optional[TypIdentifikatoru] = None,
+) -> List[Tuple[str, str, bool]]:
+    """Vrátí typ, databázovou hodnotu a příznak správného vstupního zápisu."""
+    if zadany_typ:
+        typy = (zadany_typ,)
+    else:
+        # ČSÚ, RÚIAN a LAU sdílejí stejný zápis i databázový typ KOD_OBCE.
+        typy = tuple(
+            typ for typ in FORMATY
+            if typ not in TYPY_KODU_OBCE or typ == "csu_obec"
+        )
 
-    elif typ == "momc":
-        if re.fullmatch(r"0*[0-9]{6}", upravena):
-            upravena = upravena[-6:]
+    kandidati: List[Tuple[str, str, bool]] = []
+    for typ in typy:
+        normalizovano, spravny_format = normalizovat_zapis(typ, hodnota)
+        if normalizovano is not None:
+            kandidati.append((typ_v_databazi(typ), normalizovano, spravny_format))
 
-    elif typ == "kod_cobce":
-        if re.fullmatch(r"0*[0-9]{6}", upravena):
-            upravena = upravena[-6:]
-        elif re.fullmatch(r"[0-9]{1,5}", upravena):
-            upravena = upravena.zfill(6)
-
-    elif typ == "psc":
-        if re.fullmatch(r"0*[0-9]{5}", upravena):
-            cislice = upravena[-5:]
-            upravena = cislice[:3] + " " + cislice[3:]
-
-    return upravena
+    return kandidati
 
 
 def overit_identifikator(typ: TypIdentifikatoru, hodnota: str) -> VysledekValidace:
     """Ověří zápis, u IČO i kontrolní číslici; valid nevyjadřuje existenci."""
-    typ = "lau2" if typ == "zuj" else typ
-    vzor, popis = FORMATY[typ]
-    format_valid = re.fullmatch(vzor, hodnota) is not None
-    upravena = normalizovat_zapis(typ, hodnota)
-    accepted = re.fullmatch(vzor, upravena) is not None
+    upravena, format_valid = normalizovat_zapis(typ, hodnota)
+    accepted = upravena is not None
     vysledek = VysledekValidace(
         type=typ, input_value=hodnota, format_valid=format_valid,
         accepted=accepted, valid=accepted,
     )
-    if not accepted:
+    if upravena is None:
+        _, popis = FORMATY[typ]
         vysledek.errors.append({"code": "invalid_format", "message": popis})
         return vysledek
 

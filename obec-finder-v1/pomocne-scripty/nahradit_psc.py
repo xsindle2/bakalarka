@@ -21,7 +21,7 @@ def nahradit_psc(
 ) -> Dict[str, object]:
     """Připraví vazby PSČ a nahradí je; transakci řídí volající."""
     typy = (
-        ("kodobce", "LAU2", "OBEC", 50),
+        ("kodobce", "KOD_OBCE", "OBEC", 50),
         ("kodmomc", "MOMC", "MESTSKA_CAST", 60),
         ("kodcobce", "KOD_COBCE", "CAST_OBCE", 60),
     )
@@ -77,7 +77,7 @@ def nahradit_psc(
         for kod, pk in cursor.fetchall():
             klic = kod.lstrip("0")
             if klic in mapa:
-                raise ValueError(f"Nejednoznačný {identifikator} v cílovém schématu: {kod}")
+                raise ValueError(f"Nejednoznačný kód ve sloupci {sloupec} v cílovém schématu: {kod}")
             mapa[klic] = pk
         mapy[sloupec] = mapa
 

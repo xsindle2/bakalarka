@@ -24,17 +24,17 @@ def nahradit_wikidata_obci(
     chyby = []
     with soubor.open(encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f, strict=True)
-        if not {"qcode", "lau2", "geonames"}.issubset(reader.fieldnames or []):
-            raise ChybaZdrojovychDat("Soubor musí obsahovat sloupce qcode, lau2 a geonames.")
+        if not {"qcode", "kod_obce", "geonames"}.issubset(reader.fieldnames or []):
+            raise ChybaZdrojovychDat("Soubor musí obsahovat sloupce qcode, kod_obce a geonames.")
         for row in reader:
             qcode = (row.get("qcode") or "").strip()
             if qcode.startswith("q"):
                 qcode = "Q" + qcode[1:]
-            lau2 = (row.get("lau2") or "").strip().lstrip("0")
+            kod_obce = (row.get("kod_obce") or "").strip().lstrip("0")
             geonames = (row.get("geonames") or "").strip().lstrip("0")
-            if not re.fullmatch(r"[0-9]{6}", lau2):
-                chyby.append({"radek": reader.line_num, "sloupec": "lau2",
-                              "hodnota": lau2, "duvod": "Neplatné LAU2; vynechán celý řádek."})
+            if not re.fullmatch(r"[0-9]{6}", kod_obce):
+                chyby.append({"radek": reader.line_num, "sloupec": "kod_obce",
+                              "hodnota": kod_obce, "duvod": "Neplatný kód obce; vynechán celý řádek."})
                 continue
             if not re.fullmatch(r"Q[1-9][0-9]*", qcode):
                 chyby.append({"radek": reader.line_num, "sloupec": "qcode",
@@ -45,7 +45,7 @@ def nahradit_wikidata_obci(
                               "hodnota": geonames, "duvod": "Neplatné GeoNames ID; vazba vynechána."})
                 geonames = ""
             if qcode or geonames:
-                radky.append({"qcode": qcode, "lau2": lau2, "geonames": geonames})
+                radky.append({"qcode": qcode, "kod_obce": kod_obce, "geonames": geonames})
     if not radky and not chyby:
         raise ChybaZdrojovychDat("Soubor Wikidat je prázdný.")
 
@@ -65,20 +65,20 @@ def nahradit_wikidata_obci(
     cursor.execute("""
         SELECT i.value, o.pk_id FROM ids i
         JOIN geo_locations o ON o.pk_id = i.location_pk
-        WHERE i.type = 'LAU2' AND o.typ = 'OBEC';
+        WHERE i.type = 'KOD_OBCE' AND o.typ = 'OBEC';
     """)
     obce = {}
-    for lau2, pk in cursor.fetchall():
-        if lau2 in obce:
-            raise ValueError(f"Nejednoznačné LAU2 v cílovém schématu: {lau2}")
-        obce[lau2] = pk
+    for kod_obce, pk in cursor.fetchall():
+        if kod_obce in obce:
+            raise ValueError(f"Nejednoznačný kód obce v cílovém schématu: {kod_obce}")
+        obce[kod_obce] = pk
 
     vazby = []
     pouzite_vazby = set()
     sparovane_obce = set()
     nesparovane = []
     for row in radky:
-        pk = obce.get(row["lau2"])
+        pk = obce.get(row["kod_obce"])
         if pk is None:
             nesparovane.append(row)
             continue

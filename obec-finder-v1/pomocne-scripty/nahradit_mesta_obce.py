@@ -64,7 +64,7 @@ def nahradit_mesta_obce(
     cursor.execute("""
         SELECT i.value, o.pk_id, o.typ FROM ids i
         JOIN geo_locations o ON o.pk_id = i.location_pk
-        WHERE (i.type = 'LAU2' AND o.typ = 'OBEC')
+        WHERE (i.type = 'KOD_OBCE' AND o.typ = 'OBEC')
            OR (i.type = 'MOMC' AND o.typ = 'MESTSKA_CAST');
     """)
     uzly = {}

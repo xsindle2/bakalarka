@@ -1,3 +1,4 @@
+from contextlib import contextmanager
 import time
 from datetime import datetime
 import json
@@ -12,11 +13,14 @@ from aktivni_data import (
     nacist_aktivni_schema, nastavit_aktivni_schema, vytvorit_tabulku_aktivnich_dat,
 )
 from fastapi import FastAPI, HTTPException, Query
-from pydantic import BaseModel
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, Generator, List, Optional, Tuple
 from validace_identifikatoru import (
-    TypIdentifikatoru, VysledekValidace,
+    TYPY_KODU_OBCE,
+    TypIdentifikatoru,
+    VysledekValidace,
     overit_identifikator,
+    pripravit_presne_kandidaty,
+    typ_v_databazi,
 )
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "pomocne-scripty"))
@@ -30,19 +34,6 @@ from nahradit_mesta_obce import nahradit_mesta_obce
 SLOZKA_TABULEK = Path(__file__).resolve().parent / "tabulky"
 
 app = FastAPI()
-
-# --- PYDANTIC MODELY ---
-class Identifikator(BaseModel):
-    type: str
-    value: str
-    priority: int = 80
-
-class LocationCreate(BaseModel):
-    nazev: str
-    typ: str = "OBEC"      
-    parent_kod: str        
-    identifikatory: List[Identifikator] = []
-
 
 
 def get_db_connection():
@@ -89,96 +80,6 @@ def startup_db() -> None:
         conn.close()
 
 
-# --- ENDPOINTY PRO PŘIDÁNÍ A SMAZÁNÍ LOKACE ---
-
-@app.post("/location", status_code=201)
-def create_location(location: LocationCreate):
-    """Vytvoří novou lokaci na základě známého kódu rodiče."""
-    conn = get_db_connection()
-    cursor = conn.cursor()
-    
-    try:
-        # 1. Najde interní ID rodiče na základě jeho známého kódu (parent_kod)
-        cursor.execute("""
-            SELECT gl.pk_id, gl.ltree_path 
-            FROM ids i
-            JOIN geo_locations gl ON i.location_pk = gl.pk_id
-            WHERE i.value = %s
-            LIMIT 1;
-        """, (location.parent_kod,))
-        
-        parent_row = cursor.fetchone()
-        
-        if not parent_row:
-            raise HTTPException(status_code=404, detail=f"Nadřazená lokace s kódem '{location.parent_kod}' nebyla nalezena.")
-        
-        parent_pk_id, parent_path = parent_row
-        
-        # 2. Vložení nové lokace pomocí nalezeného parent_pk_id
-        cursor.execute(
-            "INSERT INTO geo_locations (parent_id, typ, nazev) VALUES (%s, %s, %s) RETURNING pk_id;",
-            (parent_pk_id, location.typ, location.nazev)
-        )
-        new_id = cursor.fetchone()[0]
-        
-        # 3. Aktualizace ltree_path
-        new_path = f"{parent_path}.{new_id}"
-        cursor.execute("UPDATE geo_locations SET ltree_path = %s WHERE pk_id = %s;", (new_path, new_id))
-        
-        # 4. Vložení identifikátorů do tabulky ids
-        for ident in location.identifikatory:
-            cursor.execute(
-                "INSERT INTO ids (location_pk, value, type, priority) VALUES (%s, %s, %s, %s);",
-                (new_id, ident.value, ident.type, ident.priority)
-            )
-        
-        conn.commit()
-        return {"message": f"Lokace '{location.nazev}' byla úspěšně vytvořena.", "ltree_path": new_path}
-    except HTTPException: raise
-    except Exception as e:
-        conn.rollback()
-        raise HTTPException(status_code=500, detail=f"Chyba databáze: {str(e)}")
-    finally:
-        cursor.close()
-        conn.close()
-
-
-@app.delete("/location/{identifier_value}")
-def delete_location(identifier_value: str):
-    """Smaže lokaci podle jakéhokoliv známého identifikátoru (IČO, LAU1, atd.)."""
-    conn = get_db_connection()
-    cursor = conn.cursor()
-    
-    try:
-        # Nalezení interního ID a názvu lokace podle zadaného kódu
-        cursor.execute("""
-            SELECT gl.pk_id, gl.nazev, gl.typ
-            FROM ids i
-            JOIN geo_locations gl ON i.location_pk = gl.pk_id
-            WHERE i.value = %s
-            LIMIT 1;
-        """, (identifier_value,))
-        
-        row = cursor.fetchone()
-        
-        if not row:
-            raise HTTPException(status_code=404, detail="Nenalezeno.")
-            
-        pk_id, nazev_mazane_lokace, typ_lokace = row
-
-        # Smazání
-        cursor.execute("DELETE FROM geo_locations WHERE pk_id = %s;", (pk_id,))
-        conn.commit()
-        return {"message": f"{typ_lokace} '{nazev_mazane_lokace}' byl smazán."}
-    except HTTPException: raise
-    except Exception as e:
-        conn.rollback()
-        raise HTTPException(status_code=500, detail=f"Chyba databáze: {str(e)}")
-    finally:
-        cursor.close()
-        conn.close()
-
-
 @app.get("/validate", response_model=VysledekValidace)
 def validate_id(
     type: TypIdentifikatoru = Query(...),
@@ -192,8 +93,11 @@ def validate_id(
     return overit_identifikator(type, value)
 
 
+ShodaHledani = Tuple[int, str, str, str]
+
+
 def sestavit_vysledky_hledani(
-    cursor: psycopg2.extensions.cursor, shody: List[Tuple[int, str, str, str]],
+    cursor: psycopg2.extensions.cursor, shody: List[ShodaHledani],
     location_type: Optional[str] = None,
     include_parents: bool = True,
 ) -> List[Dict[str, object]]:
@@ -210,58 +114,42 @@ def sestavit_vysledky_hledani(
     """, (list(nalezene_pk),))
     uzly = {}
     predci = {}
+    popisky = {}
     for pk, nazev, typ, cesta, _ in cursor.fetchall():
-        uzly[pk] = {"nazev": nazev, "typ_uzlu": typ}
+        uzly[pk] = (nazev, typ)
+        popisky[pk] = f"{nazev} ({typ})"
         predci[pk] = [int(rodic_pk) for rodic_pk in str(cesta).split(".")[:-1]] if cesta else []
 
-    for pk, uzel in uzly.items():
-        rodice = []
-        for rodic_pk in predci[pk]:
-            rodic = uzly[rodic_pk]
-            rodice.append(f"{rodic['nazev']} ({rodic['typ_uzlu']})")
-        uzel["cesta"] = " > ".join(rodice) if rodice else "Kořenový uzel"
-
-    # Přímé shody zůstávají první.
     poradi = list(shody)
     if include_parents:
-        for rodic_pk in uzly:
-            for pk, kod, typ, shoda in shody:
-                if rodic_pk in predci[pk]:
-                    poradi.append((rodic_pk, kod, typ, shoda))
+        shody_predku: Dict[int, List[ShodaHledani]] = {}
+        for pk, kod, typ, skore in shody:
+            for predek_pk in predci[pk]:
+                shody_predku.setdefault(predek_pk, []).append((predek_pk, kod, typ, skore))
+        for pk in uzly:
+            poradi.extend(shody_predku.get(pk, []))
 
-    vysledky = []
-    pouzite_shody = set()
-    for pk, kod, typ, shoda in poradi:
-        if location_type and uzly[pk]["typ_uzlu"] != location_type:
+    vysledky = {}
+    for pk, kod, typ, skore in poradi:
+        nazev, typ_uzlu = uzly[pk]
+        if location_type and typ_uzlu != location_type:
             continue
         klic = (pk, kod, typ)
-        if klic in pouzite_shody:
+        if klic in vysledky:
             continue
-        pouzite_shody.add(klic)
-        vysledky.append({
-            "nazev": uzly[pk]["nazev"], "kod": kod, "typ": typ,
-            "typ_uzlu": uzly[pk]["typ_uzlu"], "shoda": shoda, "cesta": uzly[pk]["cesta"],
-        })
-    return vysledky
+        cesta = " > ".join(popisky[predek_pk] for predek_pk in predci[pk])
+        vysledky[klic] = {
+            "nazev": nazev, "kod": kod, "typ": typ, "typ_uzlu": typ_uzlu,
+            "shoda": skore, "cesta": cesta or "Kořenový uzel",
+        }
+    return list(vysledky.values())
 
 
-# --- VYHLEDÁVACÍ ENDPOINT ---
+# --- VYHLEDÁVÁNÍ ---
 
-@app.get("/search/{query}")
-def search_id(
-    query: str,
-    search_type: Optional[str] = Query(None, regex="^(ico|zuj|lau2|nuts3|lau1|ruian|qcode|geonames|momc|kod_cobce|psc|mesta_obce|kod_ku)$"),
-    location_type: Optional[str] = Query(None, regex="^(kraj|okres|obec|mestska_cast|cast_obce|katastralni_uzemi)$"),
-    fuzzy: bool = Query(True, description="Při nenalezení přesné shody zkusit přibližné hledání."),
-    fuzzy_limit: int = Query(5, ge=1, le=100, description="Maximum přibližných kandidátů před přidáním předků; přesné shody neomezuje."),
-    min_similarity: float = Query(10, ge=0, le=100, description="Minimální podobnost přibližné shody v procentech (0–100)."),
-    include_parents: bool = Query(True, description="Přidat předky přímých shod. Při false se location_type vztahuje jen na přímé shody."),
-) -> Dict[str, object]:
-    
-    hledany_dotaz = query.replace(" ", "").strip()
-    if not hledany_dotaz:
-        raise HTTPException(status_code=422, detail="Hledaný identifikátor nesmí být prázdný.")
-
+@contextmanager
+def kurzor_aktivnich_dat() -> Generator[psycopg2.extensions.cursor, None, None]:
+    """Ponechá všechny dotazy jednoho hledání nad stejnou verzí dat."""
     conn = get_db_connection()
     try:
         conn.set_session(isolation_level="REPEATABLE READ", readonly=True)
@@ -276,122 +164,129 @@ def search_id(
                         schema=sql.Identifier(schema)
                     )
                 )
-
-                db_type_filter = None
-                if search_type:
-                    search_type = search_type.lower()
-                    if search_type in ['zuj', 'lau2']: db_type_filter = 'LAU2'
-                    elif search_type == 'ico': db_type_filter = 'ICO'
-                    elif search_type == 'nuts3': db_type_filter = 'NUTS3'
-                    elif search_type == 'lau1': db_type_filter = 'LAU1'
-                    elif search_type == 'ruian': db_type_filter = 'RUIAN'
-                    elif search_type == 'qcode': db_type_filter = 'QCODE'
-                    elif search_type == 'geonames': db_type_filter = 'GEONAMES'
-                    elif search_type == 'momc': db_type_filter = 'MOMC'
-                    elif search_type == 'kod_cobce': db_type_filter = 'KOD_COBCE'
-                    elif search_type == 'psc': db_type_filter = 'PSC'
-                    elif search_type == 'mesta_obce': db_type_filter = 'MESTA_OBCE'
-                    elif search_type == 'kod_ku': db_type_filter = 'KOD_KU'
-
-                db_location_filter = location_type.upper() if location_type else None
-                # S předky může mít požadovaný typ kandidát nebo jeho předek.
-                # Bez předků musí požadovanému typu odpovídat přímo kandidát.
-                # Filtr před LIMIT zabrání tomu, aby fuzzy místa zabrala jiná území.
-                location_condition = ""
-                if db_location_filter:
-                    if include_parents:
-                        location_condition = """
-                            AND EXISTS (
-                                SELECT 1 FROM geo_locations u
-                                WHERE u.typ = %s
-                                  AND (u.ltree_path @> gl.ltree_path OR u.pk_id = gl.pk_id)
-                            )
-                        """
-                    else:
-                        location_condition = " AND gl.typ = %s"
-
-                # exact match
-                hledane_hodnoty = [hledany_dotaz]
-                if hledany_dotaz.isdigit() and len(hledany_dotaz) < 8:
-                    hledane_hodnoty.append(hledany_dotaz.zfill(8))
-
-                sql_exact = """
-                    SELECT gl.pk_id, i.value, i.type, i.priority
-                    FROM ids i
-                    JOIN geo_locations gl ON i.location_pk = gl.pk_id
-                    WHERE i.value = ANY(%s)
-                """
-                params_exact = [hledane_hodnoty]
-
-                if db_type_filter:
-                    sql_exact += " AND i.type = %s"
-                    params_exact.append(db_type_filter)
-                if db_location_filter:
-                    sql_exact += location_condition
-                    params_exact.append(db_location_filter)
-
-                sql_exact += " ORDER BY i.priority DESC, i.value, i.type, gl.pk_id;"
-
-                cursor.execute(sql_exact, tuple(params_exact))
-                presne_vysledky = cursor.fetchall()
-
-                if presne_vysledky:
-                    shody = [(pk, kod, typ, "100 %") for pk, kod, typ, _ in presne_vysledky]
-                    response_data = sestavit_vysledky_hledani(cursor, shody, db_location_filter, include_parents)
-
-                    return {
-                        "status": "exact_match",
-                        "filter": db_type_filter if db_type_filter else "all",
-                        "location_filter": db_location_filter if db_location_filter else "all",
-                        "count": len(response_data),
-                        "results": response_data
-                    }
-
-                if not fuzzy:
-                    raise HTTPException(status_code=404, detail="Přesná shoda nenalezena.")
-
-                # FUZZY VYHLEDÁVÁNÍ
-                sql_fuzzy_final = """
-                    SELECT gl.pk_id, i.value, i.type, (i.value <-> %s) as vzdalenost
-                    FROM ids i
-                    JOIN geo_locations gl ON i.location_pk = gl.pk_id
-                    WHERE TRUE
-                """
-                query_params = [hledany_dotaz]
-
-                if db_type_filter:
-                    sql_fuzzy_final += " AND i.type = %s "
-                    query_params.append(db_type_filter)
-                if db_location_filter:
-                    sql_fuzzy_final += location_condition
-                    query_params.append(db_location_filter)
-
-                sql_fuzzy_final += " ORDER BY (i.value <-> %s) ASC, i.priority DESC, i.value, i.type, gl.pk_id LIMIT %s;"
-                query_params.extend([hledany_dotaz, fuzzy_limit])
-
-                cursor.execute(sql_fuzzy_final, tuple(query_params))
-                vysledky_fuzzy = cursor.fetchall()
-
-                if not vysledky_fuzzy:
-                    raise HTTPException(status_code=404, detail="Nic nenalezeno.")
-
-                shody = []
-                for pk, kod, typ, vzdalenost in vysledky_fuzzy:
-                    shoda_procenta = round((1 - vzdalenost) * 100, 2)
-                    if shoda_procenta < min_similarity:
-                        continue
-                    shody.append((pk, kod, typ, f"{shoda_procenta} %"))
-
-                if not shody:
-                    raise HTTPException(status_code=404, detail="Nic dostatečně podobného nenalezeno.")
-                response_data = sestavit_vysledky_hledani(cursor, shody, db_location_filter, include_parents)
-
-                return {
-                    "status": "fuzzy_match",
-                    "filter": db_type_filter if db_type_filter else "all",
-                    "location_filter": db_location_filter if db_location_filter else "all",
-                    "count": len(response_data),
-                    "results": response_data
-                }
+                yield cursor
     finally:
         conn.close()
+
+
+def pripravit_filtry_hledani(
+    typ_uzlu: Optional[str], include_parents: bool,
+) -> Tuple[str, List[str]]:
+    """Vrátí podmínku pro požadovaný typ územní jednotky."""
+    if not typ_uzlu:
+        return "", []
+    if not include_parents:
+        return " AND gl.typ = %s", [typ_uzlu]
+
+    filtr_typu = """
+        AND EXISTS (
+            SELECT 1 FROM geo_locations u
+            WHERE u.typ = %s
+              AND (u.ltree_path @> gl.ltree_path OR u.pk_id = gl.pk_id)
+        )
+    """
+    return filtr_typu, [typ_uzlu]
+
+
+def hledat_presne(
+    cursor: psycopg2.extensions.cursor, kandidati: List[Tuple[str, str, bool]],
+    filtry_sql: str, parametry_filtru: List[str],
+) -> List[ShodaHledani]:
+    if not kandidati:
+        return []
+
+    formaty = {(typ, kod): spravny_format for typ, kod, spravny_format in kandidati}
+    dotaz = """
+        SELECT gl.pk_id, i.value, i.type
+        FROM ids i
+        JOIN geo_locations gl ON i.location_pk = gl.pk_id
+        WHERE (i.type, i.value) IN %s
+    """ + filtry_sql + " ORDER BY i.priority DESC, i.value, i.type, gl.pk_id;"
+    cursor.execute(dotaz, (tuple(formaty), *parametry_filtru))
+
+    spravne_zapsane: List[ShodaHledani] = []
+    tolerovane: List[ShodaHledani] = []
+    for pk, kod, typ in cursor.fetchall():
+        shoda = (pk, kod, typ, "100 %")
+        if formaty[(typ, kod)]:
+            spravne_zapsane.append(shoda)
+        else:
+            tolerovane.append(shoda)
+    return spravne_zapsane + tolerovane
+
+
+def hledat_priblizne(
+    cursor: psycopg2.extensions.cursor, hodnota: str, typ_vstupu: Optional[TypIdentifikatoru],
+    filtry_sql: str, parametry_filtru: List[str], limit: int, min_similarity: float,
+) -> List[ShodaHledani]:
+    dotaz = """
+        SELECT gl.pk_id, i.value, i.type, (i.value <-> %s) AS vzdalenost
+        FROM ids i
+        JOIN geo_locations gl ON i.location_pk = gl.pk_id
+        WHERE TRUE
+    """
+    parametry: List[object] = [hodnota.strip()]
+    if typ_vstupu:
+        dotaz += " AND i.type = %s"
+        parametry.append(typ_v_databazi(typ_vstupu))
+    dotaz += filtry_sql + " ORDER BY vzdalenost ASC, i.priority DESC, i.value, i.type, gl.pk_id LIMIT %s;"
+    parametry.extend(parametry_filtru)
+    parametry.append(limit)
+    cursor.execute(dotaz, tuple(parametry))
+
+    vysledky = cursor.fetchall()
+    if not vysledky:
+        raise HTTPException(status_code=404, detail="Nic nenalezeno.")
+
+    shody = []
+    for pk, kod, typ, vzdalenost in vysledky:
+        podobnost = round((1 - vzdalenost) * 100, 2)
+        if podobnost >= min_similarity:
+            shody.append((pk, kod, typ, f"{podobnost} %"))
+    if not shody:
+        raise HTTPException(status_code=404, detail="Nic dostatečně podobného nenalezeno.")
+    return shody
+
+
+@app.get("/search/{query}")
+def search_id(
+    query: str,
+    search_type: Optional[TypIdentifikatoru] = Query(None),
+    location_type: Optional[str] = Query(None, regex="^(kraj|okres|obec|mestska_cast|cast_obce|katastralni_uzemi)$"),
+    fuzzy: bool = Query(True, description="Při nenalezení přesné shody zkusit přibližné hledání."),
+    fuzzy_limit: int = Query(5, ge=1, le=100, description="Maximum přibližných kandidátů před přidáním předků; přesné shody neomezuje."),
+    min_similarity: float = Query(10, ge=0, le=100, description="Minimální podobnost přibližné shody v procentech (0–100)."),
+    include_parents: bool = Query(True, description="Přidat předky přímých shod. Při false se location_type vztahuje jen na přímé shody."),
+) -> Dict[str, object]:
+    if not query.strip():
+        raise HTTPException(status_code=422, detail="Hledaný identifikátor nesmí být prázdný.")
+
+    typ_uzlu = location_type.upper() if location_type else None
+    typ_filtru = search_type.upper() if search_type else None
+    kandidati = pripravit_presne_kandidaty(query, search_type)
+    filtry_sql, parametry_filtru = pripravit_filtry_hledani(typ_uzlu, include_parents)
+
+    with kurzor_aktivnich_dat() as cursor:
+        shody = hledat_presne(cursor, kandidati, filtry_sql, parametry_filtru)
+        status = "exact_match"
+        if not shody:
+            if not fuzzy:
+                raise HTTPException(status_code=404, detail="Přesná shoda nenalezena.")
+            shody = hledat_priblizne(
+                cursor, query, search_type, filtry_sql, parametry_filtru, fuzzy_limit, min_similarity,
+            )
+            status = "fuzzy_match"
+
+        # U obecních kódů vrátím veřejný typ, který klient zvolil.
+        if typ_filtru and search_type in TYPY_KODU_OBCE:
+            shody = [(pk, kod, typ_filtru, shoda) for pk, kod, _, shoda in shody]
+        vysledky = sestavit_vysledky_hledani(cursor, shody, typ_uzlu, include_parents)
+
+    return {
+        "status": status,
+        "filter": typ_filtru or "all",
+        "location_filter": typ_uzlu or "all",
+        "count": len(vysledky),
+        "results": vysledky,
+    }
+

@@ -37,7 +37,7 @@ def nahradit_ico_obci(
                 continue
             if not re.fullmatch(r"[0-9]{6}", kod_obce):
                 chyby.append({"radek": reader.line_num, "sloupec": "kod_obce",
-                              "hodnota": kod_obce, "duvod": "Neplatné LAU2; vynechán celý řádek."})
+                              "hodnota": kod_obce, "duvod": "Neplatný kód obce; vynechán celý řádek."})
                 continue
             if ico in pouzita_ico or kod_obce in pouzite_kody:
                 raise ChybaZdrojovychDat(f"Duplicitní IČO nebo kód obce: {ico}, {kod_obce}.")
@@ -63,13 +63,13 @@ def nahradit_ico_obci(
     cursor.execute("""
         SELECT i.value, o.pk_id FROM ids i
         JOIN geo_locations o ON o.pk_id = i.location_pk
-        WHERE i.type = 'LAU2' AND o.typ = 'OBEC';
+        WHERE i.type = 'KOD_OBCE' AND o.typ = 'OBEC';
     """)
     obce = {}
-    for lau2, pk in cursor.fetchall():
-        if lau2 in obce:
-            raise ValueError(f"Nejednoznačné LAU2 v cílovém schématu: {lau2}")
-        obce[lau2] = pk
+    for kod_obce, pk in cursor.fetchall():
+        if kod_obce in obce:
+            raise ValueError(f"Nejednoznačné přiřazení kódu obce v cílovém schématu: {kod_obce}")
+        obce[kod_obce] = pk
 
     vazby = []
     nesparovane = []

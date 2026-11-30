@@ -11,8 +11,8 @@ import requests
 URL_EXPORTU = "https://query.wikidata.org/sparql"
 CILOVY_SOUBOR = Path(__file__).resolve().parent.parent / "tabulky_nove" / "wikidata_obce.csv"
 DOTAZ = """
-SELECT ?item ?lau2 ?geonames WHERE {
-  ?item wdt:P7606 ?lau2.
+SELECT ?item ?kod_obce ?geonames WHERE {
+  ?item wdt:P7606 ?kod_obce.
   OPTIONAL { ?item wdt:P1566 ?geonames. }
 }
 """
@@ -37,9 +37,9 @@ def stahni_q_kody() -> int:
         qcode = zaznam["item"]["value"].strip().rsplit("/", 1)[-1].strip()
         if qcode.startswith("q"):
             qcode = "Q" + qcode[1:]
-        lau2 = zaznam["lau2"]["value"].strip().lstrip("0")
+        kod_obce = zaznam["kod_obce"]["value"].strip().lstrip("0")
         geonames = zaznam.get("geonames", {}).get("value", "").strip().lstrip("0")
-        radky.append([qcode, lau2, geonames])
+        radky.append([qcode, kod_obce, geonames])
 
     # Atomická výměna dat starého a nového souboru
     docasna_cesta: Optional[str] = None
@@ -50,7 +50,7 @@ def stahni_q_kody() -> int:
         ) as soubor:
             docasna_cesta = soubor.name
             writer = csv.writer(soubor)
-            writer.writerow(["qcode", "lau2", "geonames"])
+            writer.writerow(["qcode", "kod_obce", "geonames"])
             writer.writerows(radky)
         os.replace(docasna_cesta, CILOVY_SOUBOR)
         docasna_cesta = None

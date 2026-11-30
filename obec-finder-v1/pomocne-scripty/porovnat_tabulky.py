@@ -18,7 +18,7 @@ SOUBORY = {
     "UI_KATASTRALNI_UZEMI.csv": (("KOD", "NAZEV", "OBEC_KOD"), ",", "utf-8"),
     "ico_obce.csv": (("ico", "kod_obce"), ";", "utf-8"),
     "ico_mestske_casti.csv": (("ico", "nazev"), ";", "utf-8"),
-    "wikidata_obce.csv": (("qcode", "lau2", "geonames"), ",", "utf-8"),
+    "wikidata_obce.csv": (("qcode", "kod_obce", "geonames"), ",", "utf-8"),
     "zv_cobce_psc.csv": (("psc", "kodobce", "kodmomc", "kodcobce"), ";", "windows-1250"),
     "mesta_obce_id.csv": (("zuj", "id_mesta_obce"), ";", "utf-8"),
 }
@@ -31,7 +31,7 @@ KODY_BEZ_UVODNICH_NUL = {
     "VAZ0044_0043_CS.csv": ("chodnota1", "chodnota2"),
     "VAZ0042_0043_CS.csv": ("chodnota1", "chodnota2"),
     "ico_obce.csv": ("kod_obce",),
-    "wikidata_obce.csv": ("lau2", "geonames"),
+    "wikidata_obce.csv": ("kod_obce", "geonames"),
     "zv_cobce_psc.csv": ("psc", "kodobce", "kodmomc", "kodcobce"),
     "mesta_obce_id.csv": ("zuj", "id_mesta_obce"),
 }

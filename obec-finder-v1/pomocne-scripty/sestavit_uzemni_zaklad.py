@@ -80,7 +80,8 @@ def vlozit_uzel(
 
 
 def overit_strom(
-    cursor: psycopg2.extensions.cursor, pocty: Dict[str, int], okresy_bez_ruian: int = 0
+    cursor: psycopg2.extensions.cursor, pocty: Dict[str, int],
+    okresy_bez_ruian: int, obce_se_clenenim: int,
 ) -> None:
     """Ověří uložený výsledek v cílovém schématu před potvrzením transakce."""
     cursor.execute("SELECT typ, count(*) FROM geo_locations GROUP BY typ;")
@@ -113,13 +114,15 @@ def overit_strom(
     skutecne = {(typ, typ_id): pocet for typ, typ_id, pocet in cursor.fetchall()}
     ocekavane = {}
     for typ, typy_id in (
-        ("KRAJ", ("NUTS3", "RUIAN")), ("OKRES", ("LAU1", "RUIAN")),
-        ("OBEC", ("LAU2",)), ("MESTSKA_CAST", ("MOMC",)), ("CAST_OBCE", ("KOD_COBCE",)),
+        ("KRAJ", ("NUTS3", "RUIAN_KRAJ")), ("OKRES", ("LAU1", "RUIAN_OKRES")),
+        ("OBEC", ("KOD_OBCE",)), ("MESTSKA_CAST", ("MOMC",)), ("CAST_OBCE", ("KOD_COBCE",)),
         ("KATASTRALNI_UZEMI", ("KOD_KU",)),
     ):
         for typ_id in typy_id:
             ocekavane[(typ, typ_id)] = pocty[typ]
-    ocekavane[("OKRES", "RUIAN")] -= okresy_bez_ruian
+    ocekavane[("OKRES", "RUIAN_OKRES")] -= okresy_bez_ruian
+    ocekavane[("OBEC", "ZUJ")] = pocty["OBEC"] - obce_se_clenenim
+    ocekavane[("MESTSKA_CAST", "ZUJ")] = pocty["MESTSKA_CAST"]
     ocekavane = {klic: pocet for klic, pocet in ocekavane.items() if pocet}
     if skutecne != ocekavane:
         raise ValueError("Počty územních identifikátorů neodpovídají uzlům.")
@@ -184,7 +187,7 @@ def sestavit_uzemni_zaklad(
     kraje_podle_nuts = {}
     for row in kraje:
         kraje_podle_nuts[row["cznuts"]] = vlozit_uzel(cursor, "KRAJ", row["text"], None,
-            [("NUTS3", row["cznuts"], 80), ("RUIAN", row["kod_ruian"], 80)])
+            [("NUTS3", row["cznuts"], 80), ("RUIAN_KRAJ", row["kod_ruian"], 80)])
     okresy_podle_kodu = {}
     for row in okresy:
         rodice = [uzel for nuts, uzel in kraje_podle_nuts.items() if row["cznuts"].startswith(nuts)]
@@ -192,26 +195,35 @@ def sestavit_uzemni_zaklad(
             raise ValueError(f"Okres {row['chodnota']} nemá právě jeden kraj podle cznuts {row['cznuts']}.")
         identifikatory = [("LAU1", row["okres_lau"], 80)]
         if row["kod_ruian"]:
-            identifikatory.append(("RUIAN", row["kod_ruian"], 80))
+            identifikatory.append(("RUIAN_OKRES", row["kod_ruian"], 80))
         okresy_podle_kodu[row["chodnota"]] = vlozit_uzel(cursor, "OKRES", row["text"], rodice[0], identifikatory)
-    obce_podle_lau2 = {}
+    obce_se_clenenim = {row["chodnota2"] for row in mestske_casti}
+    obce_podle_kodu = {}
     for row in obce:
+        kod_obce = row["chodnota1"]
         rodic = okresy_podle_kodu.get(row["chodnota2"])
         if rodic is None:
-            raise ValueError(f"Obec {row['chodnota1']}: chybí okres {row['chodnota2']}.")
-        obce_podle_lau2[row["chodnota1"]] = vlozit_uzel(cursor, "OBEC", vycistit_nazev(row["text1"]), rodic,
-            [("LAU2", row["chodnota1"], 100)])
+            raise ValueError(f"Obec {kod_obce}: chybí okres {row['chodnota2']}.")
+        identifikatory = [("KOD_OBCE", kod_obce, 100)]
+        if kod_obce not in obce_se_clenenim:
+            identifikatory.append(("ZUJ", kod_obce, 90))
+        obce_podle_kodu[kod_obce] = vlozit_uzel(
+            cursor, "OBEC", vycistit_nazev(row["text1"]), rodic, identifikatory)
     for radky, typ, typ_id, priorita in (
         (mestske_casti, "MESTSKA_CAST", "MOMC", 90), (casti_obci, "CAST_OBCE", "KOD_COBCE", 85),
     ):
         for row in radky:
-            rodic = obce_podle_lau2.get(row["chodnota2"])
+            rodic = obce_podle_kodu.get(row["chodnota2"])
             if rodic is None:
                 raise ValueError(f"{typ} {row['chodnota1']}: chybí obec {row['chodnota2']}.")
-            vlozit_uzel(cursor, typ, row["text1"], rodic, [(typ_id, row["chodnota1"], priorita)])
+            identifikatory = [(typ_id, row["chodnota1"], priorita)]
+            # Všechny položky vazby 44–43 jsou ZÚJ i nečleněná část města.
+            if typ_id == "MOMC":
+                identifikatory.append(("ZUJ", row["chodnota1"], 90))
+            vlozit_uzel(cursor, typ, row["text1"], rodic, identifikatory)
 
     for row in katastralni_uzemi:
-        rodic = obce_podle_lau2.get(row["OBEC_KOD"])
+        rodic = obce_podle_kodu.get(row["OBEC_KOD"])
         if rodic is None:
             raise ValueError(f"KÚ {row['KOD']}: chybí obec {row['OBEC_KOD']}.")
         vlozit_uzel(cursor, "KATASTRALNI_UZEMI", row["NAZEV"], rodic,
@@ -219,7 +231,7 @@ def sestavit_uzemni_zaklad(
 
     pocty = {"KRAJ": len(kraje), "OKRES": len(okresy), "OBEC": len(obce),
              "MESTSKA_CAST": len(mestske_casti), "CAST_OBCE": len(casti_obci), "KATASTRALNI_UZEMI": len(katastralni_uzemi)}
-    overit_strom(cursor, pocty, len(okresy_bez_ruian))
+    overit_strom(cursor, pocty, len(okresy_bez_ruian), len(obce_se_clenenim))
     cursor.execute("CREATE INDEX idx_ids_value_btree ON ids (value)")
     cursor.execute("CREATE INDEX idx_ids_value_gin ON ids USING GIN (value public.gin_trgm_ops)")
     cursor.execute("CREATE INDEX path_gist_idx ON geo_locations USING GIST (ltree_path)")
