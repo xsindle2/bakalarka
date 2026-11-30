@@ -13,7 +13,8 @@ from aktivni_data import (
     nacist_aktivni_schema, nastavit_aktivni_schema, vytvorit_tabulku_aktivnich_dat,
 )
 from fastapi import FastAPI, HTTPException, Query
-from typing import Dict, Generator, List, Optional, Tuple
+from pydantic import BaseModel
+from typing import Dict, Generator, List, Literal, Optional, Tuple
 from validace_identifikatoru import (
     TYPY_KODU_OBCE,
     TypIdentifikatoru,
@@ -32,6 +33,7 @@ from nahradit_psc import nahradit_psc
 from nahradit_mesta_obce import nahradit_mesta_obce
 
 SLOZKA_TABULEK = Path(__file__).resolve().parent / "tabulky"
+VZOR_TYPU_UZEMNI_JEDNOTKY = "^(kraj|okres|obec|mestska_cast|cast_obce|katastralni_uzemi)$"
 
 app = FastAPI()
 
@@ -149,7 +151,7 @@ def sestavit_vysledky_hledani(
 
 @contextmanager
 def kurzor_aktivnich_dat() -> Generator[psycopg2.extensions.cursor, None, None]:
-    """Ponechá všechny dotazy jednoho hledání nad stejnou verzí dat."""
+    """Ponechá všechny dotazy jednoho požadavku nad stejnou verzí dat."""
     conn = get_db_connection()
     try:
         conn.set_session(isolation_level="REPEATABLE READ", readonly=True)
@@ -248,11 +250,13 @@ def hledat_priblizne(
     return shody
 
 
-@app.get("/search/{query}")
+@app.get("/search/{query}", responses={
+    404: {"description": "Žádná přesná ani povolená přibližná shoda nesplňuje podmínky dotazu."},
+})
 def search_id(
     query: str,
     search_type: Optional[TypIdentifikatoru] = Query(None),
-    location_type: Optional[str] = Query(None, regex="^(kraj|okres|obec|mestska_cast|cast_obce|katastralni_uzemi)$"),
+    location_type: Optional[str] = Query(None, regex=VZOR_TYPU_UZEMNI_JEDNOTKY),
     fuzzy: bool = Query(True, description="Při nenalezení přesné shody zkusit přibližné hledání."),
     fuzzy_limit: int = Query(5, ge=1, le=100, description="Maximum přibližných kandidátů před přidáním předků; přesné shody neomezuje."),
     min_similarity: float = Query(10, ge=0, le=100, description="Minimální podobnost přibližné shody v procentech (0–100)."),
@@ -289,4 +293,65 @@ def search_id(
         "count": len(vysledky),
         "results": vysledky,
     }
+
+
+class VysledekPrevodu(BaseModel):
+    source_name: str
+    source_unit_type: str
+    target_name: str
+    target_unit_type: str
+    target_code: str
+
+
+class OdpovedPrevodu(BaseModel):
+    status: Literal["converted", "target_not_found"]
+    source_type: Optional[TypIdentifikatoru]
+    target_type: TypIdentifikatoru
+    results: List[VysledekPrevodu]
+
+
+@app.get("/convert", responses={
+    404: {"description": "Přesná shoda vstupního identifikátoru nenalezena."},
+})
+def convert_id(
+    value: str,
+    target_type: TypIdentifikatoru,
+    source_type: Optional[TypIdentifikatoru] = None,
+    target_unit_type: Optional[str] = Query(None, regex=VZOR_TYPU_UZEMNI_JEDNOTKY),
+) -> OdpovedPrevodu:
+    """Převede přesně nalezený identifikátor na kód téže jednotky nebo jejího předka."""
+    kandidati = pripravit_presne_kandidaty(value, source_type)
+    if not kandidati:
+        raise HTTPException(status_code=422, detail="Vstup neodpovídá formátu identifikátoru.")
+
+    filtr_typu = " AND cil.typ = %s" if target_unit_type else ""
+    parametry_filtru = [target_unit_type.upper()] if target_unit_type else []
+    with kurzor_aktivnich_dat() as cursor:
+        shody = hledat_presne(cursor, kandidati, "", [])
+        if not shody:
+            raise HTTPException(status_code=404, detail="Přesná shoda vstupního identifikátoru nenalezena.")
+
+        # Klíče obou jednotek rozliší i převody se stejnými názvy a cílovým kódem.
+        cursor.execute("""
+            SELECT DISTINCT zdroj.pk_id, cil.pk_id, zdroj.nazev, zdroj.typ,
+                            cil.nazev, cil.typ, i.value
+            FROM geo_locations zdroj
+            JOIN geo_locations cil
+              ON cil.ltree_path @> zdroj.ltree_path OR cil.pk_id = zdroj.pk_id
+            JOIN ids i ON i.location_pk = cil.pk_id
+            WHERE zdroj.pk_id = ANY(%s) AND i.type = %s
+        """ + filtr_typu + " ORDER BY zdroj.pk_id, cil.pk_id, i.value;",
+            (list({pk for pk, _, _, _ in shody}), typ_v_databazi(target_type), *parametry_filtru))
+        vysledky = [
+            VysledekPrevodu(
+                source_name=zdroj, source_unit_type=typ_zdroje, target_name=cil,
+                target_unit_type=typ_cile, target_code=kod,
+            )
+            for _, _, zdroj, typ_zdroje, cil, typ_cile, kod in cursor.fetchall()
+        ]
+
+    return OdpovedPrevodu(
+        status="converted" if vysledky else "target_not_found",
+        source_type=source_type, target_type=target_type, results=vysledky,
+    )
 

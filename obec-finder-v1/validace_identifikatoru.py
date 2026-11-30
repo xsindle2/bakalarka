@@ -121,13 +121,11 @@ def overit_identifikator(typ: TypIdentifikatoru, hodnota: str) -> VysledekValida
         return vysledek
 
     if typ in TYPY_S_KONTROLNI_CISLICI:
-        # Váhy MODULO 11-ADDO rostou zprava od 2. Úvodní nuly u části obce
-        # mají nulový příspěvek, takže je pro kontrolu nemusíme doplňovat.
+        # Váhy MODULO 11-ADDO rostou zprava od 2
         soucet = sum(int(cislice) * vaha for vaha, cislice in enumerate(reversed(upravena[:-1]), 2))
         kontrolni_cislice = (11 - soucet % 11) % 10
         vysledek.checksum_valid = int(upravena[-1]) == kontrolni_cislice
         vysledek.valid = vysledek.checksum_valid
         if not vysledek.checksum_valid:
-            oznaceni = "IČO" if typ == "ico" else "územního kódu"
-            vysledek.errors.append({"code": "invalid_checksum", "message": f"Kontrolní číslice {oznaceni} neodpovídá."})
+            vysledek.errors.append({"code": "invalid_checksum", "message": f"Kontrolní číslice identifikátoru neodpovídá."})
     return vysledek
