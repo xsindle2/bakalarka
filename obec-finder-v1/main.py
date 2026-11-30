@@ -34,6 +34,29 @@ from nahradit_mesta_obce import nahradit_mesta_obce
 
 SLOZKA_TABULEK = Path(__file__).resolve().parent / "tabulky"
 VZOR_TYPU_UZEMNI_JEDNOTKY = "^(kraj|okres|obec|mestska_cast|cast_obce|katastralni_uzemi)$"
+PRIORITY_IDENTIFIKATORU = {
+    "KOD_OBCE": 100,
+    "ZUJ": 90,
+    "MOMC": 90,
+    "QCODE": 90,
+    "KOD_COBCE": 85,
+    "KOD_KU": 85,
+    "NUTS3": 80,
+    "LAU1": 80,
+    "CSU_KRAJ": 80,
+    "CSU_OKRES": 80,
+    "RUIAN_KRAJ": 80,
+    "RUIAN_OKRES": 80,
+    "ICO": 80,
+    "GEONAMES": 70,
+    "PSC": 50,
+    "MESTA_OBCE": 40,
+}
+# Priorita se vyhodnotí už v SQL, aby ovlivnila i výběr kandidátů před LIMIT.
+SQL_PRIORITA_TYPU = "CASE i.type" + " WHEN %s THEN %s" * len(PRIORITY_IDENTIFIKATORU) + " ELSE 0 END"
+PARAMETRY_PRIORIT: List[object] = []
+for typ_identifikatoru, priorita in PRIORITY_IDENTIFIKATORU.items():
+    PARAMETRY_PRIORIT.extend((typ_identifikatoru, priorita))
 
 app = FastAPI()
 
@@ -203,8 +226,8 @@ def hledat_presne(
         FROM ids i
         JOIN geo_locations gl ON i.location_pk = gl.pk_id
         WHERE (i.type, i.value) IN %s
-    """ + filtry_sql + " ORDER BY i.priority DESC, i.value, i.type, gl.pk_id;"
-    cursor.execute(dotaz, (tuple(formaty), *parametry_filtru))
+    """ + filtry_sql + f" ORDER BY {SQL_PRIORITA_TYPU} DESC, i.value, i.type, gl.pk_id;"
+    cursor.execute(dotaz, (tuple(formaty), *parametry_filtru, *PARAMETRY_PRIORIT))
 
     spravne_zapsane: List[ShodaHledani] = []
     tolerovane: List[ShodaHledani] = []
@@ -231,8 +254,11 @@ def hledat_priblizne(
     if typ_vstupu:
         dotaz += " AND i.type = %s"
         parametry.append(typ_v_databazi(typ_vstupu))
-    dotaz += filtry_sql + " ORDER BY vzdalenost ASC, i.priority DESC, i.value, i.type, gl.pk_id LIMIT %s;"
+    dotaz += filtry_sql + (
+        f" ORDER BY vzdalenost ASC, {SQL_PRIORITA_TYPU} DESC, i.value, i.type, gl.pk_id LIMIT %s;"
+    )
     parametry.extend(parametry_filtru)
+    parametry.extend(PARAMETRY_PRIORIT)
     parametry.append(limit)
     cursor.execute(dotaz, tuple(parametry))
 

@@ -89,8 +89,8 @@ def nahradit_ico_mestskych_casti(
     odstraneno = cursor.rowcount
     for pk, ico in vazby:
         cursor.execute("""
-            INSERT INTO ids (location_pk, value, type, priority)
-            VALUES (%s, %s, 'ICO', 80);
+            INSERT INTO ids (location_pk, value, type)
+            VALUES (%s, %s, 'ICO');
         """, (pk, ico))
     return {
         "schema": schema, "stav": "castecny" if nesparovane or chyby else "uplny",

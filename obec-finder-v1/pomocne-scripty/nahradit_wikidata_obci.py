@@ -83,13 +83,13 @@ def nahradit_wikidata_obci(
             nesparovane.append(row)
             continue
         sparovane_obce.add(pk)
-        for typ, hodnota, priorita in (
-            ("QCODE", row["qcode"], 90), ("GEONAMES", row["geonames"], 70),
+        for typ, hodnota in (
+            ("QCODE", row["qcode"]), ("GEONAMES", row["geonames"]),
         ):
             klic = (pk, typ, hodnota)
             if hodnota and klic not in pouzite_vazby:
                 pouzite_vazby.add(klic)
-                vazby.append((pk, hodnota, typ, priorita))
+                vazby.append((pk, hodnota, typ))
     if not vazby:
         raise ChybaZdrojovychDat("Žádná platná vazba Wikidat a GeoNames id se nespárovala s obcí.")
 
@@ -100,11 +100,11 @@ def nahradit_wikidata_obci(
     """)
     odstraneno = cursor.rowcount
     vlozeno = {"QCODE": 0, "GEONAMES": 0}
-    for pk, hodnota, typ, priorita in vazby:
+    for pk, hodnota, typ in vazby:
         cursor.execute("""
-            INSERT INTO ids (location_pk, value, type, priority)
-            VALUES (%s, %s, %s, %s);
-        """, (pk, hodnota, typ, priorita))
+            INSERT INTO ids (location_pk, value, type)
+            VALUES (%s, %s, %s);
+        """, (pk, hodnota, typ))
         vlozeno[typ] += 1
     return {
         "schema": schema, "stav": "castecny" if nesparovane or chyby else "uplny",

@@ -21,9 +21,9 @@ def nahradit_psc(
 ) -> Dict[str, object]:
     """Připraví vazby PSČ a nahradí je; transakci řídí volající."""
     typy = (
-        ("kodobce", "KOD_OBCE", "OBEC", 50),
-        ("kodmomc", "MOMC", "MESTSKA_CAST", 60),
-        ("kodcobce", "KOD_COBCE", "CAST_OBCE", 60),
+        ("kodobce", "KOD_OBCE", "OBEC"),
+        ("kodmomc", "MOMC", "MESTSKA_CAST"),
+        ("kodcobce", "KOD_COBCE", "CAST_OBCE"),
     )
     radky = []
     chyby = []
@@ -38,7 +38,7 @@ def nahradit_psc(
                               "hodnota": psc, "duvod": "Neplatné PSČ; vynechán celý řádek."})
                 continue
             zaznam = {"radek": reader.line_num, "psc": psc}
-            for sloupec, _, _, _ in typy:
+            for sloupec, _, _ in typy:
                 kod = (row.get(sloupec) or "").strip().lstrip("0")
                 vzor = r"[0-9]{1,6}" if sloupec == "kodcobce" else r"[0-9]{6}"
                 if not kod and sloupec != "kodobce":
@@ -67,7 +67,7 @@ def nahradit_psc(
     )
     cursor.execute("LOCK TABLE geo_locations, ids IN SHARE ROW EXCLUSIVE MODE;")
     mapy = {}
-    for sloupec, identifikator, typ, _ in typy:
+    for sloupec, identifikator, typ in typy:
         cursor.execute("""
             SELECT i.value, o.pk_id FROM ids i
             JOIN geo_locations o ON o.pk_id = i.location_pk
@@ -85,7 +85,7 @@ def nahradit_psc(
     pouzite_vazby = set()
     nesparovane = []
     for row in radky:
-        for sloupec, _, typ, priorita in typy:
+        for sloupec, _, typ in typy:
             kod = row[sloupec]
             if not kod:
                 continue
@@ -97,7 +97,7 @@ def nahradit_psc(
             klic = (pk, row["psc"])
             if klic not in pouzite_vazby:
                 pouzite_vazby.add(klic)
-                vazby.append((pk, row["psc"], priorita, typ))
+                vazby.append((pk, row["psc"], typ))
     if not vazby:
         raise ChybaZdrojovychDat("Žádná platná vazba PSČ se nespárovala. Původní vazby se nenahrazují.")
 
@@ -107,12 +107,12 @@ def nahradit_psc(
           AND o.typ IN ('OBEC', 'MESTSKA_CAST', 'CAST_OBCE');
     """)
     odstraneno = cursor.rowcount
-    vlozeno = {typ: 0 for _, _, typ, _ in typy}
-    for pk, psc, priorita, typ in vazby:
+    vlozeno = {typ: 0 for _, _, typ in typy}
+    for pk, psc, typ in vazby:
         cursor.execute("""
-            INSERT INTO ids (location_pk, value, type, priority)
-            VALUES (%s, %s, 'PSC', %s);
-        """, (pk, psc, priorita))
+            INSERT INTO ids (location_pk, value, type)
+            VALUES (%s, %s, 'PSC');
+        """, (pk, psc))
         vlozeno[typ] += 1
     return {
         "schema": schema, "stav": "castecny" if nesparovane or chyby else "uplny",

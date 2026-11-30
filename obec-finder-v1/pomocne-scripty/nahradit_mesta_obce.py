@@ -95,8 +95,8 @@ def nahradit_mesta_obce(
     vlozeno = {"OBEC": 0, "MESTSKA_CAST": 0}
     for pk, id_webu, typ in vazby:
         cursor.execute("""
-            INSERT INTO ids (location_pk, value, type, priority)
-            VALUES (%s, %s, 'MESTA_OBCE', 40);
+            INSERT INTO ids (location_pk, value, type)
+            VALUES (%s, %s, 'MESTA_OBCE');
         """, (pk, id_webu))
         vlozeno[typ] += 1
     return {
