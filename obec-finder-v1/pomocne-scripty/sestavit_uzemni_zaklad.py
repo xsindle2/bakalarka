@@ -161,7 +161,6 @@ def sestavit_uzemni_zaklad(
     cursor.execute(
         sql.SQL("CREATE SCHEMA {schema}").format(schema=sql.Identifier(schema))
     )
-    cursor.execute("CREATE EXTENSION IF NOT EXISTS pg_trgm WITH SCHEMA public;")
     cursor.execute("CREATE EXTENSION IF NOT EXISTS ltree WITH SCHEMA public;")
     # Nastavení platí jen do konce transakce. Dočasné tabulky nemají přednost.
     cursor.execute(
@@ -234,7 +233,6 @@ def sestavit_uzemni_zaklad(
              "MESTSKA_CAST": len(mestske_casti), "CAST_OBCE": len(casti_obci), "KATASTRALNI_UZEMI": len(katastralni_uzemi)}
     overit_strom(cursor, pocty, len(okresy_bez_ruian), len(obce_se_clenenim))
     cursor.execute("CREATE INDEX idx_ids_value_btree ON ids (value)")
-    cursor.execute("CREATE INDEX idx_ids_value_gin ON ids USING GIN (value public.gin_trgm_ops)")
     cursor.execute("CREATE INDEX path_gist_idx ON geo_locations USING GIST (ltree_path)")
     return {"schema": schema, "pocty": pocty, "okresy_bez_ruian": okresy_bez_ruian}
 

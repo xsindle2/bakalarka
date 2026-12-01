@@ -1,9 +1,11 @@
 from contextlib import contextmanager
 import time
 from datetime import datetime
+from heapq import nsmallest
 import json
 import os
 from pathlib import Path
+from string import ascii_lowercase, ascii_uppercase
 import sys
 from zoneinfo import ZoneInfo
 
@@ -14,6 +16,7 @@ from aktivni_data import (
 )
 from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel
+from rapidfuzz.distance import DamerauLevenshtein
 from typing import Dict, Generator, List, Literal, Optional, Tuple
 from validace_identifikatoru import (
     TYPY_KODU_OBCE,
@@ -34,6 +37,7 @@ from nahradit_mesta_obce import nahradit_mesta_obce
 
 SLOZKA_TABULEK = Path(__file__).resolve().parent / "tabulky"
 VZOR_TYPU_UZEMNI_JEDNOTKY = "^(kraj|okres|obec|mestska_cast|cast_obce|katastralni_uzemi)$"
+VELKA_PISMENA_KODU = str.maketrans(ascii_lowercase, ascii_uppercase)
 PRIORITY_IDENTIFIKATORU = {
     "KOD_OBCE": 100,
     "ZUJ": 90,
@@ -52,7 +56,7 @@ PRIORITY_IDENTIFIKATORU = {
     "PSC": 50,
     "MESTA_OBCE": 40,
 }
-# Priorita se vyhodnotí už v SQL, aby ovlivnila i výběr kandidátů před LIMIT.
+# Priorita při řazení přesných shod v SQL.
 SQL_PRIORITA_TYPU = "CASE i.type" + " WHEN %s THEN %s" * len(PRIORITY_IDENTIFIKATORU) + " ELSE 0 END"
 PARAMETRY_PRIORIT: List[object] = []
 for typ_identifikatoru, priorita in PRIORITY_IDENTIFIKATORU.items():
@@ -242,38 +246,46 @@ def hledat_presne(
 
 def hledat_priblizne(
     cursor: psycopg2.extensions.cursor, hodnota: str, typ_vstupu: Optional[TypIdentifikatoru],
-    filtry_sql: str, parametry_filtru: List[str], limit: int, min_similarity: float,
+    filtry_sql: str, parametry_filtru: List[str], limit: int, max_edits: int,
 ) -> List[ShodaHledani]:
+    
+    # Translate narozdil od .upper() garantuje stejnou delku po transformaci
+    hodnota = hodnota.strip().translate(VELKA_PISMENA_KODU)
+    # Rozdíl délek je nejmenší možný počet potřebných oprav.
     dotaz = """
-        SELECT gl.pk_id, i.value, i.type, (i.value <-> %s) AS vzdalenost
+        SELECT gl.pk_id, i.value, i.type
         FROM ids i
         JOIN geo_locations gl ON i.location_pk = gl.pk_id
-        WHERE TRUE
+        WHERE char_length(i.value) BETWEEN %s AND %s
     """
-    parametry: List[object] = [hodnota.strip()]
+    parametry: List[object] = [len(hodnota) - max_edits, len(hodnota) + max_edits]
     if typ_vstupu:
         dotaz += " AND i.type = %s"
         parametry.append(typ_v_databazi(typ_vstupu))
-    dotaz += filtry_sql + (
-        f" ORDER BY vzdalenost ASC, {SQL_PRIORITA_TYPU} DESC, i.value, i.type, gl.pk_id LIMIT %s;"
-    )
+    dotaz += filtry_sql
     parametry.extend(parametry_filtru)
-    parametry.extend(PARAMETRY_PRIORIT)
-    parametry.append(limit)
+
     cursor.execute(dotaz, tuple(parametry))
+    kandidati: List[Tuple[int, str, str, int]] = []
+    vzdalenosti: Dict[str, int] = {}
+    for pk, kod, typ in cursor.fetchall():
+        if kod not in vzdalenosti:
+            vzdalenosti[kod] = DamerauLevenshtein.distance(
+                hodnota, kod.translate(VELKA_PISMENA_KODU), score_cutoff=max_edits,
+            )
+        vzdalenost = vzdalenosti[kod]
+        if 1 <= vzdalenost <= max_edits:
+            kandidati.append((pk, kod, typ, vzdalenost))
 
-    vysledky = cursor.fetchall()
-    if not vysledky:
-        raise HTTPException(status_code=404, detail="Nic nenalezeno.")
-
-    shody = []
-    for pk, kod, typ, vzdalenost in vysledky:
-        podobnost = round((1 - vzdalenost) * 100, 2)
-        if podobnost >= min_similarity:
-            shody.append((pk, kod, typ, f"{podobnost} %"))
-    if not shody:
-        raise HTTPException(status_code=404, detail="Nic dostatečně podobného nenalezeno.")
-    return shody
+    if not kandidati:
+        raise HTTPException(status_code=404, detail="Přibližná shoda nenalezena.")
+    nejlepsi = nsmallest(limit, kandidati, key=lambda radek: (
+        radek[3], -PRIORITY_IDENTIFIKATORU.get(radek[2], 0), radek[1], radek[2], radek[0],
+    ))
+    return [
+        (pk, kod, typ, "1 oprava" if vzdalenost == 1 else "2 opravy")
+        for pk, kod, typ, vzdalenost in nejlepsi
+    ]
 
 
 @app.get("/search/{query}", responses={
@@ -285,7 +297,7 @@ def search_id(
     location_type: Optional[str] = Query(None, regex=VZOR_TYPU_UZEMNI_JEDNOTKY),
     fuzzy: bool = Query(True, description="Při nenalezení přesné shody zkusit přibližné hledání."),
     fuzzy_limit: int = Query(5, ge=1, le=100, description="Maximum přibližných kandidátů před přidáním předků; přesné shody neomezuje."),
-    min_similarity: float = Query(10, ge=0, le=100, description="Minimální podobnost přibližné shody v procentech (0–100)."),
+    max_edits: int = Query(1, ge=1, le=2, description="Nejvyšší počet oprav znaku při přibližném hledání (1 nebo 2)."),
     include_parents: bool = Query(True, description="Přidat předky přímých shod. Při false se location_type vztahuje jen na přímé shody."),
 ) -> Dict[str, object]:
     if not query.strip():
@@ -303,7 +315,7 @@ def search_id(
             if not fuzzy:
                 raise HTTPException(status_code=404, detail="Přesná shoda nenalezena.")
             shody = hledat_priblizne(
-                cursor, query, search_type, filtry_sql, parametry_filtru, fuzzy_limit, min_similarity,
+                cursor, query, search_type, filtry_sql, parametry_filtru, fuzzy_limit, max_edits,
             )
             status = "fuzzy_match"
 
