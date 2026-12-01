@@ -149,6 +149,7 @@ def sestavit_vysledky_hledani(
         popisky[pk] = f"{nazev} ({typ})"
         predci[pk] = [int(rodic_pk) for rodic_pk in str(cesta).split(".")[:-1]] if cesta else []
 
+    klice_primych_shod = {(pk, kod, typ) for pk, kod, typ, _ in shody}
     poradi = list(shody)
     if include_parents:
         shody_predku: Dict[int, List[ShodaHledani]] = {}
@@ -170,6 +171,7 @@ def sestavit_vysledky_hledani(
         vysledky[klic] = {
             "nazev": nazev, "kod": kod, "typ": typ, "typ_uzlu": typ_uzlu,
             "shoda": skore, "cesta": cesta or "Kořenový uzel",
+            "je_predek": klic not in klice_primych_shod,
         }
     return list(vysledky.values())
 
