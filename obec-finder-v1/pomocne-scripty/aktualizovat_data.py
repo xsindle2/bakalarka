@@ -3,7 +3,6 @@
 import csv
 from datetime import datetime
 import json
-import os
 from pathlib import Path
 import shutil
 import sys
@@ -16,6 +15,7 @@ import psycopg2
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from aktivni_data import nacist_aktivni_schema, nastavit_aktivni_schema
 from chyby_importu import ChybaZdrojovychDat
+from databaze import pripojit_databazi
 from sestavit_uzemni_zaklad import sestavit_uzemni_zaklad
 from nahradit_ico_obci import nahradit_ico_obci
 from nahradit_ico_mestskych_casti import nahradit_ico_mestskych_casti
@@ -108,10 +108,7 @@ def aktualizovat_data() -> Dict[str, object]:
     if not zmenene:
         return vysledek
 
-    conn = psycopg2.connect(
-        host=os.getenv("DB_HOST"), database=os.getenv("DB_NAME"),
-        user=os.getenv("DB_USER"), password=os.getenv("DB_PASS"),
-    )
+    conn = pripojit_databazi()
     try:
         with conn:
             with conn.cursor() as cursor:

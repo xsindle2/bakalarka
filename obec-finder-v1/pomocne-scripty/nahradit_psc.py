@@ -2,7 +2,6 @@
 
 import csv
 import json
-import os
 from pathlib import Path
 import re
 import sys
@@ -11,6 +10,7 @@ from typing import Dict
 import psycopg2
 from psycopg2 import sql
 from chyby_importu import ChybaZdrojovychDat
+from databaze import pripojit_databazi
 
 SOUBOR_PSC = Path(__file__).resolve().parent.parent / "tabulky" / "zv_cobce_psc.csv"
 CILOVE_SCHEMA = "data_pracovni"
@@ -123,10 +123,7 @@ def nahradit_psc(
 
 
 def main() -> None:
-    conn = psycopg2.connect(
-        host=os.getenv("DB_HOST"), database=os.getenv("DB_NAME"),
-        user=os.getenv("DB_USER"), password=os.getenv("DB_PASS"),
-    )
+    conn = pripojit_databazi()
     try:
         with conn:
             with conn.cursor() as cursor:

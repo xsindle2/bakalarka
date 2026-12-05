@@ -3,7 +3,6 @@ import time
 from datetime import datetime
 from heapq import nsmallest
 import json
-import os
 from pathlib import Path
 from string import ascii_lowercase, ascii_uppercase
 import sys
@@ -28,6 +27,7 @@ from validace_identifikatoru import (
 )
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "pomocne-scripty"))
+from databaze import pripojit_databazi
 from sestavit_uzemni_zaklad import sestavit_uzemni_zaklad
 from nahradit_ico_obci import nahradit_ico_obci
 from nahradit_ico_mestskych_casti import nahradit_ico_mestskych_casti
@@ -65,27 +65,18 @@ for typ_identifikatoru, priorita in PRIORITY_IDENTIFIKATORU.items():
 app = FastAPI()
 
 
-def get_db_connection():
-    return psycopg2.connect(
-        host=os.getenv("DB_HOST"),
-        database=os.getenv("DB_NAME"),
-        user=os.getenv("DB_USER"),
-        password=os.getenv("DB_PASS")
-    )
-
-
 # -------------------------------------------
 @app.on_event("startup")
 def startup_db() -> None:
-    conn = None
-    for _ in range(10):
+    for pokus in range(1, 11):
         try:
-            conn = get_db_connection()
+            conn = pripojit_databazi()
             break
-        except psycopg2.OperationalError:
+        except psycopg2.OperationalError as chyba:
+            if pokus == 10:
+                raise RuntimeError("API se při startu nepřipojilo k PostgreSQL ani po 10 pokusech.") from chyba
             time.sleep(2)
 
-    if not conn: return
     try:
         with conn:
             with conn.cursor() as cursor:
@@ -181,7 +172,7 @@ def sestavit_vysledky_hledani(
 @contextmanager
 def kurzor_aktivnich_dat() -> Generator[psycopg2.extensions.cursor, None, None]:
     """Ponechá všechny dotazy jednoho požadavku nad stejnou verzí dat."""
-    conn = get_db_connection()
+    conn = pripojit_databazi()
     try:
         conn.set_session(isolation_level="REPEATABLE READ", readonly=True)
         with conn:

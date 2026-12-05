@@ -2,7 +2,6 @@
 
 import csv
 import json
-import os
 from pathlib import Path
 import re
 import sys
@@ -12,6 +11,7 @@ import psycopg2
 from psycopg2 import sql
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from databaze import pripojit_databazi
 from nazvy import vycistit_nazev
 
 SLOZKA_TABULEK = Path(__file__).resolve().parent.parent / "tabulky"
@@ -238,10 +238,7 @@ def sestavit_uzemni_zaklad(
 
 
 def main() -> None:
-    conn = psycopg2.connect(
-        host=os.getenv("DB_HOST"), database=os.getenv("DB_NAME"),
-        user=os.getenv("DB_USER"), password=os.getenv("DB_PASS"),
-    )
+    conn = pripojit_databazi()
     try:
         with conn:
             with conn.cursor() as cursor:
