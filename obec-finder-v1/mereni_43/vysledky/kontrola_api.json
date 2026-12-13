@@ -1,0 +1,419 @@
+[
+  {
+    "metoda": "trigramy",
+    "cesta": "/search/505927",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "min_similarity": 10
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "exact_match",
+      "filter": "all",
+      "location_filter": "all",
+      "count": 1,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "KOD_OBCE",
+          "typ_uzlu": "OBEC",
+          "shoda": "100 %",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)"
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "trigramy",
+    "cesta": "/search/505927",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "min_similarity": 10,
+      "search_type": "lau"
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "exact_match",
+      "filter": "LAU",
+      "location_filter": "all",
+      "count": 1,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "100 %",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)"
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "trigramy",
+    "cesta": "/search/505927X",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "min_similarity": 10
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "fuzzy_match",
+      "filter": "all",
+      "location_filter": "all",
+      "count": 5,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "KOD_OBCE",
+          "typ_uzlu": "OBEC",
+          "shoda": "66.67 %",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)"
+        },
+        {
+          "nazev": "Neřežín",
+          "kod": "50598",
+          "typ": "KOD_COBCE",
+          "typ_uzlu": "CAST_OBCE",
+          "shoda": "40.0 %",
+          "cesta": "Středočeský kraj (KRAJ) > Beroun (OKRES) > Chaloupky (OBEC)"
+        },
+        {
+          "nazev": "Chabeřice",
+          "kod": "5052",
+          "typ": "MESTA_OBCE",
+          "typ_uzlu": "OBEC",
+          "shoda": "30.0 %",
+          "cesta": "Středočeský kraj (KRAJ) > Kutná Hora (OKRES)"
+        },
+        {
+          "nazev": "Hlásnice",
+          "kod": "5053",
+          "typ": "MESTA_OBCE",
+          "typ_uzlu": "OBEC",
+          "shoda": "30.0 %",
+          "cesta": "Olomoucký kraj (KRAJ) > Olomouc (OKRES)"
+        },
+        {
+          "nazev": "Chaloupky",
+          "kod": "5057",
+          "typ": "MESTA_OBCE",
+          "typ_uzlu": "OBEC",
+          "shoda": "30.0 %",
+          "cesta": "Středočeský kraj (KRAJ) > Beroun (OKRES)"
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "trigramy",
+    "cesta": "/search/505927X",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "min_similarity": 10,
+      "search_type": "lau"
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "fuzzy_match",
+      "filter": "LAU",
+      "location_filter": "all",
+      "count": 5,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "66.67 %",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)"
+        },
+        {
+          "nazev": "Náměšť na Hané",
+          "kod": "504505",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "25.0 %",
+          "cesta": "Olomoucký kraj (KRAJ) > Olomouc (OKRES)"
+        },
+        {
+          "nazev": "Bítovany",
+          "kod": "505005",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "25.0 %",
+          "cesta": "Pardubický kraj (KRAJ) > Chrudim (OKRES)"
+        },
+        {
+          "nazev": "Příkazy",
+          "kod": "505013",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "25.0 %",
+          "cesta": "Olomoucký kraj (KRAJ) > Olomouc (OKRES)"
+        },
+        {
+          "nazev": "Dolní Bezděkov",
+          "kod": "505030",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "25.0 %",
+          "cesta": "Pardubický kraj (KRAJ) > Chrudim (OKRES)"
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "damerau_1",
+    "cesta": "/search/505927",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "max_edits": 1
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "exact_match",
+      "filter": "all",
+      "location_filter": "all",
+      "count": 1,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "KOD_OBCE",
+          "typ_uzlu": "OBEC",
+          "shoda": "100 %",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)",
+          "je_predek": false
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "damerau_1",
+    "cesta": "/search/505927",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "max_edits": 1,
+      "search_type": "lau"
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "exact_match",
+      "filter": "LAU",
+      "location_filter": "all",
+      "count": 1,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "100 %",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)",
+          "je_predek": false
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "damerau_1",
+    "cesta": "/search/505927X",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "max_edits": 1
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "fuzzy_match",
+      "filter": "all",
+      "location_filter": "all",
+      "count": 1,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "KOD_OBCE",
+          "typ_uzlu": "OBEC",
+          "shoda": "1 oprava",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)",
+          "je_predek": false
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "damerau_1",
+    "cesta": "/search/505927X",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "max_edits": 1,
+      "search_type": "lau"
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "fuzzy_match",
+      "filter": "LAU",
+      "location_filter": "all",
+      "count": 1,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "1 oprava",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)",
+          "je_predek": false
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "damerau_2",
+    "cesta": "/search/505927",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "max_edits": 2
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "exact_match",
+      "filter": "all",
+      "location_filter": "all",
+      "count": 1,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "KOD_OBCE",
+          "typ_uzlu": "OBEC",
+          "shoda": "100 %",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)",
+          "je_predek": false
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "damerau_2",
+    "cesta": "/search/505927",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "max_edits": 2,
+      "search_type": "lau"
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "exact_match",
+      "filter": "LAU",
+      "location_filter": "all",
+      "count": 1,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "100 %",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)",
+          "je_predek": false
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "damerau_2",
+    "cesta": "/search/505927X",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "max_edits": 2
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "fuzzy_match",
+      "filter": "all",
+      "location_filter": "all",
+      "count": 3,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "KOD_OBCE",
+          "typ_uzlu": "OBEC",
+          "shoda": "1 oprava",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)",
+          "je_predek": false
+        },
+        {
+          "nazev": "Nekmíř",
+          "kod": "559270",
+          "typ": "KOD_OBCE",
+          "typ_uzlu": "OBEC",
+          "shoda": "2 opravy",
+          "cesta": "Plzeňský kraj (KRAJ) > Plzeň-sever (OKRES)",
+          "je_predek": false
+        },
+        {
+          "nazev": "Nekmíř",
+          "kod": "559270",
+          "typ": "ZUJ",
+          "typ_uzlu": "OBEC",
+          "shoda": "2 opravy",
+          "cesta": "Plzeňský kraj (KRAJ) > Plzeň-sever (OKRES)",
+          "je_predek": false
+        }
+      ]
+    }
+  },
+  {
+    "metoda": "damerau_2",
+    "cesta": "/search/505927X",
+    "parametry": {
+      "fuzzy_limit": 5,
+      "include_parents": "false",
+      "max_edits": 2,
+      "search_type": "lau"
+    },
+    "http": 200,
+    "odpoved": {
+      "status": "fuzzy_match",
+      "filter": "LAU",
+      "location_filter": "all",
+      "count": 2,
+      "results": [
+        {
+          "nazev": "Opava",
+          "kod": "505927",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "1 oprava",
+          "cesta": "Moravskoslezský kraj (KRAJ) > Opava (OKRES)",
+          "je_predek": false
+        },
+        {
+          "nazev": "Nekmíř",
+          "kod": "559270",
+          "typ": "LAU",
+          "typ_uzlu": "OBEC",
+          "shoda": "2 opravy",
+          "cesta": "Plzeňský kraj (KRAJ) > Plzeň-sever (OKRES)",
+          "je_predek": false
+        }
+      ]
+    }
+  }
+]

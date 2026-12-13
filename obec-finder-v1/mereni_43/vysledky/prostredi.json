@@ -1,0 +1,160 @@
+{
+  "zahajeni": "2026-12-07T17:17:33.501268+01:00",
+  "revize_finalni": "32b669d8b0e0d4c99d582c8d9cd322535883f000",
+  "revize_trigramy": "493f530acdbe7a63e326244752ebb631947b13fa",
+  "seed": 20261207,
+  "klient": "macOS-27.0-arm64-arm-64bit-Mach-O",
+  "python_klient": "3.14.3",
+  "docker": {
+    "verze": "29.8.1",
+    "os": "Docker Desktop",
+    "architektura": "aarch64",
+    "cpu": 8,
+    "ram_B": 8319770624
+  },
+  "aplikacni_obraz": "sha256:29b845178aebb62d8fd94dcaeddf2aa247ea532a969fb206346886cd7c181284",
+  "postgres_obraz": "sha256:c635fa3e3b7421a659d34abdfd6d492f679cbe8149e261a501237b55c5a94212",
+  "python_api": "Python 3.9.25",
+  "balicky_api": [
+    {
+      "name": "annotated-doc",
+      "version": "0.0.5"
+    },
+    {
+      "name": "annotated-types",
+      "version": "0.7.0"
+    },
+    {
+      "name": "anyio",
+      "version": "4.12.1"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3"
+    },
+    {
+      "name": "click",
+      "version": "8.1.8"
+    },
+    {
+      "name": "exceptiongroup",
+      "version": "1.3.2"
+    },
+    {
+      "name": "fastapi",
+      "version": "0.128.8"
+    },
+    {
+      "name": "h11",
+      "version": "0.16.0"
+    },
+    {
+      "name": "idna",
+      "version": "3.20"
+    },
+    {
+      "name": "pip",
+      "version": "23.0.1"
+    },
+    {
+      "name": "psycopg2-binary",
+      "version": "2.9.12"
+    },
+    {
+      "name": "pydantic",
+      "version": "2.13.5"
+    },
+    {
+      "name": "pydantic_core",
+      "version": "2.46.5"
+    },
+    {
+      "name": "rapidfuzz",
+      "version": "3.9.7"
+    },
+    {
+      "name": "requests",
+      "version": "2.32.5"
+    },
+    {
+      "name": "setuptools",
+      "version": "79.0.1"
+    },
+    {
+      "name": "starlette",
+      "version": "0.49.3"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.2"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.6.3"
+    },
+    {
+      "name": "uvicorn",
+      "version": "0.39.0"
+    },
+    {
+      "name": "wheel",
+      "version": "0.45.1"
+    }
+  ],
+  "db": {
+    "databaze": "test_mereni_43",
+    "pg": "PostgreSQL 15.17 (Debian 15.17-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+    "schema": "data_20261207_171721",
+    "velikost_B": 30850407,
+    "ids_B": 13008896,
+    "geo_locations_B": 9854976,
+    "uzly": 34671,
+    "identifikatory": 90225,
+    "pocty_identifikatoru": {
+      "KOD_KU": 13074,
+      "RUIAN_OKRES": 76,
+      "RUIAN_KRAJ": 14,
+      "NUTS3": 14,
+      "ZUJ": 6392,
+      "KOD_OBCE": 6258,
+      "MOMC": 142,
+      "MESTA_OBCE": 6381,
+      "QCODE": 6258,
+      "ICO": 6311,
+      "CSU_OKRES": 77,
+      "PSC": 24116,
+      "GEONAMES": 5915,
+      "KOD_COBCE": 15106,
+      "LAU1": 77,
+      "CSU_KRAJ": 14
+    }
+  },
+  "csv_sha256": {
+    "CIS0100_CS.csv": "4389c74d4fa496f7adcc3c2d5f709ad295681f71d113fb744ff130f1b1f1ad6d",
+    "CIS0101_CS.csv": "ae71607f44af74eadaeb0f41d3c17b3261664ab4f0fae44b557d5fbaabcabab6",
+    "UI_KATASTRALNI_UZEMI.csv": "7f3fc3a5c25f21c2fc779d460735f1d4f76faa5dfbffdb17e8fbf9059d9af7b4",
+    "VAZ0042_0043_CS.csv": "15b08aa210b18948b9b0c8751b2b28ca763d4f827bdafd4e97717269898b6e1c",
+    "VAZ0043_0101_CS.csv": "1d262ca0bbf9d92fbd6c2a7f47fb77276553136a2cbd4727a7fdb8faf84e3605",
+    "VAZ0044_0043_CS.csv": "187800ef3426c9ecd587bad72dfff4f33e99d3e2e02760fa1d40bd878b2b3668",
+    "ico_mestske_casti.csv": "4243a679cbf374932d93ac651e5905245532fb49c62311b2d8e271bfe2e2d810",
+    "ico_obce.csv": "bf4df40a6399d4a95d20fdbf554d2709409f20ac1c2ecbfbc3954986a96d8b10",
+    "mesta_obce_id.csv": "54d01db5b0fe474b5bb3025c2f54709f308d865befc2cf02bed5c0ba9c0b496d",
+    "wikidata_obce.csv": "ef95d2bd492275c394e7b907c855a3afb2c7414661322d0ecc44f4890178785e",
+    "zv_cobce_psc.csv": "0386e57406227a1d114bf2bb3e8311a80c8bd6df39ba78999b13c91167aa9e91"
+  },
+  "zahrev_na_variantu": 12,
+  "pozadavku_na_variantu": 120,
+  "seed_poradi_odezvy": 43,
+  "model_hosta": "Mac14,15",
+  "procesor_hosta": "Apple M2",
+  "pg_trgm": "1.6",
+  "dokonceni": "2026-12-07T17:22:11.861355+01:00"
+}

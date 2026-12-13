@@ -1,0 +1,9570 @@
+[
+  {
+    "id": 540,
+    "typ": "PSC",
+    "kod": "67125",
+    "vstup": "76125",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 484,
+    "typ": "PSC",
+    "kod": "28573",
+    "vstup": "25873",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 667,
+    "typ": "PSC",
+    "kod": "34021",
+    "vstup": "34001",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 345,
+    "typ": "ICO",
+    "kod": "00283321",
+    "vstup": "002833216",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 489,
+    "typ": "PSC",
+    "kod": "58263",
+    "vstup": "582634",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 575,
+    "typ": "PSC",
+    "kod": "50362",
+    "vstup": "70326",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "70362"
+  },
+  {
+    "id": 624,
+    "typ": "PSC",
+    "kod": "56951",
+    "vstup": "56519",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "56591"
+  },
+  {
+    "id": 555,
+    "typ": "PSC",
+    "kod": "78975",
+    "vstup": "74975",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 427,
+    "typ": "ICO",
+    "kod": "00637556",
+    "vstup": "00637156",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 681,
+    "typ": "PSC",
+    "kod": "43985",
+    "vstup": "439852",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 318,
+    "typ": "ICO",
+    "kod": "00576018",
+    "vstup": "0057001",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "0057601"
+  },
+  {
+    "id": 271,
+    "typ": "ICO",
+    "kod": "00581160",
+    "vstup": "06851160",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "06581160"
+  },
+  {
+    "id": 821,
+    "typ": "NUTS3",
+    "kod": "CZ071",
+    "vstup": "TC0Z71",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "TCZ071"
+  },
+  {
+    "id": 289,
+    "typ": "ICO",
+    "kod": "00231134",
+    "vstup": "002391134",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 218,
+    "typ": "KOD_OBCE",
+    "kod": "545627",
+    "vstup": "54567",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 110,
+    "typ": "KOD_OBCE",
+    "kod": "583430",
+    "vstup": "834730",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "83430"
+  },
+  {
+    "id": 316,
+    "typ": "ICO",
+    "kod": "00576018",
+    "vstup": "00576108",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 475,
+    "typ": "ICO",
+    "kod": "00276227",
+    "vstup": "04276227",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 527,
+    "typ": "PSC",
+    "kod": "46303",
+    "vstup": "46830",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "46803"
+  },
+  {
+    "id": 390,
+    "typ": "ICO",
+    "kod": "00276189",
+    "vstup": "0027185",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "0027189"
+  },
+  {
+    "id": 167,
+    "typ": "KOD_OBCE",
+    "kod": "547450",
+    "vstup": "044750",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "047450"
+  },
+  {
+    "id": 169,
+    "typ": "KOD_OBCE",
+    "kod": "507261",
+    "vstup": "5047261",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 341,
+    "typ": "ICO",
+    "kod": "44684967",
+    "vstup": "446894674",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "446849674"
+  },
+  {
+    "id": 363,
+    "typ": "ICO",
+    "kod": "00259918",
+    "vstup": "00559918",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 611,
+    "typ": "PSC",
+    "kod": "73984",
+    "vstup": "73988",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 403,
+    "typ": "ICO",
+    "kod": "00249530",
+    "vstup": "01249530",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 93,
+    "typ": "KOD_OBCE",
+    "kod": "533238",
+    "vstup": "573328",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "5733238"
+  },
+  {
+    "id": 488,
+    "typ": "PSC",
+    "kod": "28573",
+    "vstup": "287530",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "28753"
+  },
+  {
+    "id": 45,
+    "typ": "KOD_OBCE",
+    "kod": "588407",
+    "vstup": "5886807",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "5884807"
+  },
+  {
+    "id": 820,
+    "typ": "NUTS3",
+    "kod": "CZ071",
+    "vstup": "CZ017",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 422,
+    "typ": "ICO",
+    "kod": "00234630",
+    "vstup": "0032630",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "0023630"
+  },
+  {
+    "id": 246,
+    "typ": "ICO",
+    "kod": "00542229",
+    "vstup": "0012229",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "0042229"
+  },
+  {
+    "id": 567,
+    "typ": "PSC",
+    "kod": "41156",
+    "vstup": "41182",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "41186"
+  },
+  {
+    "id": 450,
+    "typ": "ICO",
+    "kod": "00242993",
+    "vstup": "0024293",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 196,
+    "typ": "KOD_OBCE",
+    "kod": "565440",
+    "vstup": "564540",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 51,
+    "typ": "KOD_OBCE",
+    "kod": "558389",
+    "vstup": "553389",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 501,
+    "typ": "PSC",
+    "kod": "29403",
+    "vstup": "298408",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "298403"
+  },
+  {
+    "id": 133,
+    "typ": "KOD_OBCE",
+    "kod": "538817",
+    "vstup": "387817",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "5387817"
+  },
+  {
+    "id": 376,
+    "typ": "ICO",
+    "kod": "00636223",
+    "vstup": "0366223",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "00366223"
+  },
+  {
+    "id": 594,
+    "typ": "PSC",
+    "kod": "69162",
+    "vstup": "6916",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 193,
+    "typ": "KOD_OBCE",
+    "kod": "565440",
+    "vstup": "5675440",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 444,
+    "typ": "ICO",
+    "kod": "00254274",
+    "vstup": "00245274",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 170,
+    "typ": "KOD_OBCE",
+    "kod": "507261",
+    "vstup": "07261",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 760,
+    "typ": "NUTS3",
+    "kod": "CZ072",
+    "vstup": "C0Z2",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "C0Z72"
+  },
+  {
+    "id": 279,
+    "typ": "ICO",
+    "kod": "00600687",
+    "vstup": "00600097",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "00600697"
+  },
+  {
+    "id": 766,
+    "typ": "NUTS3",
+    "kod": "CZ052",
+    "vstup": "052",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "C052"
+  },
+  {
+    "id": 815,
+    "typ": "NUTS3",
+    "kod": "CZ032",
+    "vstup": "JZ03M",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "JZ032"
+  },
+  {
+    "id": 562,
+    "typ": "PSC",
+    "kod": "41156",
+    "vstup": "1156",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 754,
+    "typ": "NUTS3",
+    "kod": "CZ072",
+    "vstup": "C072",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 412,
+    "typ": "ICO",
+    "kod": "00267830",
+    "vstup": "00267380",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 106,
+    "typ": "KOD_OBCE",
+    "kod": "583430",
+    "vstup": "58343",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 331,
+    "typ": "ICO",
+    "kod": "00378135",
+    "vstup": "00378935",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 215,
+    "typ": "KOD_OBCE",
+    "kod": "536911",
+    "vstup": "5676911",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "576911"
+  },
+  {
+    "id": 478,
+    "typ": "ICO",
+    "kod": "00276227",
+    "vstup": "00272272",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "0027227"
+  },
+  {
+    "id": 399,
+    "typ": "ICO",
+    "kod": "00256129",
+    "vstup": "700226129",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "00226129"
+  },
+  {
+    "id": 685,
+    "typ": "PSC",
+    "kod": "43985",
+    "vstup": "4319875",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "431985"
+  },
+  {
+    "id": 746,
+    "typ": "NUTS3",
+    "kod": "CZ031",
+    "vstup": "C031",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 41,
+    "typ": "KOD_OBCE",
+    "kod": "588407",
+    "vstup": "5880407",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 538,
+    "typ": "PSC",
+    "kod": "67125",
+    "vstup": "6712",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 499,
+    "typ": "PSC",
+    "kod": "29403",
+    "vstup": "29503",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 160,
+    "typ": "KOD_OBCE",
+    "kod": "587478",
+    "vstup": "857487",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "587487"
+  },
+  {
+    "id": 440,
+    "typ": "ICO",
+    "kod": "00234681",
+    "vstup": "2034681",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "02034681"
+  },
+  {
+    "id": 62,
+    "typ": "KOD_OBCE",
+    "kod": "555215",
+    "vstup": "55255",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "55525"
+  },
+  {
+    "id": 534,
+    "typ": "PSC",
+    "kod": "75366",
+    "vstup": "736",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "7366"
+  },
+  {
+    "id": 104,
+    "typ": "KOD_OBCE",
+    "kod": "584801",
+    "vstup": "845801",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "854801"
+  },
+  {
+    "id": 362,
+    "typ": "ICO",
+    "kod": "00259918",
+    "vstup": "0025998",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 89,
+    "typ": "KOD_OBCE",
+    "kod": "533238",
+    "vstup": "5330238",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 254,
+    "typ": "ICO",
+    "kod": "00241172",
+    "vstup": "0401172",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "0041172"
+  },
+  {
+    "id": 640,
+    "typ": "PSC",
+    "kod": "74266",
+    "vstup": "67266",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "47266"
+  },
+  {
+    "id": 438,
+    "typ": "ICO",
+    "kod": "00234681",
+    "vstup": "0204681",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "0024681"
+  },
+  {
+    "id": 456,
+    "typ": "ICO",
+    "kod": "00242993",
+    "vstup": "00462993",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "00422993"
+  },
+  {
+    "id": 230,
+    "typ": "KOD_OBCE",
+    "kod": "545082",
+    "vstup": "54802",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "54082"
+  },
+  {
+    "id": 139,
+    "typ": "KOD_OBCE",
+    "kod": "577928",
+    "vstup": "577998",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 504,
+    "typ": "PSC",
+    "kod": "29403",
+    "vstup": "924083",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "92403"
+  },
+  {
+    "id": 682,
+    "typ": "PSC",
+    "kod": "43985",
+    "vstup": "4395",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 493,
+    "typ": "PSC",
+    "kod": "58263",
+    "vstup": "52163",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "582163"
+  },
+  {
+    "id": 617,
+    "typ": "PSC",
+    "kod": "56951",
+    "vstup": "565951",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 757,
+    "typ": "NUTS3",
+    "kod": "CZ072",
+    "vstup": "CZ702U",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "CZ072U"
+  },
+  {
+    "id": 7,
+    "typ": "KOD_OBCE",
+    "kod": "539473",
+    "vstup": "53543",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "535473"
+  },
+  {
+    "id": 436,
+    "typ": "ICO",
+    "kod": "00234681",
+    "vstup": "00243681",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 404,
+    "typ": "ICO",
+    "kod": "00249530",
+    "vstup": "00429530",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 773,
+    "typ": "NUTS3",
+    "kod": "CZ064",
+    "vstup": "ZC0464",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "CZ0464"
+  },
+  {
+    "id": 659,
+    "typ": "PSC",
+    "kod": "38281",
+    "vstup": "38231",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 670,
+    "typ": "PSC",
+    "kod": "34021",
+    "vstup": "30216",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "3021"
+  },
+  {
+    "id": 724,
+    "typ": "NUTS3",
+    "kod": "CZ042",
+    "vstup": "C0Z42",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 378,
+    "typ": "ICO",
+    "kod": "00296449",
+    "vstup": "0026449",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 270,
+    "typ": "ICO",
+    "kod": "00581160",
+    "vstup": "90058110",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "0058110"
+  },
+  {
+    "id": 257,
+    "typ": "ICO",
+    "kod": "00237418",
+    "vstup": "002374168",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 812,
+    "typ": "NUTS3",
+    "kod": "CZ032",
+    "vstup": "C0Z32",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 253,
+    "typ": "ICO",
+    "kod": "00241172",
+    "vstup": "9002841172",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "002841172"
+  },
+  {
+    "id": 354,
+    "typ": "ICO",
+    "kod": "00519995",
+    "vstup": "0051999",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 173,
+    "typ": "KOD_OBCE",
+    "kod": "507261",
+    "vstup": "57072621",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "5072621"
+  },
+  {
+    "id": 239,
+    "typ": "KOD_OBCE",
+    "kod": "548545",
+    "vstup": "57855",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "578545"
+  },
+  {
+    "id": 755,
+    "typ": "NUTS3",
+    "kod": "CZ072",
+    "vstup": "C1072",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 340,
+    "typ": "ICO",
+    "kod": "44684967",
+    "vstup": "44864967",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 524,
+    "typ": "PSC",
+    "kod": "46303",
+    "vstup": "46033",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 308,
+    "typ": "ICO",
+    "kod": "00257303",
+    "vstup": "00275303",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 467,
+    "typ": "ICO",
+    "kod": "00236012",
+    "vstup": "00296012",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 101,
+    "typ": "KOD_OBCE",
+    "kod": "584801",
+    "vstup": "98480 1",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "58480 1"
+  },
+  {
+    "id": 195,
+    "typ": "KOD_OBCE",
+    "kod": "565440",
+    "vstup": "565410",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 156,
+    "typ": "KOD_OBCE",
+    "kod": "587478",
+    "vstup": "578478",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 513,
+    "typ": "PSC",
+    "kod": "79816",
+    "vstup": "798216",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 305,
+    "typ": "ICO",
+    "kod": "00257303",
+    "vstup": "002578303",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 580,
+    "typ": "PSC",
+    "kod": "25901",
+    "vstup": "25091",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 377,
+    "typ": "ICO",
+    "kod": "00296449",
+    "vstup": "002796449",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 261,
+    "typ": "ICO",
+    "kod": "00237418",
+    "vstup": "050237148",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "050237418"
+  },
+  {
+    "id": 606,
+    "typ": "PSC",
+    "kod": "58242",
+    "vstup": "5292",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "5242"
+  },
+  {
+    "id": 491,
+    "typ": "PSC",
+    "kod": "58263",
+    "vstup": "58363",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 523,
+    "typ": "PSC",
+    "kod": "46303",
+    "vstup": "96303",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 34,
+    "typ": "KOD_OBCE",
+    "kod": "538418",
+    "vstup": "53848",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 27,
+    "typ": "KOD_OBCE",
+    "kod": "538566",
+    "vstup": "598566",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 481,
+    "typ": "PSC",
+    "kod": "28573",
+    "vstup": "280573",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 4,
+    "typ": "KOD_OBCE",
+    "kod": "539473",
+    "vstup": "539437",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 576,
+    "typ": "PSC",
+    "kod": "50362",
+    "vstup": "5026",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "50326"
+  },
+  {
+    "id": 819,
+    "typ": "NUTS3",
+    "kod": "CZ071",
+    "vstup": "OZ071",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 608,
+    "typ": "PSC",
+    "kod": "58242",
+    "vstup": "5284",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "52842"
+  },
+  {
+    "id": 105,
+    "typ": "KOD_OBCE",
+    "kod": "583430",
+    "vstup": "6583430",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 184,
+    "typ": "KOD_OBCE",
+    "kod": "590380",
+    "vstup": "50308",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "590308"
+  },
+  {
+    "id": 244,
+    "typ": "ICO",
+    "kod": "00542229",
+    "vstup": "05042229",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 240,
+    "typ": "KOD_OBCE",
+    "kod": "548545",
+    "vstup": "584 545",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "584545"
+  },
+  {
+    "id": 166,
+    "typ": "KOD_OBCE",
+    "kod": "547450",
+    "vstup": "474750",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "47450"
+  },
+  {
+    "id": 671,
+    "typ": "PSC",
+    "kod": "34021",
+    "vstup": "04012",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "04021"
+  },
+  {
+    "id": 267,
+    "typ": "ICO",
+    "kod": "00581160",
+    "vstup": "30581160",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 809,
+    "typ": "NUTS3",
+    "kod": "CZ032",
+    "vstup": "CZX032",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 689,
+    "typ": "PSC",
+    "kod": "73533",
+    "vstup": "731533",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 401,
+    "typ": "ICO",
+    "kod": "00249530",
+    "vstup": "000249530",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 52,
+    "typ": "KOD_OBCE",
+    "kod": "558389",
+    "vstup": "558398",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 290,
+    "typ": "ICO",
+    "kod": "00231134",
+    "vstup": "0023114",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 122,
+    "typ": "KOD_OBCE",
+    "kod": "587982",
+    "vstup": "58782",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 96,
+    "typ": "KOD_OBCE",
+    "kod": "533238",
+    "vstup": "523338",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "532338"
+  },
+  {
+    "id": 550,
+    "typ": "PSC",
+    "kod": "39833",
+    "vstup": "8933",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "9833"
+  },
+  {
+    "id": 526,
+    "typ": "PSC",
+    "kod": "46303",
+    "vstup": "4623",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "4633"
+  },
+  {
+    "id": 26,
+    "typ": "KOD_OBCE",
+    "kod": "538566",
+    "vstup": "58566",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 583,
+    "typ": "PSC",
+    "kod": "25901",
+    "vstup": "2801",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "28901"
+  },
+  {
+    "id": 706,
+    "typ": "PSC",
+    "kod": "38403",
+    "vstup": "3843",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 502,
+    "typ": "PSC",
+    "kod": "29403",
+    "vstup": "903",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "2903"
+  },
+  {
+    "id": 23,
+    "typ": "KOD_OBCE",
+    "kod": "593885",
+    "vstup": "59488",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "594885"
+  },
+  {
+    "id": 603,
+    "typ": "PSC",
+    "kod": "58242",
+    "vstup": "58262",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 648,
+    "typ": "PSC",
+    "kod": "26301",
+    "vstup": "23610",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "26310"
+  },
+  {
+    "id": 722,
+    "typ": "NUTS3",
+    "kod": "CZ042",
+    "vstup": "CZ04",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 658,
+    "typ": "PSC",
+    "kod": "38281",
+    "vstup": "3281",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 811,
+    "typ": "NUTS3",
+    "kod": "CZ032",
+    "vstup": "CZ0I2",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 579,
+    "typ": "PSC",
+    "kod": "25901",
+    "vstup": "05901",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 705,
+    "typ": "PSC",
+    "kod": "38403",
+    "vstup": "138403",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 151,
+    "typ": "KOD_OBCE",
+    "kod": "577898",
+    "vstup": "57892",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "577892"
+  },
+  {
+    "id": 445,
+    "typ": "ICO",
+    "kod": "00254274",
+    "vstup": "020854274",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "002854274"
+  },
+  {
+    "id": 54,
+    "typ": "KOD_OBCE",
+    "kod": "558389",
+    "vstup": "58589",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "55889"
+  },
+  {
+    "id": 514,
+    "typ": "PSC",
+    "kod": "79816",
+    "vstup": "7916",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 717,
+    "typ": "PSC",
+    "kod": "46005",
+    "vstup": "406505",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "460505"
+  },
+  {
+    "id": 599,
+    "typ": "PSC",
+    "kod": "69162",
+    "vstup": "21962",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "29162"
+  },
+  {
+    "id": 207,
+    "typ": "KOD_OBCE",
+    "kod": "568520",
+    "vstup": "5568020",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "568020"
+  },
+  {
+    "id": 642,
+    "typ": "PSC",
+    "kod": "26301",
+    "vstup": "6301",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 556,
+    "typ": "PSC",
+    "kod": "78975",
+    "vstup": "79875",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 605,
+    "typ": "PSC",
+    "kod": "58242",
+    "vstup": "584212",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "582412"
+  },
+  {
+    "id": 172,
+    "typ": "KOD_OBCE",
+    "kod": "507261",
+    "vstup": "057261",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 626,
+    "typ": "PSC",
+    "kod": "40703",
+    "vstup": "4003",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 44,
+    "typ": "KOD_OBCE",
+    "kod": "588407",
+    "vstup": "588470",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 5,
+    "typ": "KOD_OBCE",
+    "kod": "539473",
+    "vstup": "5321473",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "5329473"
+  },
+  {
+    "id": 673,
+    "typ": "PSC",
+    "kod": "56953",
+    "vstup": "562953",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 822,
+    "typ": "NUTS3",
+    "kod": "CZ071",
+    "vstup": "5071",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "C071"
+  },
+  {
+    "id": 176,
+    "typ": "KOD_OBCE",
+    "kod": "507261",
+    "vstup": "50216",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "507216"
+  },
+  {
+    "id": 817,
+    "typ": "NUTS3",
+    "kod": "CZ071",
+    "vstup": "GCZ071",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 581,
+    "typ": "PSC",
+    "kod": "25901",
+    "vstup": "529051",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "259051"
+  },
+  {
+    "id": 406,
+    "typ": "ICO",
+    "kod": "00249530",
+    "vstup": "08024950",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "0024950"
+  },
+  {
+    "id": 161,
+    "typ": "KOD_OBCE",
+    "kod": "547450",
+    "vstup": "5427450",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 322,
+    "typ": "ICO",
+    "kod": "00575666",
+    "vstup": "0057666",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 500,
+    "typ": "PSC",
+    "kod": "29403",
+    "vstup": "29430",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 313,
+    "typ": "ICO",
+    "kod": "00576018",
+    "vstup": "005764018",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 28,
+    "typ": "KOD_OBCE",
+    "kod": "538566",
+    "vstup": "538656",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 763,
+    "typ": "NUTS3",
+    "kod": "CZ052",
+    "vstup": "CZ0N2",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 393,
+    "typ": "ICO",
+    "kod": "00256129",
+    "vstup": "500256129",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 50,
+    "typ": "KOD_OBCE",
+    "kod": "558389",
+    "vstup": "55889",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 265,
+    "typ": "ICO",
+    "kod": "00581160",
+    "vstup": "005851160",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 306,
+    "typ": "ICO",
+    "kod": "00257303",
+    "vstup": "0025703",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 225,
+    "typ": "KOD_OBCE",
+    "kod": "545082",
+    "vstup": "5450 82",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 299,
+    "typ": "ICO",
+    "kod": "00235741",
+    "vstup": "00235711",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 407,
+    "typ": "ICO",
+    "kod": "00249530",
+    "vstup": "00349540",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "00349530"
+  },
+  {
+    "id": 761,
+    "typ": "NUTS3",
+    "kod": "CZ052",
+    "vstup": "CZ05V2",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 474,
+    "typ": "ICO",
+    "kod": "00276227",
+    "vstup": "0076227",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 336,
+    "typ": "ICO",
+    "kod": "00378135",
+    "vstup": "80371835",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "00371835"
+  },
+  {
+    "id": 634,
+    "typ": "PSC",
+    "kod": "74266",
+    "vstup": "7266",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 64,
+    "typ": "KOD_OBCE",
+    "kod": "555215",
+    "vstup": "595125",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "555125"
+  },
+  {
+    "id": 371,
+    "typ": "ICO",
+    "kod": "00636223",
+    "vstup": "00636213",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 77,
+    "typ": "KOD_OBCE",
+    "kod": "533432",
+    "vstup": "753432",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "7533432"
+  },
+  {
+    "id": 492,
+    "typ": "PSC",
+    "kod": "58263",
+    "vstup": "85263",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 358,
+    "typ": "ICO",
+    "kod": "00519995",
+    "vstup": "0509995",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "0059995"
+  },
+  {
+    "id": 632,
+    "typ": "PSC",
+    "kod": "40703",
+    "vstup": "4007",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "40073"
+  },
+  {
+    "id": 255,
+    "typ": "ICO",
+    "kod": "00241172",
+    "vstup": "60201172",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "60241172"
+  },
+  {
+    "id": 148,
+    "typ": "KOD_OBCE",
+    "kod": "577898",
+    "vstup": "578798",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 593,
+    "typ": "PSC",
+    "kod": "69162",
+    "vstup": "369162",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 311,
+    "typ": "ICO",
+    "kod": "00257303",
+    "vstup": "022573032",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "02257303"
+  },
+  {
+    "id": 212,
+    "typ": "KOD_OBCE",
+    "kod": "536911",
+    "vstup": "536191",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 437,
+    "typ": "ICO",
+    "kod": "00234681",
+    "vstup": "0029346811",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "002346811"
+  },
+  {
+    "id": 647,
+    "typ": "PSC",
+    "kod": "26301",
+    "vstup": "76381",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "26381"
+  },
+  {
+    "id": 541,
+    "typ": "PSC",
+    "kod": "67125",
+    "vstup": "2867125",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "267125"
+  },
+  {
+    "id": 191,
+    "typ": "KOD_OBCE",
+    "kod": "544752",
+    "vstup": "254752",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "524752"
+  },
+  {
+    "id": 668,
+    "typ": "PSC",
+    "kod": "34021",
+    "vstup": "43021",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 143,
+    "typ": "KOD_OBCE",
+    "kod": "577928",
+    "vstup": "5779058",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "577958"
+  },
+  {
+    "id": 40,
+    "typ": "KOD_OBCE",
+    "kod": "538418",
+    "vstup": "535481",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "538481"
+  },
+  {
+    "id": 76,
+    "typ": "KOD_OBCE",
+    "kod": "533432",
+    "vstup": "533342",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 296,
+    "typ": "ICO",
+    "kod": "00231134",
+    "vstup": "00233114",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "00231314"
+  },
+  {
+    "id": 70,
+    "typ": "KOD_OBCE",
+    "kod": "553921",
+    "vstup": "539921",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "53921"
+  },
+  {
+    "id": 11,
+    "typ": "KOD_OBCE",
+    "kod": "534935",
+    "vstup": "534930",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 625,
+    "typ": "PSC",
+    "kod": "40703",
+    "vstup": "460703",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 805,
+    "typ": "NUTS3",
+    "kod": "CZ053",
+    "vstup": "C053I",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "CZ053I"
+  },
+  {
+    "id": 479,
+    "typ": "ICO",
+    "kod": "00276227",
+    "vstup": "05286227",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "00286227"
+  },
+  {
+    "id": 710,
+    "typ": "PSC",
+    "kod": "38403",
+    "vstup": "84103",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "8403"
+  },
+  {
+    "id": 785,
+    "typ": "NUTS3",
+    "kod": "CZ080",
+    "vstup": "PCZ080",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 730,
+    "typ": "NUTS3",
+    "kod": "CZ063",
+    "vstup": "CZ03",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 735,
+    "typ": "NUTS3",
+    "kod": "CZ063",
+    "vstup": "5E063",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "5Z063"
+  },
+  {
+    "id": 641,
+    "typ": "PSC",
+    "kod": "26301",
+    "vstup": "263071",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 728,
+    "typ": "NUTS3",
+    "kod": "CZ042",
+    "vstup": "P0Z42",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "C0Z42"
+  },
+  {
+    "id": 810,
+    "typ": "NUTS3",
+    "kod": "CZ032",
+    "vstup": "CZ32",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 423,
+    "typ": "ICO",
+    "kod": "00234630",
+    "vstup": "00234626",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "00234620"
+  },
+  {
+    "id": 783,
+    "typ": "NUTS3",
+    "kod": "CZ020",
+    "vstup": "C0J20",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "CJ020"
+  },
+  {
+    "id": 517,
+    "typ": "PSC",
+    "kod": "79816",
+    "vstup": "798962",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "798162"
+  },
+  {
+    "id": 241,
+    "typ": "ICO",
+    "kod": "00542229",
+    "vstup": "600542229",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 302,
+    "typ": "ICO",
+    "kod": "00235741",
+    "vstup": "2235741",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "0235741"
+  },
+  {
+    "id": 63,
+    "typ": "KOD_OBCE",
+    "kod": "555215",
+    "vstup": "55591",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "555915"
+  },
+  {
+    "id": 274,
+    "typ": "ICO",
+    "kod": "00600687",
+    "vstup": "0060687",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 610,
+    "typ": "PSC",
+    "kod": "73984",
+    "vstup": "3984",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 189,
+    "typ": "KOD_OBCE",
+    "kod": "544752",
+    "vstup": "54437502",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "5443752"
+  },
+  {
+    "id": 564,
+    "typ": "PSC",
+    "kod": "41156",
+    "vstup": "14156",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 144,
+    "typ": "KOD_OBCE",
+    "kod": "577928",
+    "vstup": "577295",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "577298"
+  },
+  {
+    "id": 495,
+    "typ": "PSC",
+    "kod": "58263",
+    "vstup": "58553",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "58563"
+  },
+  {
+    "id": 211,
+    "typ": "KOD_OBCE",
+    "kod": "536911",
+    "vstup": "936911",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 511,
+    "typ": "PSC",
+    "kod": "27064",
+    "vstup": "23044",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "23064"
+  },
+  {
+    "id": 343,
+    "typ": "ICO",
+    "kod": "44684967",
+    "vstup": "441845967",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "44184967"
+  },
+  {
+    "id": 293,
+    "typ": "ICO",
+    "kod": "00231134",
+    "vstup": "0023461134",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "002361134"
+  },
+  {
+    "id": 204,
+    "typ": "KOD_OBCE",
+    "kod": "568520",
+    "vstup": "565820",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 182,
+    "typ": "KOD_OBCE",
+    "kod": "590380",
+    "vstup": "95038",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "59038"
+  },
+  {
+    "id": 269,
+    "typ": "ICO",
+    "kod": "00581160",
+    "vstup": "00511607",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "005811607"
+  },
+  {
+    "id": 804,
+    "typ": "NUTS3",
+    "kod": "CZ053",
+    "vstup": "C0Z53",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 645,
+    "typ": "PSC",
+    "kod": "26301",
+    "vstup": "2868301",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "268301"
+  },
+  {
+    "id": 602,
+    "typ": "PSC",
+    "kod": "58242",
+    "vstup": "5824",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 32,
+    "typ": "KOD_OBCE",
+    "kod": "538566",
+    "vstup": "5358669",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "535866"
+  },
+  {
+    "id": 116,
+    "typ": "KOD_OBCE",
+    "kod": "556874",
+    "vstup": "565874",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 794,
+    "typ": "NUTS3",
+    "kod": "CZ010",
+    "vstup": "C010",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 198,
+    "typ": "KOD_OBCE",
+    "kod": "565440",
+    "vstup": "56404",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "56440"
+  },
+  {
+    "id": 310,
+    "typ": "ICO",
+    "kod": "00257303",
+    "vstup": "0025731",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "0025730"
+  },
+  {
+    "id": 18,
+    "typ": "KOD_OBCE",
+    "kod": "593885",
+    "vstup": "59885",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 664,
+    "typ": "PSC",
+    "kod": "38281",
+    "vstup": "88218",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "38218"
+  },
+  {
+    "id": 82,
+    "typ": "KOD_OBCE",
+    "kod": "513431",
+    "vstup": "51331",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 355,
+    "typ": "ICO",
+    "kod": "00519995",
+    "vstup": "00519985",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 619,
+    "typ": "PSC",
+    "kod": "56951",
+    "vstup": "56955",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 784,
+    "typ": "NUTS3",
+    "kod": "CZ020",
+    "vstup": "UCZ200",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "CZ200"
+  },
+  {
+    "id": 334,
+    "typ": "ICO",
+    "kod": "00378135",
+    "vstup": "00781345",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "0078135"
+  },
+  {
+    "id": 795,
+    "typ": "NUTS3",
+    "kod": "CZ010",
+    "vstup": "C9010",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 367,
+    "typ": "ICO",
+    "kod": "00259918",
+    "vstup": "400259917",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "00259917"
+  },
+  {
+    "id": 455,
+    "typ": "ICO",
+    "kod": "00242993",
+    "vstup": "0022293",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "00222993"
+  },
+  {
+    "id": 792,
+    "typ": "NUTS3",
+    "kod": "CZ080",
+    "vstup": "Z800",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "CZ800"
+  },
+  {
+    "id": 369,
+    "typ": "ICO",
+    "kod": "00636223",
+    "vstup": "006362123",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 380,
+    "typ": "ICO",
+    "kod": "00296449",
+    "vstup": "00294649",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 672,
+    "typ": "PSC",
+    "kod": "34021",
+    "vstup": "4012",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "34012"
+  },
+  {
+    "id": 654,
+    "typ": "PSC",
+    "kod": "27737",
+    "vstup": "7273",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "2773"
+  },
+  {
+    "id": 413,
+    "typ": "ICO",
+    "kod": "00267830",
+    "vstup": "002698830",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "002697830"
+  },
+  {
+    "id": 627,
+    "typ": "PSC",
+    "kod": "40703",
+    "vstup": "40773",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 251,
+    "typ": "ICO",
+    "kod": "00241172",
+    "vstup": "06241172",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 714,
+    "typ": "PSC",
+    "kod": "46005",
+    "vstup": "4605",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 684,
+    "typ": "PSC",
+    "kod": "43985",
+    "vstup": "49385",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 512,
+    "typ": "PSC",
+    "kod": "27064",
+    "vstup": "271604",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "27604"
+  },
+  {
+    "id": 482,
+    "typ": "PSC",
+    "kod": "28573",
+    "vstup": "2573",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 373,
+    "typ": "ICO",
+    "kod": "00636223",
+    "vstup": "081636223",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "080636223"
+  },
+  {
+    "id": 677,
+    "typ": "PSC",
+    "kod": "56953",
+    "vstup": "557953",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "567953"
+  },
+  {
+    "id": 420,
+    "typ": "ICO",
+    "kod": "00234630",
+    "vstup": "00324630",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 578,
+    "typ": "PSC",
+    "kod": "25901",
+    "vstup": "2901",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 114,
+    "typ": "KOD_OBCE",
+    "kod": "556874",
+    "vstup": "55687",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 799,
+    "typ": "NUTS3",
+    "kod": "CZ010",
+    "vstup": "CZ00Q",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "CZ0Q0"
+  },
+  {
+    "id": 168,
+    "typ": "KOD_OBCE",
+    "kod": "547450",
+    "vstup": "54705",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "547405"
+  },
+  {
+    "id": 762,
+    "typ": "NUTS3",
+    "kod": "CZ052",
+    "vstup": "C052",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 778,
+    "typ": "NUTS3",
+    "kod": "CZ020",
+    "vstup": "CZ20",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 519,
+    "typ": "PSC",
+    "kod": "79816",
+    "vstup": "598136",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "59816"
+  },
+  {
+    "id": 759,
+    "typ": "NUTS3",
+    "kod": "CZ072",
+    "vstup": "DH072",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "DZ072"
+  },
+  {
+    "id": 37,
+    "typ": "KOD_OBCE",
+    "kod": "538418",
+    "vstup": "534184",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "5384184"
+  },
+  {
+    "id": 718,
+    "typ": "PSC",
+    "kod": "46005",
+    "vstup": "4500",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "4600"
+  },
+  {
+    "id": 742,
+    "typ": "NUTS3",
+    "kod": "CZ051",
+    "vstup": "C05",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "C051"
+  },
+  {
+    "id": 382,
+    "typ": "ICO",
+    "kod": "00296449",
+    "vstup": "0009449",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "0029449"
+  },
+  {
+    "id": 346,
+    "typ": "ICO",
+    "kod": "00283321",
+    "vstup": "0083321",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 768,
+    "typ": "NUTS3",
+    "kod": "CZ052",
+    "vstup": "C0Z52U",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "C0Z52"
+  },
+  {
+    "id": 219,
+    "typ": "KOD_OBCE",
+    "kod": "545627",
+    "vstup": "445627",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 14,
+    "typ": "KOD_OBCE",
+    "kod": "534935",
+    "vstup": "34395",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "34935"
+  },
+  {
+    "id": 798,
+    "typ": "NUTS3",
+    "kod": "CZ010",
+    "vstup": "C10",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "CZ10"
+  },
+  {
+    "id": 563,
+    "typ": "PSC",
+    "kod": "41156",
+    "vstup": "41356",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 332,
+    "typ": "ICO",
+    "kod": "00378135",
+    "vstup": "00378315",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 433,
+    "typ": "ICO",
+    "kod": "00234681",
+    "vstup": "002346871",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 22,
+    "typ": "KOD_OBCE",
+    "kod": "593885",
+    "vstup": "49388",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "59388"
+  },
+  {
+    "id": 153,
+    "typ": "KOD_OBCE",
+    "kod": "587478",
+    "vstup": "5087478",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 536,
+    "typ": "PSC",
+    "kod": "75366",
+    "vstup": "37566",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "73566"
+  },
+  {
+    "id": 125,
+    "typ": "KOD_OBCE",
+    "kod": "587982",
+    "vstup": "587898",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "5878982"
+  },
+  {
+    "id": 584,
+    "typ": "PSC",
+    "kod": "25901",
+    "vstup": "529201",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "52901"
+  },
+  {
+    "id": 646,
+    "typ": "PSC",
+    "kod": "26301",
+    "vstup": "601",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "6301"
+  },
+  {
+    "id": 129,
+    "typ": "KOD_OBCE",
+    "kod": "538817",
+    "vstup": "5388117",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 214,
+    "typ": "KOD_OBCE",
+    "kod": "536911",
+    "vstup": "35911",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "53911"
+  },
+  {
+    "id": 661,
+    "typ": "PSC",
+    "kod": "38281",
+    "vstup": "39828",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "398281"
+  },
+  {
+    "id": 123,
+    "typ": "KOD_OBCE",
+    "kod": "587982",
+    "vstup": "582982",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 675,
+    "typ": "PSC",
+    "kod": "56953",
+    "vstup": "56903",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 301,
+    "typ": "ICO",
+    "kod": "00235741",
+    "vstup": "400235471",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "400235741"
+  },
+  {
+    "id": 300,
+    "typ": "ICO",
+    "kod": "00235741",
+    "vstup": "00325741",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 439,
+    "typ": "ICO",
+    "kod": "00234681",
+    "vstup": "00235641",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "00235681"
+  },
+  {
+    "id": 558,
+    "typ": "PSC",
+    "kod": "78975",
+    "vstup": "975",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "8975"
+  },
+  {
+    "id": 476,
+    "typ": "ICO",
+    "kod": "00276227",
+    "vstup": "02076227",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 53,
+    "typ": "KOD_OBCE",
+    "kod": "558389",
+    "vstup": "8583829",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "5583829"
+  },
+  {
+    "id": 454,
+    "typ": "ICO",
+    "kod": "00242993",
+    "vstup": "2042993",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "0242993"
+  },
+  {
+    "id": 542,
+    "typ": "PSC",
+    "kod": "67125",
+    "vstup": "7725",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "6725"
+  },
+  {
+    "id": 566,
+    "typ": "PSC",
+    "kod": "41156",
+    "vstup": "41526",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "4156"
+  },
+  {
+    "id": 187,
+    "typ": "KOD_OBCE",
+    "kod": "544752",
+    "vstup": "344752",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 446,
+    "typ": "ICO",
+    "kod": "00254274",
+    "vstup": "0254204",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "0254274"
+  },
+  {
+    "id": 298,
+    "typ": "ICO",
+    "kod": "00235741",
+    "vstup": "0023541",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 102,
+    "typ": "KOD_OBCE",
+    "kod": "584801",
+    "vstup": "8801",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "84801"
+  },
+  {
+    "id": 342,
+    "typ": "ICO",
+    "kod": "44684967",
+    "vstup": "0468467",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "4468467"
+  },
+  {
+    "id": 328,
+    "typ": "ICO",
+    "kod": "00575666",
+    "vstup": "00556766",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "00557666"
+  },
+  {
+    "id": 24,
+    "typ": "KOD_OBCE",
+    "kod": "593885",
+    "vstup": "593588",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "593858"
+  },
+  {
+    "id": 503,
+    "typ": "PSC",
+    "kod": "29403",
+    "vstup": "29048",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "29408"
+  },
+  {
+    "id": 224,
+    "typ": "KOD_OBCE",
+    "kod": "545627",
+    "vstup": "450627",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "455627"
+  },
+  {
+    "id": 529,
+    "typ": "PSC",
+    "kod": "75366",
+    "vstup": "753662",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 235,
+    "typ": "KOD_OBCE",
+    "kod": "548545",
+    "vstup": "518545",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 282,
+    "typ": "ICO",
+    "kod": "00543721",
+    "vstup": "0054321",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 323,
+    "typ": "ICO",
+    "kod": "00575666",
+    "vstup": "00579666",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 791,
+    "typ": "NUTS3",
+    "kod": "CZ080",
+    "vstup": "CZ0V8",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "CZ08V"
+  },
+  {
+    "id": 494,
+    "typ": "PSC",
+    "kod": "58263",
+    "vstup": "82063",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "8263"
+  },
+  {
+    "id": 704,
+    "typ": "PSC",
+    "kod": "56182",
+    "vstup": "5628",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "56128"
+  },
+  {
+    "id": 709,
+    "typ": "PSC",
+    "kod": "38403",
+    "vstup": "38410",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "384103"
+  },
+  {
+    "id": 288,
+    "typ": "ICO",
+    "kod": "00543721",
+    "vstup": "00534728",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "00534721"
+  },
+  {
+    "id": 604,
+    "typ": "PSC",
+    "kod": "58242",
+    "vstup": "85242",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 447,
+    "typ": "ICO",
+    "kod": "00254274",
+    "vstup": "049254274",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "09254274"
+  },
+  {
+    "id": 695,
+    "typ": "PSC",
+    "kod": "73533",
+    "vstup": "75536",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "73536"
+  },
+  {
+    "id": 452,
+    "typ": "ICO",
+    "kod": "00242993",
+    "vstup": "00224993",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 449,
+    "typ": "ICO",
+    "kod": "00242993",
+    "vstup": "002429 93",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 663,
+    "typ": "PSC",
+    "kod": "38281",
+    "vstup": "32831",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "38231"
+  },
+  {
+    "id": 138,
+    "typ": "KOD_OBCE",
+    "kod": "577928",
+    "vstup": "57928",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 227,
+    "typ": "KOD_OBCE",
+    "kod": "545082",
+    "vstup": "545042",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 674,
+    "typ": "PSC",
+    "kod": "56953",
+    "vstup": "5695",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 248,
+    "typ": "ICO",
+    "kod": "00542229",
+    "vstup": "00522429",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "00524229"
+  },
+  {
+    "id": 79,
+    "typ": "KOD_OBCE",
+    "kod": "533432",
+    "vstup": "504332",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "503432"
+  },
+  {
+    "id": 825,
+    "typ": "NUTS3",
+    "kod": "CZ041",
+    "vstup": "CZ0461",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 410,
+    "typ": "ICO",
+    "kod": "00267830",
+    "vstup": "0267830",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 505,
+    "typ": "PSC",
+    "kod": "27064",
+    "vstup": "270664",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 793,
+    "typ": "NUTS3",
+    "kod": "CZ010",
+    "vstup": "CZG010",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 734,
+    "typ": "NUTS3",
+    "kod": "CZ063",
+    "vstup": "C063X",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "C063"
+  },
+  {
+    "id": 637,
+    "typ": "PSC",
+    "kod": "74266",
+    "vstup": "7402656",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "742656"
+  },
+  {
+    "id": 769,
+    "typ": "NUTS3",
+    "kod": "CZ064",
+    "vstup": "CZF064",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 21,
+    "typ": "KOD_OBCE",
+    "kod": "593885",
+    "vstup": "52 93885",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "5 93885"
+  },
+  {
+    "id": 372,
+    "typ": "ICO",
+    "kod": "00636223",
+    "vstup": "00636232",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 651,
+    "typ": "PSC",
+    "kod": "27737",
+    "vstup": "27767",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 532,
+    "typ": "PSC",
+    "kod": "75366",
+    "vstup": "57366",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 789,
+    "typ": "NUTS3",
+    "kod": "CZ080",
+    "vstup": "C0Z040",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "C0Z080"
+  },
+  {
+    "id": 591,
+    "typ": "PSC",
+    "kod": "37801",
+    "vstup": "3711",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "37811"
+  },
+  {
+    "id": 806,
+    "typ": "NUTS3",
+    "kod": "CZ053",
+    "vstup": "QC053",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "C053"
+  },
+  {
+    "id": 368,
+    "typ": "ICO",
+    "kod": "00259918",
+    "vstup": "02059981",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "00259981"
+  },
+  {
+    "id": 223,
+    "typ": "KOD_OBCE",
+    "kod": "545627",
+    "vstup": "50562",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "505627"
+  },
+  {
+    "id": 719,
+    "typ": "PSC",
+    "kod": "46005",
+    "vstup": "460078",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "46007"
+  },
+  {
+    "id": 119,
+    "typ": "KOD_OBCE",
+    "kod": "556874",
+    "vstup": "568674",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "566874"
+  },
+  {
+    "id": 547,
+    "typ": "PSC",
+    "kod": "39833",
+    "vstup": "39803",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 275,
+    "typ": "ICO",
+    "kod": "00600687",
+    "vstup": "00600680",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 808,
+    "typ": "NUTS3",
+    "kod": "CZ053",
+    "vstup": "C0Z35",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "C0Z53"
+  },
+  {
+    "id": 194,
+    "typ": "KOD_OBCE",
+    "kod": "565440",
+    "vstup": "56440",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 388,
+    "typ": "ICO",
+    "kod": "00276189",
+    "vstup": "02076189",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 803,
+    "typ": "NUTS3",
+    "kod": "CZ053",
+    "vstup": "CZ05E",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 291,
+    "typ": "ICO",
+    "kod": "00231134",
+    "vstup": "06231134",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 830,
+    "typ": "NUTS3",
+    "kod": "CZ041",
+    "vstup": "Z41",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "Z041"
+  },
+  {
+    "id": 570,
+    "typ": "PSC",
+    "kod": "50362",
+    "vstup": "5032",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 469,
+    "typ": "ICO",
+    "kod": "00236012",
+    "vstup": "00363012",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "002363012"
+  },
+  {
+    "id": 330,
+    "typ": "ICO",
+    "kod": "00378135",
+    "vstup": "0378135",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 650,
+    "typ": "PSC",
+    "kod": "27737",
+    "vstup": "7737",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 597,
+    "typ": "PSC",
+    "kod": "69162",
+    "vstup": "259162",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "659162"
+  },
+  {
+    "id": 392,
+    "typ": "ICO",
+    "kod": "00276189",
+    "vstup": "0207689",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "02076189"
+  },
+  {
+    "id": 85,
+    "typ": "KOD_OBCE",
+    "kod": "513431",
+    "vstup": "51347371",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "5134731"
+  },
+  {
+    "id": 192,
+    "typ": "KOD_OBCE",
+    "kod": "544752",
+    "vstup": "54457",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "544572"
+  },
+  {
+    "id": 418,
+    "typ": "ICO",
+    "kod": "00234630",
+    "vstup": "0023430",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 711,
+    "typ": "PSC",
+    "kod": "38403",
+    "vstup": "59403",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "39403"
+  },
+  {
+    "id": 680,
+    "typ": "PSC",
+    "kod": "56953",
+    "vstup": "95653",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "59653"
+  },
+  {
+    "id": 506,
+    "typ": "PSC",
+    "kod": "27064",
+    "vstup": "2764",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 813,
+    "typ": "NUTS3",
+    "kod": "CZ032",
+    "vstup": "CZ023H",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "CZ032H"
+  },
+  {
+    "id": 163,
+    "typ": "KOD_OBCE",
+    "kod": "547450",
+    "vstup": "541450",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 691,
+    "typ": "PSC",
+    "kod": "73533",
+    "vstup": "73833",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 200,
+    "typ": "KOD_OBCE",
+    "kod": "565440",
+    "vstup": "3565404",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "565404"
+  },
+  {
+    "id": 337,
+    "typ": "ICO",
+    "kod": "44684967",
+    "vstup": "644684967",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 622,
+    "typ": "PSC",
+    "kod": "56951",
+    "vstup": "56561",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "5651"
+  },
+  {
+    "id": 552,
+    "typ": "PSC",
+    "kod": "39833",
+    "vstup": "379383",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "39383"
+  },
+  {
+    "id": 259,
+    "typ": "ICO",
+    "kod": "00237418",
+    "vstup": "10237418",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 42,
+    "typ": "KOD_OBCE",
+    "kod": "588407",
+    "vstup": "58807",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 190,
+    "typ": "KOD_OBCE",
+    "kod": "544752",
+    "vstup": "52475",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "54475"
+  },
+  {
+    "id": 247,
+    "typ": "ICO",
+    "kod": "00542229",
+    "vstup": "0042223",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "00542223"
+  },
+  {
+    "id": 409,
+    "typ": "ICO",
+    "kod": "00267830",
+    "vstup": "002607830",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 285,
+    "typ": "ICO",
+    "kod": "00543721",
+    "vstup": "0059433721",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "005433721"
+  },
+  {
+    "id": 676,
+    "typ": "PSC",
+    "kod": "56953",
+    "vstup": "56935",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 16,
+    "typ": "KOD_OBCE",
+    "kod": "534935",
+    "vstup": "54335",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "543935"
+  },
+  {
+    "id": 234,
+    "typ": "KOD_OBCE",
+    "kod": "548545",
+    "vstup": "54855",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 585,
+    "typ": "PSC",
+    "kod": "37801",
+    "vstup": "379801",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 338,
+    "typ": "ICO",
+    "kod": "44684967",
+    "vstup": "4468967",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 353,
+    "typ": "ICO",
+    "kod": "00519995",
+    "vstup": "005199954",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 748,
+    "typ": "NUTS3",
+    "kod": "CZ031",
+    "vstup": "CZ301",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 202,
+    "typ": "KOD_OBCE",
+    "kod": "568520",
+    "vstup": "56820",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 233,
+    "typ": "KOD_OBCE",
+    "kod": "548545",
+    "vstup": "5485454",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 94,
+    "typ": "KOD_OBCE",
+    "kod": "533238",
+    "vstup": "332381",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "33238"
+  },
+  {
+    "id": 723,
+    "typ": "NUTS3",
+    "kod": "CZ042",
+    "vstup": "CZ04B",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 551,
+    "typ": "PSC",
+    "kod": "39833",
+    "vstup": "9863",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "39863"
+  },
+  {
+    "id": 615,
+    "typ": "PSC",
+    "kod": "73984",
+    "vstup": "73945",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "73985"
+  },
+  {
+    "id": 317,
+    "typ": "ICO",
+    "kod": "00576018",
+    "vstup": "0057601863",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "005760183"
+  },
+  {
+    "id": 537,
+    "typ": "PSC",
+    "kod": "67125",
+    "vstup": "667125",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 68,
+    "typ": "KOD_OBCE",
+    "kod": "553921",
+    "vstup": "553291",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 231,
+    "typ": "KOD_OBCE",
+    "kod": "545082",
+    "vstup": "9245082",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "945082"
+  },
+  {
+    "id": 157,
+    "typ": "KOD_OBCE",
+    "kod": "587478",
+    "vstup": "7874768",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "5874768"
+  },
+  {
+    "id": 268,
+    "typ": "ICO",
+    "kod": "00581160",
+    "vstup": "00851160",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 220,
+    "typ": "KOD_OBCE",
+    "kod": "545627",
+    "vstup": "554627",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 136,
+    "typ": "KOD_OBCE",
+    "kod": "538817",
+    "vstup": "531887",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "538187"
+  },
+  {
+    "id": 764,
+    "typ": "NUTS3",
+    "kod": "CZ052",
+    "vstup": "CZ502",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 111,
+    "typ": "KOD_OBCE",
+    "kod": "583430",
+    "vstup": "583539",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "583530"
+  },
+  {
+    "id": 796,
+    "typ": "NUTS3",
+    "kod": "CZ010",
+    "vstup": "ZC010",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 753,
+    "typ": "NUTS3",
+    "kod": "CZ072",
+    "vstup": "CZX072",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 614,
+    "typ": "PSC",
+    "kod": "73984",
+    "vstup": "3798",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "7398"
+  },
+  {
+    "id": 162,
+    "typ": "KOD_OBCE",
+    "kod": "547450",
+    "vstup": "54740",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 213,
+    "typ": "KOD_OBCE",
+    "kod": "536911",
+    "vstup": "583691",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "5836911"
+  },
+  {
+    "id": 72,
+    "typ": "KOD_OBCE",
+    "kod": "553921",
+    "vstup": "559322",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "559321"
+  },
+  {
+    "id": 620,
+    "typ": "PSC",
+    "kod": "56951",
+    "vstup": "59651",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 165,
+    "typ": "KOD_OBCE",
+    "kod": "547450",
+    "vstup": "5472420",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "5472450"
+  },
+  {
+    "id": 164,
+    "typ": "KOD_OBCE",
+    "kod": "547450",
+    "vstup": "457450",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 281,
+    "typ": "ICO",
+    "kod": "00543721",
+    "vstup": "900543721",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 598,
+    "typ": "PSC",
+    "kod": "69162",
+    "vstup": "691",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "6916"
+  },
+  {
+    "id": 217,
+    "typ": "KOD_OBCE",
+    "kod": "545627",
+    "vstup": "5456271",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 2,
+    "typ": "KOD_OBCE",
+    "kod": "539473",
+    "vstup": "53947",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 554,
+    "typ": "PSC",
+    "kod": "78975",
+    "vstup": "7975",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 589,
+    "typ": "PSC",
+    "kod": "37801",
+    "vstup": "372301",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "372801"
+  },
+  {
+    "id": 770,
+    "typ": "NUTS3",
+    "kod": "CZ064",
+    "vstup": "CZ04",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 824,
+    "typ": "NUTS3",
+    "kod": "CZ071",
+    "vstup": "CZO017",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "CZ017"
+  },
+  {
+    "id": 573,
+    "typ": "PSC",
+    "kod": "50362",
+    "vstup": "807362",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "507362"
+  },
+  {
+    "id": 278,
+    "typ": "ICO",
+    "kod": "00600687",
+    "vstup": "060687",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "0600687"
+  },
+  {
+    "id": 80,
+    "typ": "KOD_OBCE",
+    "kod": "533432",
+    "vstup": "534632",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "534332"
+  },
+  {
+    "id": 621,
+    "typ": "PSC",
+    "kod": "56951",
+    "vstup": "509451",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "569451"
+  },
+  {
+    "id": 629,
+    "typ": "PSC",
+    "kod": "40703",
+    "vstup": "490730",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "490703"
+  },
+  {
+    "id": 113,
+    "typ": "KOD_OBCE",
+    "kod": "556874",
+    "vstup": "6556874",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 205,
+    "typ": "KOD_OBCE",
+    "kod": "568520",
+    "vstup": "568542",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "5685420"
+  },
+  {
+    "id": 103,
+    "typ": "KOD_OBCE",
+    "kod": "584801",
+    "vstup": "5848008",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "584808"
+  },
+  {
+    "id": 696,
+    "typ": "PSC",
+    "kod": "73533",
+    "vstup": "3353",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "73353"
+  },
+  {
+    "id": 756,
+    "typ": "NUTS3",
+    "kod": "CZ072",
+    "vstup": "CZ702",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 421,
+    "typ": "ICO",
+    "kod": "00234630",
+    "vstup": "02347630",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "002347630"
+  },
+  {
+    "id": 46,
+    "typ": "KOD_OBCE",
+    "kod": "588407",
+    "vstup": "85847",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "58847"
+  },
+  {
+    "id": 386,
+    "typ": "ICO",
+    "kod": "00276189",
+    "vstup": "0027619",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 250,
+    "typ": "ICO",
+    "kod": "00241172",
+    "vstup": "0024117",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 71,
+    "typ": "KOD_OBCE",
+    "kod": "553921",
+    "vstup": "59391",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "593921"
+  },
+  {
+    "id": 443,
+    "typ": "ICO",
+    "kod": "00254274",
+    "vstup": "60254274",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 548,
+    "typ": "PSC",
+    "kod": "39833",
+    "vstup": "39383",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 75,
+    "typ": "KOD_OBCE",
+    "kod": "533432",
+    "vstup": "533632",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 333,
+    "typ": "ICO",
+    "kod": "00378135",
+    "vstup": "030 78135",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "003 78135"
+  },
+  {
+    "id": 655,
+    "typ": "PSC",
+    "kod": "27737",
+    "vstup": "27267",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "27767"
+  },
+  {
+    "id": 260,
+    "typ": "ICO",
+    "kod": "00237418",
+    "vstup": "00237148",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 112,
+    "typ": "KOD_OBCE",
+    "kod": "583430",
+    "vstup": "854330",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "853430"
+  },
+  {
+    "id": 350,
+    "typ": "ICO",
+    "kod": "00283321",
+    "vstup": "023321",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "0283321"
+  },
+  {
+    "id": 732,
+    "typ": "NUTS3",
+    "kod": "CZ063",
+    "vstup": "ZC063",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 466,
+    "typ": "ICO",
+    "kod": "00236012",
+    "vstup": "0023612",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 669,
+    "typ": "PSC",
+    "kod": "34021",
+    "vstup": "040241",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "340241"
+  },
+  {
+    "id": 559,
+    "typ": "PSC",
+    "kod": "78975",
+    "vstup": "78966",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "78965"
+  },
+  {
+    "id": 543,
+    "typ": "PSC",
+    "kod": "67125",
+    "vstup": "5125",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "57125"
+  },
+  {
+    "id": 335,
+    "typ": "ICO",
+    "kod": "00378135",
+    "vstup": "0637135",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "06378135"
+  },
+  {
+    "id": 568,
+    "typ": "PSC",
+    "kod": "41156",
+    "vstup": "14165",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "14156"
+  },
+  {
+    "id": 807,
+    "typ": "NUTS3",
+    "kod": "CZ053",
+    "vstup": "C2Y53",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "CZY53"
+  },
+  {
+    "id": 818,
+    "typ": "NUTS3",
+    "kod": "CZ071",
+    "vstup": "CZ01",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 142,
+    "typ": "KOD_OBCE",
+    "kod": "577928",
+    "vstup": "5792",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "57928"
+  },
+  {
+    "id": 29,
+    "typ": "KOD_OBCE",
+    "kod": "538566",
+    "vstup": "3585616",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "5385616"
+  },
+  {
+    "id": 777,
+    "typ": "NUTS3",
+    "kod": "CZ020",
+    "vstup": "CZ0C20",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 801,
+    "typ": "NUTS3",
+    "kod": "CZ053",
+    "vstup": "KCZ053",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 280,
+    "typ": "ICO",
+    "kod": "00600687",
+    "vstup": "00060867",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "00600867"
+  },
+  {
+    "id": 327,
+    "typ": "ICO",
+    "kod": "00575666",
+    "vstup": "005766646",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "00576666"
+  },
+  {
+    "id": 666,
+    "typ": "PSC",
+    "kod": "34021",
+    "vstup": "3021",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 688,
+    "typ": "PSC",
+    "kod": "43985",
+    "vstup": "48395",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "43895"
+  },
+  {
+    "id": 829,
+    "typ": "NUTS3",
+    "kod": "CZ041",
+    "vstup": "C0041L",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "CZ041L"
+  },
+  {
+    "id": 134,
+    "typ": "KOD_OBCE",
+    "kod": "538817",
+    "vstup": "38717",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "38817"
+  },
+  {
+    "id": 210,
+    "typ": "KOD_OBCE",
+    "kod": "536911",
+    "vstup": "53611",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 774,
+    "typ": "NUTS3",
+    "kod": "CZ064",
+    "vstup": "ZK064",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "Z064"
+  },
+  {
+    "id": 453,
+    "typ": "ICO",
+    "kod": "00242993",
+    "vstup": "0032429943",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "003242993"
+  },
+  {
+    "id": 177,
+    "typ": "KOD_OBCE",
+    "kod": "590380",
+    "vstup": "5903380",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 507,
+    "typ": "PSC",
+    "kod": "27064",
+    "vstup": "27061",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 43,
+    "typ": "KOD_OBCE",
+    "kod": "588407",
+    "vstup": "588408",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 776,
+    "typ": "NUTS3",
+    "kod": "CZ064",
+    "vstup": "CY604",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "CZ604"
+  },
+  {
+    "id": 344,
+    "typ": "ICO",
+    "kod": "44684967",
+    "vstup": "4464867",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "44648967"
+  },
+  {
+    "id": 612,
+    "typ": "PSC",
+    "kod": "73984",
+    "vstup": "79384",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 528,
+    "typ": "PSC",
+    "kod": "46303",
+    "vstup": "6033",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "46033"
+  },
+  {
+    "id": 592,
+    "typ": "PSC",
+    "kod": "37801",
+    "vstup": "738061",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "73801"
+  },
+  {
+    "id": 174,
+    "typ": "KOD_OBCE",
+    "kod": "507261",
+    "vstup": "50771",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "50761"
+  },
+  {
+    "id": 535,
+    "typ": "PSC",
+    "kod": "75366",
+    "vstup": "77362",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "77366"
+  },
+  {
+    "id": 424,
+    "typ": "ICO",
+    "kod": "00234630",
+    "vstup": "006234603",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "00234603"
+  },
+  {
+    "id": 90,
+    "typ": "KOD_OBCE",
+    "kod": "533238",
+    "vstup": "33238",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 665,
+    "typ": "PSC",
+    "kod": "34021",
+    "vstup": "340 21",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 429,
+    "typ": "ICO",
+    "kod": "00637556",
+    "vstup": "120637556",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "020637556"
+  },
+  {
+    "id": 826,
+    "typ": "NUTS3",
+    "kod": "CZ041",
+    "vstup": "CZ01",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 462,
+    "typ": "ICO",
+    "kod": "00296457",
+    "vstup": "00294576",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "0029457"
+  },
+  {
+    "id": 320,
+    "typ": "ICO",
+    "kod": "00576018",
+    "vstup": "0506018",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "05076018"
+  },
+  {
+    "id": 460,
+    "typ": "ICO",
+    "kod": "00296457",
+    "vstup": "00294657",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 74,
+    "typ": "KOD_OBCE",
+    "kod": "533432",
+    "vstup": "53343",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 314,
+    "typ": "ICO",
+    "kod": "00576018",
+    "vstup": "0056018",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 400,
+    "typ": "ICO",
+    "kod": "00256129",
+    "vstup": "0526129",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "00526129"
+  },
+  {
+    "id": 385,
+    "typ": "ICO",
+    "kod": "00276189",
+    "vstup": "002761893",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 67,
+    "typ": "KOD_OBCE",
+    "kod": "553921",
+    "vstup": "552921",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 242,
+    "typ": "ICO",
+    "kod": "00542229",
+    "vstup": "0054229",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 781,
+    "typ": "NUTS3",
+    "kod": "CZ020",
+    "vstup": "CZ2A0",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "CZ02A0"
+  },
+  {
+    "id": 8,
+    "typ": "KOD_OBCE",
+    "kod": "539473",
+    "vstup": "3594703",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "359473"
+  },
+  {
+    "id": 426,
+    "typ": "ICO",
+    "kod": "00637556",
+    "vstup": "0637556",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 277,
+    "typ": "ICO",
+    "kod": "00600687",
+    "vstup": "00606068 7",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "0060068 7"
+  },
+  {
+    "id": 480,
+    "typ": "ICO",
+    "kod": "00276227",
+    "vstup": "00267272",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "00267227"
+  },
+  {
+    "id": 55,
+    "typ": "KOD_OBCE",
+    "kod": "558389",
+    "vstup": "85389",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "858389"
+  },
+  {
+    "id": 631,
+    "typ": "PSC",
+    "kod": "40703",
+    "vstup": "60203",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "40203"
+  },
+  {
+    "id": 767,
+    "typ": "NUTS3",
+    "kod": "CZ052",
+    "vstup": "MZ05W",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "CZ05W"
+  },
+  {
+    "id": 560,
+    "typ": "PSC",
+    "kod": "78975",
+    "vstup": "87957",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "87975"
+  },
+  {
+    "id": 145,
+    "typ": "KOD_OBCE",
+    "kod": "577898",
+    "vstup": "5778978",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 188,
+    "typ": "KOD_OBCE",
+    "kod": "544752",
+    "vstup": "544572",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 155,
+    "typ": "KOD_OBCE",
+    "kod": "587478",
+    "vstup": "987478",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 397,
+    "typ": "ICO",
+    "kod": "00256129",
+    "vstup": "072256129",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "002256129"
+  },
+  {
+    "id": 510,
+    "typ": "PSC",
+    "kod": "27064",
+    "vstup": "7264",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "2764"
+  },
+  {
+    "id": 490,
+    "typ": "PSC",
+    "kod": "58263",
+    "vstup": "5263",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 58,
+    "typ": "KOD_OBCE",
+    "kod": "555215",
+    "vstup": "55525",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 464,
+    "typ": "ICO",
+    "kod": "00296457",
+    "vstup": "00295647",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "00296547"
+  },
+  {
+    "id": 515,
+    "typ": "PSC",
+    "kod": "79816",
+    "vstup": "71816",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 81,
+    "typ": "KOD_OBCE",
+    "kod": "513431",
+    "vstup": "5134301",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 17,
+    "typ": "KOD_OBCE",
+    "kod": "593885",
+    "vstup": "5923885",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 154,
+    "typ": "KOD_OBCE",
+    "kod": "587478",
+    "vstup": "58478",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 108,
+    "typ": "KOD_OBCE",
+    "kod": "583430",
+    "vstup": "583340",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 692,
+    "typ": "PSC",
+    "kod": "73533",
+    "vstup": "73353",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 359,
+    "typ": "ICO",
+    "kod": "00519995",
+    "vstup": "0050995",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "00509995"
+  },
+  {
+    "id": 698,
+    "typ": "PSC",
+    "kod": "56182",
+    "vstup": "6182",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 497,
+    "typ": "PSC",
+    "kod": "29403",
+    "vstup": "295403",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 743,
+    "typ": "NUTS3",
+    "kod": "CZ051",
+    "vstup": "C9551",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "C9051"
+  },
+  {
+    "id": 364,
+    "typ": "ICO",
+    "kod": "00259918",
+    "vstup": "00259981",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 383,
+    "typ": "ICO",
+    "kod": "00296449",
+    "vstup": "0029641",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "00296441"
+  },
+  {
+    "id": 744,
+    "typ": "NUTS3",
+    "kod": "CZ051",
+    "vstup": "CZ50 1",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "CZ501"
+  },
+  {
+    "id": 38,
+    "typ": "KOD_OBCE",
+    "kod": "538418",
+    "vstup": "53481",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "53418"
+  },
+  {
+    "id": 679,
+    "typ": "PSC",
+    "kod": "56953",
+    "vstup": "5193",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "51953"
+  },
+  {
+    "id": 357,
+    "typ": "ICO",
+    "kod": "00519995",
+    "vstup": "0095198995",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "005198995"
+  },
+  {
+    "id": 326,
+    "typ": "ICO",
+    "kod": "00575666",
+    "vstup": "005766",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "0057666"
+  },
+  {
+    "id": 816,
+    "typ": "NUTS3",
+    "kod": "CZ032",
+    "vstup": "ZC32",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "ZC032"
+  },
+  {
+    "id": 741,
+    "typ": "NUTS3",
+    "kod": "CZ051",
+    "vstup": "C0Z5 1",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "CZ05 1"
+  },
+  {
+    "id": 325,
+    "typ": "ICO",
+    "kod": "00575666",
+    "vstup": "005270666",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "005275666"
+  },
+  {
+    "id": 266,
+    "typ": "ICO",
+    "kod": "00581160",
+    "vstup": "0058116",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 700,
+    "typ": "PSC",
+    "kod": "56182",
+    "vstup": "56812",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 740,
+    "typ": "NUTS3",
+    "kod": "CZ051",
+    "vstup": "CZ015",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 201,
+    "typ": "KOD_OBCE",
+    "kod": "568520",
+    "vstup": "5685280",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 347,
+    "typ": "ICO",
+    "kod": "00283321",
+    "vstup": "04283321",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 100,
+    "typ": "KOD_OBCE",
+    "kod": "584801",
+    "vstup": "548801",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 571,
+    "typ": "PSC",
+    "kod": "50362",
+    "vstup": "52362",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 396,
+    "typ": "ICO",
+    "kod": "00256129",
+    "vstup": "00251629",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 451,
+    "typ": "ICO",
+    "kod": "00242993",
+    "vstup": "50242993",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 25,
+    "typ": "KOD_OBCE",
+    "kod": "538566",
+    "vstup": "5386566",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 702,
+    "typ": "PSC",
+    "kod": "56182",
+    "vstup": "95682",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "5682"
+  },
+  {
+    "id": 701,
+    "typ": "PSC",
+    "kod": "56182",
+    "vstup": "565128",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "565182"
+  },
+  {
+    "id": 398,
+    "typ": "ICO",
+    "kod": "00256129",
+    "vstup": "0206129",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "0026129"
+  },
+  {
+    "id": 686,
+    "typ": "PSC",
+    "kod": "43985",
+    "vstup": "5985",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "3985"
+  },
+  {
+    "id": 309,
+    "typ": "ICO",
+    "kod": "00257303",
+    "vstup": "00273039",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "002573039"
+  },
+  {
+    "id": 459,
+    "typ": "ICO",
+    "kod": "00296457",
+    "vstup": "00296157",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 683,
+    "typ": "PSC",
+    "kod": "43985",
+    "vstup": "43988",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 236,
+    "typ": "KOD_OBCE",
+    "kod": "548545",
+    "vstup": "548554",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 152,
+    "typ": "KOD_OBCE",
+    "kod": "577898",
+    "vstup": "5770889",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "577889"
+  },
+  {
+    "id": 36,
+    "typ": "KOD_OBCE",
+    "kod": "538418",
+    "vstup": "538148",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 294,
+    "typ": "ICO",
+    "kod": "00231134",
+    "vstup": "0231334",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "0231134"
+  },
+  {
+    "id": 486,
+    "typ": "PSC",
+    "kod": "28573",
+    "vstup": "2883",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "2873"
+  },
+  {
+    "id": 428,
+    "typ": "ICO",
+    "kod": "00637556",
+    "vstup": "00635756",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 216,
+    "typ": "KOD_OBCE",
+    "kod": "536911",
+    "vstup": "539618",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "539611"
+  },
+  {
+    "id": 509,
+    "typ": "PSC",
+    "kod": "27064",
+    "vstup": "20564",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "270564"
+  },
+  {
+    "id": 434,
+    "typ": "ICO",
+    "kod": "00234681",
+    "vstup": "0023681",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 731,
+    "typ": "NUTS3",
+    "kod": "CZ063",
+    "vstup": "CZ043",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 738,
+    "typ": "NUTS3",
+    "kod": "CZ051",
+    "vstup": "CZ01",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 394,
+    "typ": "ICO",
+    "kod": "00256129",
+    "vstup": "0256129",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 694,
+    "typ": "PSC",
+    "kod": "73533",
+    "vstup": "73653",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "7353"
+  },
+  {
+    "id": 628,
+    "typ": "PSC",
+    "kod": "40703",
+    "vstup": "40073",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 137,
+    "typ": "KOD_OBCE",
+    "kod": "577928",
+    "vstup": "5774928",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 321,
+    "typ": "ICO",
+    "kod": "00575666",
+    "vstup": "005751666",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 35,
+    "typ": "KOD_OBCE",
+    "kod": "538418",
+    "vstup": "538618",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 238,
+    "typ": "KOD_OBCE",
+    "kod": "548545",
+    "vstup": "52545",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "54545"
+  },
+  {
+    "id": 772,
+    "typ": "NUTS3",
+    "kod": "CZ064",
+    "vstup": "CZ604",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 159,
+    "typ": "KOD_OBCE",
+    "kod": "587478",
+    "vstup": "5874709",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "587479"
+  },
+  {
+    "id": 319,
+    "typ": "ICO",
+    "kod": "00576018",
+    "vstup": "03756018",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "03576018"
+  },
+  {
+    "id": 545,
+    "typ": "PSC",
+    "kod": "39833",
+    "vstup": "389833",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 483,
+    "typ": "PSC",
+    "kod": "28573",
+    "vstup": "58573",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 533,
+    "typ": "PSC",
+    "kod": "75366",
+    "vstup": "7538366",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "753866"
+  },
+  {
+    "id": 713,
+    "typ": "PSC",
+    "kod": "46005",
+    "vstup": "468005",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 141,
+    "typ": "KOD_OBCE",
+    "kod": "577928",
+    "vstup": "5775298",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "5775928"
+  },
+  {
+    "id": 522,
+    "typ": "PSC",
+    "kod": "46303",
+    "vstup": "4303",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 387,
+    "typ": "ICO",
+    "kod": "00276189",
+    "vstup": "00276139",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 457,
+    "typ": "ICO",
+    "kod": "00296457",
+    "vstup": "002964571",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 485,
+    "typ": "PSC",
+    "kod": "28573",
+    "vstup": "825973",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "285973"
+  },
+  {
+    "id": 124,
+    "typ": "KOD_OBCE",
+    "kod": "587982",
+    "vstup": "587928",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 716,
+    "typ": "PSC",
+    "kod": "46005",
+    "vstup": "64005",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 408,
+    "typ": "ICO",
+    "kod": "00249530",
+    "vstup": "0025930",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "00245930"
+  },
+  {
+    "id": 92,
+    "typ": "KOD_OBCE",
+    "kod": "533238",
+    "vstup": "533283",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 736,
+    "typ": "NUTS3",
+    "kod": "CZ063",
+    "vstup": "0Z63",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "C0Z63"
+  },
+  {
+    "id": 263,
+    "typ": "ICO",
+    "kod": "00237418",
+    "vstup": "002987418",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "00287418"
+  },
+  {
+    "id": 652,
+    "typ": "PSC",
+    "kod": "27737",
+    "vstup": "72737",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 561,
+    "typ": "PSC",
+    "kod": "41156",
+    "vstup": "411596",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 292,
+    "typ": "ICO",
+    "kod": "00231134",
+    "vstup": "00321134",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 690,
+    "typ": "PSC",
+    "kod": "73533",
+    "vstup": "7333",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 243,
+    "typ": "ICO",
+    "kod": "00542229",
+    "vstup": "00542259",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 802,
+    "typ": "NUTS3",
+    "kod": "CZ053",
+    "vstup": "Z053",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 1,
+    "typ": "KOD_OBCE",
+    "kod": "539473",
+    "vstup": "5394703",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 771,
+    "typ": "NUTS3",
+    "kod": "CZ064",
+    "vstup": "CZ074",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 600,
+    "typ": "PSC",
+    "kod": "69162",
+    "vstup": "696129",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "69612"
+  },
+  {
+    "id": 115,
+    "typ": "KOD_OBCE",
+    "kod": "556874",
+    "vstup": "556674",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 389,
+    "typ": "ICO",
+    "kod": "00276189",
+    "vstup": "002776819",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "002776189"
+  },
+  {
+    "id": 565,
+    "typ": "PSC",
+    "kod": "41156",
+    "vstup": "41216",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "412156"
+  },
+  {
+    "id": 636,
+    "typ": "PSC",
+    "kod": "74266",
+    "vstup": "74626",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 179,
+    "typ": "KOD_OBCE",
+    "kod": "590380",
+    "vstup": "550380",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 12,
+    "typ": "KOD_OBCE",
+    "kod": "534935",
+    "vstup": "354935",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 256,
+    "typ": "ICO",
+    "kod": "00241172",
+    "vstup": "0204172",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "02041172"
+  },
+  {
+    "id": 582,
+    "typ": "PSC",
+    "kod": "25901",
+    "vstup": "2900",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "2901"
+  },
+  {
+    "id": 739,
+    "typ": "NUTS3",
+    "kod": "CZ051",
+    "vstup": "CI051",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 607,
+    "typ": "PSC",
+    "kod": "58242",
+    "vstup": "682424",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "68242"
+  },
+  {
+    "id": 221,
+    "typ": "KOD_OBCE",
+    "kod": "545627",
+    "vstup": "54569272",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "5456272"
+  },
+  {
+    "id": 703,
+    "typ": "PSC",
+    "kod": "56182",
+    "vstup": "56163",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "56162"
+  },
+  {
+    "id": 98,
+    "typ": "KOD_OBCE",
+    "kod": "584801",
+    "vstup": "58481",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 352,
+    "typ": "ICO",
+    "kod": "00283321",
+    "vstup": "050283312",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "00283312"
+  },
+  {
+    "id": 175,
+    "typ": "KOD_OBCE",
+    "kod": "507261",
+    "vstup": "507623",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "507263"
+  },
+  {
+    "id": 720,
+    "typ": "PSC",
+    "kod": "46005",
+    "vstup": "4650",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "46050"
+  },
+  {
+    "id": 178,
+    "typ": "KOD_OBCE",
+    "kod": "590380",
+    "vstup": "59080",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 232,
+    "typ": "KOD_OBCE",
+    "kod": "545082",
+    "vstup": "540542",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "540582"
+  },
+  {
+    "id": 520,
+    "typ": "PSC",
+    "kod": "79816",
+    "vstup": "97186",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "79186"
+  },
+  {
+    "id": 411,
+    "typ": "ICO",
+    "kod": "00267830",
+    "vstup": "00767830",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 693,
+    "typ": "PSC",
+    "kod": "73533",
+    "vstup": "375233",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "735233"
+  },
+  {
+    "id": 521,
+    "typ": "PSC",
+    "kod": "46303",
+    "vstup": "464303",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 553,
+    "typ": "PSC",
+    "kod": "78975",
+    "vstup": "789075",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 304,
+    "typ": "ICO",
+    "kod": "00235741",
+    "vstup": "0023714",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "00235714"
+  },
+  {
+    "id": 150,
+    "typ": "KOD_OBCE",
+    "kod": "577898",
+    "vstup": "57879",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "57789"
+  },
+  {
+    "id": 471,
+    "typ": "ICO",
+    "kod": "00236012",
+    "vstup": "002366129",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "00236612"
+  },
+  {
+    "id": 186,
+    "typ": "KOD_OBCE",
+    "kod": "544752",
+    "vstup": "54452",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 788,
+    "typ": "NUTS3",
+    "kod": "CZ080",
+    "vstup": "CZ008",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 574,
+    "typ": "PSC",
+    "kod": "50362",
+    "vstup": "53462",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "5362"
+  },
+  {
+    "id": 727,
+    "typ": "NUTS3",
+    "kod": "CZ042",
+    "vstup": "CSZ0F2",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "CZ0F2"
+  },
+  {
+    "id": 307,
+    "typ": "ICO",
+    "kod": "00257303",
+    "vstup": "00252303",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 351,
+    "typ": "ICO",
+    "kod": "00283321",
+    "vstup": "00183381",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "00283381"
+  },
+  {
+    "id": 171,
+    "typ": "KOD_OBCE",
+    "kod": "507261",
+    "vstup": "557261",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 83,
+    "typ": "KOD_OBCE",
+    "kod": "513431",
+    "vstup": "513731",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 660,
+    "typ": "PSC",
+    "kod": "38281",
+    "vstup": "38218",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 3,
+    "typ": "KOD_OBCE",
+    "kod": "539473",
+    "vstup": "530473",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 30,
+    "typ": "KOD_OBCE",
+    "kod": "538566",
+    "vstup": "53596",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "53566"
+  },
+  {
+    "id": 745,
+    "typ": "NUTS3",
+    "kod": "CZ031",
+    "vstup": "2CZ031",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 419,
+    "typ": "ICO",
+    "kod": "00234630",
+    "vstup": "00235630",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 430,
+    "typ": "ICO",
+    "kod": "00637556",
+    "vstup": "00613756",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "0063756"
+  },
+  {
+    "id": 349,
+    "typ": "ICO",
+    "kod": "00283321",
+    "vstup": "008243321",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "002843321"
+  },
+  {
+    "id": 814,
+    "typ": "NUTS3",
+    "kod": "CZ032",
+    "vstup": "TCZ32",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "CZ32"
+  },
+  {
+    "id": 657,
+    "typ": "PSC",
+    "kod": "38281",
+    "vstup": "328281",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 782,
+    "typ": "NUTS3",
+    "kod": "CZ020",
+    "vstup": "C120",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "CZ20"
+  },
+  {
+    "id": 222,
+    "typ": "KOD_OBCE",
+    "kod": "545627",
+    "vstup": "54576",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "54567"
+  },
+  {
+    "id": 828,
+    "typ": "NUTS3",
+    "kod": "CZ041",
+    "vstup": "C0Z41",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 356,
+    "typ": "ICO",
+    "kod": "00519995",
+    "vstup": "00159995",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 525,
+    "typ": "PSC",
+    "kod": "46303",
+    "vstup": "4603073",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "463073"
+  },
+  {
+    "id": 797,
+    "typ": "NUTS3",
+    "kod": "CZ010",
+    "vstup": "SCAZ010",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "SCZ010"
+  },
+  {
+    "id": 185,
+    "typ": "KOD_OBCE",
+    "kod": "544752",
+    "vstup": "1544752",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 417,
+    "typ": "ICO",
+    "kod": "00234630",
+    "vstup": "600234630",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 99,
+    "typ": "KOD_OBCE",
+    "kod": "584801",
+    "vstup": "584805",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 458,
+    "typ": "ICO",
+    "kod": "00296457",
+    "vstup": "0296457",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 57,
+    "typ": "KOD_OBCE",
+    "kod": "555215",
+    "vstup": "6555215",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 601,
+    "typ": "PSC",
+    "kod": "58242",
+    "vstup": "581242",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 15,
+    "typ": "KOD_OBCE",
+    "kod": "534935",
+    "vstup": "834932",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "534932"
+  },
+  {
+    "id": 638,
+    "typ": "PSC",
+    "kod": "74266",
+    "vstup": "266",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "7266"
+  },
+  {
+    "id": 726,
+    "typ": "NUTS3",
+    "kod": "CZ042",
+    "vstup": "C42",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "CZ42"
+  },
+  {
+    "id": 360,
+    "typ": "ICO",
+    "kod": "00519995",
+    "vstup": "00531995",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "00591995"
+  },
+  {
+    "id": 729,
+    "typ": "NUTS3",
+    "kod": "CZ063",
+    "vstup": "NCZ063",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 787,
+    "typ": "NUTS3",
+    "kod": "CZ080",
+    "vstup": "CN080",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 65,
+    "typ": "KOD_OBCE",
+    "kod": "553921",
+    "vstup": "5053921",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 284,
+    "typ": "ICO",
+    "kod": "00543721",
+    "vstup": "00543271",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 6,
+    "typ": "KOD_OBCE",
+    "kod": "539473",
+    "vstup": "59437",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "59473"
+  },
+  {
+    "id": 88,
+    "typ": "KOD_OBCE",
+    "kod": "513431",
+    "vstup": "51313",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "513413"
+  },
+  {
+    "id": 662,
+    "typ": "PSC",
+    "kod": "38281",
+    "vstup": "32381",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "3281"
+  },
+  {
+    "id": 329,
+    "typ": "ICO",
+    "kod": "00378135",
+    "vstup": "000378135",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 786,
+    "typ": "NUTS3",
+    "kod": "CZ080",
+    "vstup": "CZ00",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 374,
+    "typ": "ICO",
+    "kod": "00636223",
+    "vstup": "0606223",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "0066223"
+  },
+  {
+    "id": 823,
+    "typ": "NUTS3",
+    "kod": "CZ071",
+    "vstup": "CZ0M",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "CZ07M"
+  },
+  {
+    "id": 609,
+    "typ": "PSC",
+    "kod": "73984",
+    "vstup": "7 3984",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 273,
+    "typ": "ICO",
+    "kod": "00600687",
+    "vstup": "006006 87",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 49,
+    "typ": "KOD_OBCE",
+    "kod": "558389",
+    "vstup": "5583289",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 117,
+    "typ": "KOD_OBCE",
+    "kod": "556874",
+    "vstup": "55565874",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "5556874"
+  },
+  {
+    "id": 127,
+    "typ": "KOD_OBCE",
+    "kod": "587982",
+    "vstup": "587921",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "587912"
+  },
+  {
+    "id": 47,
+    "typ": "KOD_OBCE",
+    "kod": "588407",
+    "vstup": "5878408",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "588408"
+  },
+  {
+    "id": 209,
+    "typ": "KOD_OBCE",
+    "kod": "536911",
+    "vstup": "536 911",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 197,
+    "typ": "KOD_OBCE",
+    "kod": "565440",
+    "vstup": "675440",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "5675440"
+  },
+  {
+    "id": 588,
+    "typ": "PSC",
+    "kod": "37801",
+    "vstup": "37081",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 498,
+    "typ": "PSC",
+    "kod": "29403",
+    "vstup": "2943",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 639,
+    "typ": "PSC",
+    "kod": "74266",
+    "vstup": "47262",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "74262"
+  },
+  {
+    "id": 473,
+    "typ": "ICO",
+    "kod": "00276227",
+    "vstup": "006276227",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 303,
+    "typ": "ICO",
+    "kod": "00235741",
+    "vstup": "001735741",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "00135741"
+  },
+  {
+    "id": 441,
+    "typ": "ICO",
+    "kod": "00254274",
+    "vstup": "002548274",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 206,
+    "typ": "KOD_OBCE",
+    "kod": "568520",
+    "vstup": "56825",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "56852"
+  },
+  {
+    "id": 395,
+    "typ": "ICO",
+    "kod": "00256129",
+    "vstup": "09256129",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 339,
+    "typ": "ICO",
+    "kod": "44684967",
+    "vstup": "44684667",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 370,
+    "typ": "ICO",
+    "kod": "00636223",
+    "vstup": "0063623",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 249,
+    "typ": "ICO",
+    "kod": "00241172",
+    "vstup": "002411782",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 508,
+    "typ": "PSC",
+    "kod": "27064",
+    "vstup": "27046",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 752,
+    "typ": "NUTS3",
+    "kod": "CZ031",
+    "vstup": "CZ13",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "CZ013"
+  },
+  {
+    "id": 384,
+    "typ": "ICO",
+    "kod": "00296449",
+    "vstup": "00924649",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "00294649"
+  },
+  {
+    "id": 135,
+    "typ": "KOD_OBCE",
+    "kod": "538817",
+    "vstup": "5328837",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "538837"
+  },
+  {
+    "id": 546,
+    "typ": "PSC",
+    "kod": "39833",
+    "vstup": "9833",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 31,
+    "typ": "KOD_OBCE",
+    "kod": "538566",
+    "vstup": "58586",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "538586"
+  },
+  {
+    "id": 616,
+    "typ": "PSC",
+    "kod": "73984",
+    "vstup": "379584",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "37984"
+  },
+  {
+    "id": 747,
+    "typ": "NUTS3",
+    "kod": "CZ031",
+    "vstup": "CZ0L1",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 118,
+    "typ": "KOD_OBCE",
+    "kod": "556874",
+    "vstup": "55634",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "55674"
+  },
+  {
+    "id": 431,
+    "typ": "ICO",
+    "kod": "00637556",
+    "vstup": "00367506",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "00637506"
+  },
+  {
+    "id": 765,
+    "typ": "NUTS3",
+    "kod": "CZ052",
+    "vstup": "C0Z520",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "CZ0520"
+  },
+  {
+    "id": 623,
+    "typ": "PSC",
+    "kod": "56951",
+    "vstup": "6691",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "66951"
+  },
+  {
+    "id": 586,
+    "typ": "PSC",
+    "kod": "37801",
+    "vstup": "3801",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 831,
+    "typ": "NUTS3",
+    "kod": "CZ041",
+    "vstup": "8CZN41",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "CZN41"
+  },
+  {
+    "id": 749,
+    "typ": "NUTS3",
+    "kod": "CZ031",
+    "vstup": "CFZJ031",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "CZJ031"
+  },
+  {
+    "id": 149,
+    "typ": "KOD_OBCE",
+    "kod": "577898",
+    "vstup": "7577891",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "7577898"
+  },
+  {
+    "id": 832,
+    "typ": "NUTS3",
+    "kod": "CZ041",
+    "vstup": "CZ410",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "CZ401"
+  },
+  {
+    "id": 470,
+    "typ": "ICO",
+    "kod": "00236012",
+    "vstup": "0026301",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "0023601"
+  },
+  {
+    "id": 496,
+    "typ": "PSC",
+    "kod": "58263",
+    "vstup": "58326",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "58236"
+  },
+  {
+    "id": 699,
+    "typ": "PSC",
+    "kod": "56182",
+    "vstup": "56132",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 39,
+    "typ": "KOD_OBCE",
+    "kod": "538418",
+    "vstup": "5384383",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "538438"
+  },
+  {
+    "id": 461,
+    "typ": "ICO",
+    "kod": "00296457",
+    "vstup": "00264957",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "002964957"
+  },
+  {
+    "id": 147,
+    "typ": "KOD_OBCE",
+    "kod": "577898",
+    "vstup": "507898",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 183,
+    "typ": "KOD_OBCE",
+    "kod": "590380",
+    "vstup": "690080",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "690380"
+  },
+  {
+    "id": 633,
+    "typ": "PSC",
+    "kod": "74266",
+    "vstup": "274266",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 10,
+    "typ": "KOD_OBCE",
+    "kod": "534935",
+    "vstup": "53493",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 283,
+    "typ": "ICO",
+    "kod": "00543721",
+    "vstup": "08543721",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 800,
+    "typ": "NUTS3",
+    "kod": "CZ010",
+    "vstup": "M0Z10",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "C0Z10"
+  },
+  {
+    "id": 84,
+    "typ": "KOD_OBCE",
+    "kod": "513431",
+    "vstup": "513341",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 721,
+    "typ": "NUTS3",
+    "kod": "CZ042",
+    "vstup": "CZY042",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 544,
+    "typ": "PSC",
+    "kod": "67125",
+    "vstup": "76215",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "76125"
+  },
+  {
+    "id": 131,
+    "typ": "KOD_OBCE",
+    "kod": "538817",
+    "vstup": "535817",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 208,
+    "typ": "KOD_OBCE",
+    "kod": "568520",
+    "vstup": "562250",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "568250"
+  },
+  {
+    "id": 687,
+    "typ": "PSC",
+    "kod": "43985",
+    "vstup": "3905",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "43905"
+  },
+  {
+    "id": 569,
+    "typ": "PSC",
+    "kod": "50362",
+    "vstup": "507362",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 468,
+    "typ": "ICO",
+    "kod": "00236012",
+    "vstup": "00326012",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 779,
+    "typ": "NUTS3",
+    "kod": "CZ020",
+    "vstup": "CZ021",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 415,
+    "typ": "ICO",
+    "kod": "00267830",
+    "vstup": "00627630",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "00267630"
+  },
+  {
+    "id": 361,
+    "typ": "ICO",
+    "kod": "00259918",
+    "vstup": "002559918",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 324,
+    "typ": "ICO",
+    "kod": "00575666",
+    "vstup": "05075666",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 758,
+    "typ": "NUTS3",
+    "kod": "CZ072",
+    "vstup": "CZ017",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "CZ07"
+  },
+  {
+    "id": 725,
+    "typ": "NUTS3",
+    "kod": "CZ042",
+    "vstup": "CZ2402",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "CZ2042"
+  },
+  {
+    "id": 61,
+    "typ": "KOD_OBCE",
+    "kod": "555215",
+    "vstup": "5 5 5215",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "55 5215"
+  },
+  {
+    "id": 653,
+    "typ": "PSC",
+    "kod": "27737",
+    "vstup": "78737",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "278737"
+  },
+  {
+    "id": 477,
+    "typ": "ICO",
+    "kod": "00276227",
+    "vstup": "00262271",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "002762271"
+  },
+  {
+    "id": 432,
+    "typ": "ICO",
+    "kod": "00637556",
+    "vstup": "0673556",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "00673556"
+  },
+  {
+    "id": 237,
+    "typ": "KOD_OBCE",
+    "kod": "548545",
+    "vstup": "4585415",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "5485415"
+  },
+  {
+    "id": 95,
+    "typ": "KOD_OBCE",
+    "kod": "533238",
+    "vstup": "530231",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "533231"
+  },
+  {
+    "id": 516,
+    "typ": "PSC",
+    "kod": "79816",
+    "vstup": "97816",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 780,
+    "typ": "NUTS3",
+    "kod": "CZ020",
+    "vstup": "C0Z20",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 590,
+    "typ": "PSC",
+    "kod": "37801",
+    "vstup": "3071",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "3701"
+  },
+  {
+    "id": 132,
+    "typ": "KOD_OBCE",
+    "kod": "538817",
+    "vstup": "538187",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 643,
+    "typ": "PSC",
+    "kod": "26301",
+    "vstup": "28301",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 463,
+    "typ": "ICO",
+    "kod": "00296457",
+    "vstup": "00298459",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "00296459"
+  },
+  {
+    "id": 391,
+    "typ": "ICO",
+    "kod": "00276189",
+    "vstup": "000761 89",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "00076189"
+  },
+  {
+    "id": 557,
+    "typ": "PSC",
+    "kod": "78975",
+    "vstup": "7819715",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "781975"
+  },
+  {
+    "id": 644,
+    "typ": "PSC",
+    "kod": "26301",
+    "vstup": "26031",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 181,
+    "typ": "KOD_OBCE",
+    "kod": "590380",
+    "vstup": "59270380",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "5920380"
+  },
+  {
+    "id": 790,
+    "typ": "NUTS3",
+    "kod": "CZ080",
+    "vstup": "C0J80",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "C080"
+  },
+  {
+    "id": 366,
+    "typ": "ICO",
+    "kod": "00259918",
+    "vstup": "005991",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "0025991"
+  },
+  {
+    "id": 465,
+    "typ": "ICO",
+    "kod": "00236012",
+    "vstup": "003236012",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 73,
+    "typ": "KOD_OBCE",
+    "kod": "533432",
+    "vstup": "5334532",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 416,
+    "typ": "ICO",
+    "kod": "00267830",
+    "vstup": "090268730",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "00268730"
+  },
+  {
+    "id": 13,
+    "typ": "KOD_OBCE",
+    "kod": "534935",
+    "vstup": "53249305",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "5324935"
+  },
+  {
+    "id": 442,
+    "typ": "ICO",
+    "kod": "00254274",
+    "vstup": "0054274",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 381,
+    "typ": "ICO",
+    "kod": "00296449",
+    "vstup": "9060296449",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "900296449"
+  },
+  {
+    "id": 262,
+    "typ": "ICO",
+    "kod": "00237418",
+    "vstup": "0623718",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "zamena"
+    ],
+    "mezivysledek": "0023718"
+  },
+  {
+    "id": 577,
+    "typ": "PSC",
+    "kod": "25901",
+    "vstup": "253901",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 91,
+    "typ": "KOD_OBCE",
+    "kod": "533238",
+    "vstup": "533232",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 228,
+    "typ": "KOD_OBCE",
+    "kod": "545082",
+    "vstup": "540582",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 375,
+    "typ": "ICO",
+    "kod": "00636223",
+    "vstup": "906362323",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vlozeni"
+    ],
+    "mezivysledek": "90636223"
+  },
+  {
+    "id": 549,
+    "typ": "PSC",
+    "kod": "39833",
+    "vstup": "4 9833",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "3 9833"
+  },
+  {
+    "id": 414,
+    "typ": "ICO",
+    "kod": "00267830",
+    "vstup": "002670",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "0026730"
+  },
+  {
+    "id": 531,
+    "typ": "PSC",
+    "kod": "75366",
+    "vstup": "55366",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 60,
+    "typ": "KOD_OBCE",
+    "kod": "555215",
+    "vstup": "555251",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 712,
+    "typ": "PSC",
+    "kod": "38403",
+    "vstup": "34830",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "38430"
+  },
+  {
+    "id": 295,
+    "typ": "ICO",
+    "kod": "00231134",
+    "vstup": "0271134",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "00271134"
+  },
+  {
+    "id": 297,
+    "typ": "ICO",
+    "kod": "00235741",
+    "vstup": "002357414",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 737,
+    "typ": "NUTS3",
+    "kod": "CZ051",
+    "vstup": "CZ051N",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 630,
+    "typ": "PSC",
+    "kod": "40703",
+    "vstup": "47034",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "4703"
+  },
+  {
+    "id": 435,
+    "typ": "ICO",
+    "kod": "00234681",
+    "vstup": "01234681",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 264,
+    "typ": "ICO",
+    "kod": "00237418",
+    "vstup": "0023781",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "00237481"
+  },
+  {
+    "id": 287,
+    "typ": "ICO",
+    "kod": "00543721",
+    "vstup": "00584721",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "prohozeni"
+    ],
+    "mezivysledek": "00548721"
+  },
+  {
+    "id": 69,
+    "typ": "KOD_OBCE",
+    "kod": "553921",
+    "vstup": "5593218",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "5539218"
+  },
+  {
+    "id": 86,
+    "typ": "KOD_OBCE",
+    "kod": "513431",
+    "vstup": "54331",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "53431"
+  },
+  {
+    "id": 649,
+    "typ": "PSC",
+    "kod": "27737",
+    "vstup": "277537",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 733,
+    "typ": "NUTS3",
+    "kod": "CZ063",
+    "vstup": "7ZC063",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "7CZ063"
+  },
+  {
+    "id": 751,
+    "typ": "NUTS3",
+    "kod": "CZ031",
+    "vstup": "CZR30",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "CZ030"
+  },
+  {
+    "id": 635,
+    "typ": "PSC",
+    "kod": "74266",
+    "vstup": "74226",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 128,
+    "typ": "KOD_OBCE",
+    "kod": "587982",
+    "vstup": "509782",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "589782"
+  },
+  {
+    "id": 107,
+    "typ": "KOD_OBCE",
+    "kod": "583430",
+    "vstup": "583130",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 56,
+    "typ": "KOD_OBCE",
+    "kod": "558389",
+    "vstup": "5583958",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "558398"
+  },
+  {
+    "id": 199,
+    "typ": "KOD_OBCE",
+    "kod": "565440",
+    "vstup": "578440",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "575440"
+  },
+  {
+    "id": 708,
+    "typ": "PSC",
+    "kod": "38403",
+    "vstup": "83403",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 402,
+    "typ": "ICO",
+    "kod": "00249530",
+    "vstup": "0024530",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 315,
+    "typ": "ICO",
+    "kod": "00576018",
+    "vstup": "07576018",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 827,
+    "typ": "NUTS3",
+    "kod": "CZ041",
+    "vstup": "CJ041",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 229,
+    "typ": "KOD_OBCE",
+    "kod": "545082",
+    "vstup": "549582",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "5495082"
+  },
+  {
+    "id": 121,
+    "typ": "KOD_OBCE",
+    "kod": "587982",
+    "vstup": "5879582",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 19,
+    "typ": "KOD_OBCE",
+    "kod": "593885",
+    "vstup": "533885",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 587,
+    "typ": "PSC",
+    "kod": "37801",
+    "vstup": "37811",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 750,
+    "typ": "NUTS3",
+    "kod": "CZ031",
+    "vstup": "CZ30",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "prohozeni"
+    ],
+    "mezivysledek": "CZ03"
+  },
+  {
+    "id": 66,
+    "typ": "KOD_OBCE",
+    "kod": "553921",
+    "vstup": "55391",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 48,
+    "typ": "KOD_OBCE",
+    "kod": "588407",
+    "vstup": "85807",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "858407"
+  },
+  {
+    "id": 448,
+    "typ": "ICO",
+    "kod": "00254274",
+    "vstup": "0025247",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "00254247"
+  },
+  {
+    "id": 158,
+    "typ": "KOD_OBCE",
+    "kod": "587478",
+    "vstup": "5874",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "58747"
+  },
+  {
+    "id": 276,
+    "typ": "ICO",
+    "kod": "00600687",
+    "vstup": "00600678",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 252,
+    "typ": "ICO",
+    "kod": "00241172",
+    "vstup": "00241712",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 379,
+    "typ": "ICO",
+    "kod": "00296449",
+    "vstup": "00296049",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 33,
+    "typ": "KOD_OBCE",
+    "kod": "538418",
+    "vstup": "5384185",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 697,
+    "typ": "PSC",
+    "kod": "56182",
+    "vstup": "561682",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 258,
+    "typ": "ICO",
+    "kod": "00237418",
+    "vstup": "0037418",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 146,
+    "typ": "KOD_OBCE",
+    "kod": "577898",
+    "vstup": "57798",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 539,
+    "typ": "PSC",
+    "kod": "67125",
+    "vstup": "67122",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 109,
+    "typ": "KOD_OBCE",
+    "kod": "583430",
+    "vstup": "585340",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "5853430"
+  },
+  {
+    "id": 245,
+    "typ": "ICO",
+    "kod": "00542229",
+    "vstup": "6005422729",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "005422729"
+  },
+  {
+    "id": 715,
+    "typ": "PSC",
+    "kod": "46005",
+    "vstup": "06005",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 97,
+    "typ": "KOD_OBCE",
+    "kod": "584801",
+    "vstup": "5848018",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 572,
+    "typ": "PSC",
+    "kod": "50362",
+    "vstup": "05362",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 775,
+    "typ": "NUTS3",
+    "kod": "CZ064",
+    "vstup": "CZ0L",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "CZ06L"
+  },
+  {
+    "id": 78,
+    "typ": "KOD_OBCE",
+    "kod": "533432",
+    "vstup": "535343",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "53343"
+  },
+  {
+    "id": 348,
+    "typ": "ICO",
+    "kod": "00283321",
+    "vstup": "00283231",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 87,
+    "typ": "KOD_OBCE",
+    "kod": "513431",
+    "vstup": "579431",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "zamena"
+    ],
+    "mezivysledek": "519431"
+  },
+  {
+    "id": 226,
+    "typ": "KOD_OBCE",
+    "kod": "545082",
+    "vstup": "55082",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 618,
+    "typ": "PSC",
+    "kod": "56951",
+    "vstup": "5651",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 487,
+    "typ": "PSC",
+    "kod": "28573",
+    "vstup": "2773",
+    "chyby": 2,
+    "operace": [
+      "zamena",
+      "vynechani"
+    ],
+    "mezivysledek": "28773"
+  },
+  {
+    "id": 286,
+    "typ": "ICO",
+    "kod": "00543721",
+    "vstup": "005471",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "0054371"
+  },
+  {
+    "id": 59,
+    "typ": "KOD_OBCE",
+    "kod": "555215",
+    "vstup": "555225",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 678,
+    "typ": "PSC",
+    "kod": "56953",
+    "vstup": "58695",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "5695"
+  },
+  {
+    "id": 20,
+    "typ": "KOD_OBCE",
+    "kod": "593885",
+    "vstup": "953885",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 613,
+    "typ": "PSC",
+    "kod": "73984",
+    "vstup": "07398",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "073984"
+  },
+  {
+    "id": 596,
+    "typ": "PSC",
+    "kod": "69162",
+    "vstup": "69126",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 203,
+    "typ": "KOD_OBCE",
+    "kod": "568520",
+    "vstup": "561520",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 9,
+    "typ": "KOD_OBCE",
+    "kod": "534935",
+    "vstup": "53 4935",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 126,
+    "typ": "KOD_OBCE",
+    "kod": "587982",
+    "vstup": "058792",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vlozeni"
+    ],
+    "mezivysledek": "58792"
+  },
+  {
+    "id": 120,
+    "typ": "KOD_OBCE",
+    "kod": "556874",
+    "vstup": "55847",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vynechani"
+    ],
+    "mezivysledek": "556847"
+  },
+  {
+    "id": 472,
+    "typ": "ICO",
+    "kod": "00236012",
+    "vstup": "00326032",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "00326012"
+  },
+  {
+    "id": 130,
+    "typ": "KOD_OBCE",
+    "kod": "538817",
+    "vstup": "53881",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 595,
+    "typ": "PSC",
+    "kod": "69162",
+    "vstup": "61162",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 518,
+    "typ": "PSC",
+    "kod": "79816",
+    "vstup": "798",
+    "chyby": 2,
+    "operace": [
+      "vynechani",
+      "vynechani"
+    ],
+    "mezivysledek": "7986"
+  },
+  {
+    "id": 425,
+    "typ": "ICO",
+    "kod": "00637556",
+    "vstup": "006375565",
+    "chyby": 1,
+    "operace": [
+      "vlozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 272,
+    "typ": "ICO",
+    "kod": "00581160",
+    "vstup": "30581610",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "zamena"
+    ],
+    "mezivysledek": "00581610"
+  },
+  {
+    "id": 365,
+    "typ": "ICO",
+    "kod": "00259918",
+    "vstup": "052591918",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "zamena"
+    ],
+    "mezivysledek": "002591918"
+  },
+  {
+    "id": 405,
+    "typ": "ICO",
+    "kod": "00249530",
+    "vstup": "003245930",
+    "chyby": 2,
+    "operace": [
+      "vlozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "003249530"
+  },
+  {
+    "id": 530,
+    "typ": "PSC",
+    "kod": "75366",
+    "vstup": "7566",
+    "chyby": 1,
+    "operace": [
+      "vynechani"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 312,
+    "typ": "ICO",
+    "kod": "00257303",
+    "vstup": "00527033",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "prohozeni"
+    ],
+    "mezivysledek": "00527303"
+  },
+  {
+    "id": 180,
+    "typ": "KOD_OBCE",
+    "kod": "590380",
+    "vstup": "950380",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 707,
+    "typ": "PSC",
+    "kod": "38403",
+    "vstup": "38408",
+    "chyby": 1,
+    "operace": [
+      "zamena"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 140,
+    "typ": "KOD_OBCE",
+    "kod": "577928",
+    "vstup": "757928",
+    "chyby": 1,
+    "operace": [
+      "prohozeni"
+    ],
+    "mezivysledek": null
+  },
+  {
+    "id": 656,
+    "typ": "PSC",
+    "kod": "27737",
+    "vstup": "227377",
+    "chyby": 2,
+    "operace": [
+      "prohozeni",
+      "vlozeni"
+    ],
+    "mezivysledek": "27377"
+  }
+]
