@@ -6,6 +6,9 @@ from pathlib import Path
 import sys
 from typing import Dict, List, Optional, Tuple
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from nazvy import vycistit_nazev
+
 SLOZKA_PUVODNI = Path(__file__).resolve().parent.parent / "tabulky"
 SLOZKA_NOVE = Path(__file__).resolve().parent.parent / "tabulky_nove"
 # Soubor: (používané sloupce, oddělovač, kódování).
@@ -51,11 +54,7 @@ def nacist_pouzivane_hodnoty(soubor: Path) -> List[Tuple[str, ...]]:
             if soubor.name in ("CIS0100_CS.csv", "CIS0101_CS.csv") and hodnoty["text"] == "Extra-Regio":
                 continue
             if soubor.name == "VAZ0043_0101_CS.csv":
-                # Stejné čištění názvu obce jako main.vycistit_nazev.
-                for predpona in ("Hlavní město ", "Statutární město ", "Město ", "Městys ", "Obec "):
-                    if hodnoty["text1"].startswith(predpona):
-                        hodnoty["text1"] = hodnoty["text1"][len(predpona):]
-                        break
+                hodnoty["text1"] = vycistit_nazev(hodnoty["text1"])
             if soubor.name == "zv_cobce_psc.csv":
                 hodnoty["psc"] = hodnoty["psc"].replace(" ", "")
             if soubor.name == "wikidata_obce.csv" and hodnoty["qcode"].startswith("q"):
