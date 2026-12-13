@@ -1,0 +1,30 @@
+name: obec-finder-testy
+
+services:
+  db:
+    image: postgres:15
+    attach: false
+    environment:
+      POSTGRES_DB: test_odevzdani
+      POSTGRES_PASSWORD: test
+    tmpfs:
+      - /var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "test_odevzdani"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+  tests:
+    build:
+      context: ./tests_odevzdani
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_NAME: test_odevzdani
+      DB_USER: postgres
+      DB_PASS: test
+    volumes:
+      - .:/app:ro
