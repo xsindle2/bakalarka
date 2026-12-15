@@ -66,14 +66,18 @@ je s dosud používanými CSV v `tabulky/`. Podle výsledku aktualizuje
 doplňkové identifikátory nebo sestaví nové schéma s územní hierarchií.
 Nové schéma se zpřístupní až po úspěšném potvrzení jeho importu.
 
+Kód ve složce `sprava_dat/stahovani/` připravuje vstupní soubory.
+Moduly ve `sprava_dat/importy/` z nich sestavují územní hierarchii
+a přiřazují identifikátory. Průběh řídí `sprava_dat/aktualizovat_data.py`.
+
 ## Testy a měření
 
 Automatizované testy spusťte z adresáře `obec-finder-v1/`. Používají
 samostatnou dočasnou databázi PostgreSQL.
 
 ```sh
-docker compose -f compose.tests.yml up --build --exit-code-from tests
-docker compose -f compose.tests.yml down
+docker compose -f tests_odevzdani/compose.yml up --build --exit-code-from tests
+docker compose -f tests_odevzdani/compose.yml down
 ```
 
 Podrobnosti jsou v [návodu k testům](obec-finder-v1/tests_odevzdani/README.md).

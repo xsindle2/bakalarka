@@ -1,4 +1,4 @@
-"""Nahrazení IČO obcí v existujícím datovém schématu z místního CSV."""
+"""Nahrazení IČO pražských městských částí v existujícím datovém schématu z místního CSV."""
 
 import csv
 import json
@@ -9,43 +9,43 @@ from typing import Dict
 
 import psycopg2
 from psycopg2 import sql
-from chyby_importu import ChybaZdrojovychDat
+from sprava_dat.importy.chyby_importu import ChybaZdrojovychDat
 from databaze import pripojit_databazi
 
-SOUBOR_ICO = Path(__file__).resolve().parent.parent / "tabulky" / "ico_obce.csv"
+SOUBOR_ICO = Path(__file__).resolve().parents[2] / "tabulky" / "ico_mestske_casti.csv"
 CILOVE_SCHEMA = "data_pracovni"
 
 
-def nahradit_ico_obci(
+def nahradit_ico_mestskych_casti(
     cursor: psycopg2.extensions.cursor, soubor: Path, schema: str
 ) -> Dict[str, object]:
-    """Připraví párování a nahradí obecní IČO; transakci řídí volající."""
+    """Připraví párování a nahradí IČO pražských částí; transakci řídí volající."""
     radky = []
     chyby = []
     pouzita_ico = set()
-    pouzite_kody = set()
+    pouzite_nazvy = set()
     with soubor.open(encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f, delimiter=";", strict=True)
-        if not {"ico", "kod_obce"}.issubset(reader.fieldnames or []):
-            raise ChybaZdrojovychDat("Soubor musí obsahovat sloupce ico a kod_obce.")
+        if not {"ico", "nazev"}.issubset(reader.fieldnames or []):
+            raise ChybaZdrojovychDat("Soubor musí obsahovat sloupce ico a nazev.")
         for row in reader:
             ico = (row.get("ico") or "").strip()
-            kod_obce = (row.get("kod_obce") or "").strip().lstrip("0")
+            nazev = (row.get("nazev") or "").strip()
             if not re.fullmatch(r"[0-9]{8}", ico):
                 chyby.append({"radek": reader.line_num, "sloupec": "ico",
                               "hodnota": ico, "duvod": "Neplatné IČO; vynechán celý řádek."})
                 continue
-            if not re.fullmatch(r"[0-9]{6}", kod_obce):
-                chyby.append({"radek": reader.line_num, "sloupec": "kod_obce",
-                              "hodnota": kod_obce, "duvod": "Neplatný kód obce; vynechán celý řádek."})
+            if not nazev:
+                chyby.append({"radek": reader.line_num, "sloupec": "nazev",
+                              "hodnota": nazev, "duvod": "Prázdný název městské části; vynechán celý řádek."})
                 continue
-            if ico in pouzita_ico or kod_obce in pouzite_kody:
-                raise ChybaZdrojovychDat(f"Duplicitní IČO nebo kód obce: {ico}, {kod_obce}.")
+            if ico in pouzita_ico or nazev in pouzite_nazvy:
+                raise ChybaZdrojovychDat(f"Duplicitní IČO nebo název městské části: {ico}, {nazev}.")
             pouzita_ico.add(ico)
-            pouzite_kody.add(kod_obce)
-            radky.append({"ico": ico, "kod_obce": kod_obce})
+            pouzite_nazvy.add(nazev)
+            radky.append({"ico": ico, "nazev": nazev})
     if not radky and not chyby:
-        raise ChybaZdrojovychDat("Soubor IČO obcí je prázdný.")
+        raise ChybaZdrojovychDat("Soubor IČO pražských městských částí je prázdný.")
 
     # Chybné jméno schématu nesmí vést k použití tabulek z public
     cursor.execute("""
@@ -61,30 +61,30 @@ def nahradit_ico_obci(
     )
     cursor.execute("LOCK TABLE geo_locations, ids IN SHARE ROW EXCLUSIVE MODE;")
     cursor.execute("""
-        SELECT i.value, o.pk_id FROM ids i
-        JOIN geo_locations o ON o.pk_id = i.location_pk
-        WHERE i.type = 'KOD_OBCE' AND o.typ = 'OBEC';
+        SELECT nazev, pk_id FROM geo_locations
+        WHERE typ = 'MESTSKA_CAST';
     """)
-    obce = {}
-    for kod_obce, pk in cursor.fetchall():
-        if kod_obce in obce:
-            raise ValueError(f"Nejednoznačné přiřazení kódu obce v cílovém schématu: {kod_obce}")
-        obce[kod_obce] = pk
+    casti = {}
+    for nazev, pk in cursor.fetchall():
+        if nazev in casti:
+            raise ValueError(f"Nejednoznačný název městské části: {nazev}")
+        casti[nazev] = pk
 
     vazby = []
     nesparovane = []
     for row in radky:
-        pk = obce.get(row["kod_obce"])
+        pk = casti.get(row["nazev"])
         if pk is None:
             nesparovane.append(row)
         else:
             vazby.append((pk, row["ico"]))
     if not vazby:
-        raise ChybaZdrojovychDat("Žádné IČO nelze přiřadit k obci. Původní vazby se nenahrazují.")
+        raise ChybaZdrojovychDat("Žádné IČO nelze přiřadit k pražské městské části. Původní vazby se nenahrazují.")
 
     cursor.execute("""
         DELETE FROM ids i USING geo_locations o
-        WHERE i.location_pk = o.pk_id AND i.type = 'ICO' AND o.typ = 'OBEC';
+        WHERE i.location_pk = o.pk_id AND i.type = 'ICO'
+          AND o.typ = 'MESTSKA_CAST';
     """)
     odstraneno = cursor.rowcount
     for pk, ico in vazby:
@@ -105,7 +105,7 @@ def main() -> None:
     try:
         with conn:
             with conn.cursor() as cursor:
-                vysledek = nahradit_ico_obci(cursor, SOUBOR_ICO, CILOVE_SCHEMA)
+                vysledek = nahradit_ico_mestskych_casti(cursor, SOUBOR_ICO, CILOVE_SCHEMA)
         print(json.dumps(vysledek, ensure_ascii=False, indent=2))
     finally:
         conn.close()
@@ -115,5 +115,5 @@ if __name__ == "__main__":
     try:
         main()
     except Exception as chyba:
-        print(f"Nahrazení IČO obcí selhalo: {chyba}", file=sys.stderr)
+        print(f"Nahrazení IČO pražských městských částí selhalo: {chyba}", file=sys.stderr)
         raise SystemExit(1)

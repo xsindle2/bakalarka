@@ -9,7 +9,7 @@ from typing import Optional
 import requests
 
 URL_EXPORTU = "https://query.wikidata.org/sparql"
-CILOVY_SOUBOR = Path(__file__).resolve().parent.parent / "tabulky_nove" / "wikidata_obce.csv"
+CILOVY_SOUBOR = Path(__file__).resolve().parents[2] / "tabulky_nove" / "wikidata_obce.csv"
 DOTAZ = """
 SELECT ?item ?kod_obce ?geonames WHERE {
   ?item wdt:P7606 ?kod_obce.

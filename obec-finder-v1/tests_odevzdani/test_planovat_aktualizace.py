@@ -9,8 +9,8 @@ from unittest.mock import Mock, patch
 
 import psycopg2
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pomocne-scripty"))
-import planovat_aktualizace
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from sprava_dat import planovat_aktualizace
 
 
 def data_jsou_pripravena() -> None:

@@ -10,9 +10,10 @@ import tempfile
 import unittest
 from unittest.mock import MagicMock, patch
 
-SKRIPTY = Path(__file__).resolve().parents[1] / "pomocne-scripty"
-sys.path.insert(0, str(SKRIPTY))
-import porovnat_tabulky
+KOREN_APLIKACE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(KOREN_APLIKACE))
+STAHOVANI = KOREN_APLIKACE / "sprava_dat" / "stahovani"
+from sprava_dat import porovnat_tabulky
 
 DOWNLOADERY = (
     "stahni_csu.py", "stahni_ico.py",
@@ -26,11 +27,11 @@ class TabulkyNoveTest(unittest.TestCase):
         self.root = Path(adresar.name)
         self.puvodni = self.root / "tabulky"
         self.nove = self.root / "tabulky_nove"
-        self.skripty = self.root / "pomocne-scripty"
+        self.skripty = self.root / "sprava_dat" / "stahovani"
         for slozka in (self.puvodni, self.nove, self.skripty):
-            slozka.mkdir()
+            slozka.mkdir(parents=True)
         for nazev in DOWNLOADERY:
-            shutil.copyfile(SKRIPTY / nazev, self.skripty / nazev)
+            shutil.copyfile(STAHOVANI / nazev, self.skripty / nazev)
         for nazev in porovnat_tabulky.SOUBORY:
             (self.puvodni / nazev).write_bytes(b"puvodni\n")
 

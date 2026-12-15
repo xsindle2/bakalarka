@@ -9,7 +9,7 @@ from typing import Optional
 import requests
 
 URL_ARES = "https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/"
-CILOVY_SOUBOR = Path(__file__).resolve().parent.parent / "tabulky_nove" / "ico_mestske_casti.csv"
+CILOVY_SOUBOR = Path(__file__).resolve().parents[2] / "tabulky_nove" / "ico_mestske_casti.csv"
 
 
 def stahni_ico_mestske_casti() -> int:

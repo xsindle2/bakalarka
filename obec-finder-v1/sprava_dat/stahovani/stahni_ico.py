@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 URL_EXPORTU = "https://monitor.statnipokladna.gov.cz/api/ciselniky/7/data"
-CILOVY_SOUBOR = Path(__file__).resolve().parent.parent / "tabulky_nove" / "ico_obce.csv"
+CILOVY_SOUBOR = Path(__file__).resolve().parents[2] / "tabulky_nove" / "ico_obce.csv"
 
 
 def stahni_ico() -> int:

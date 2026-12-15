@@ -7,12 +7,12 @@ from psycopg2 import sql
 
 from testovaci_db import ImportTest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pomocne-scripty"))
-from nahradit_ico_mestskych_casti import nahradit_ico_mestskych_casti
-from nahradit_ico_obci import nahradit_ico_obci
-from nahradit_mesta_obce import nahradit_mesta_obce
-from nahradit_psc import nahradit_psc
-from nahradit_wikidata_obci import nahradit_wikidata_obci
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from sprava_dat.importy.nahradit_ico_mestskych_casti import nahradit_ico_mestskych_casti
+from sprava_dat.importy.nahradit_ico_obci import nahradit_ico_obci
+from sprava_dat.importy.nahradit_mesta_obce import nahradit_mesta_obce
+from sprava_dat.importy.nahradit_psc import nahradit_psc
+from sprava_dat.importy.nahradit_wikidata_obci import nahradit_wikidata_obci
 
 
 class SchemaImportuTest(ImportTest):

@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 import psycopg2
 
-from aktualizovat_data import main as aktualizovat
+from sprava_dat.aktualizovat_data import main as aktualizovat
 from aktivni_data import nacist_aktivni_schema
 from databaze import pripojit_databazi
 

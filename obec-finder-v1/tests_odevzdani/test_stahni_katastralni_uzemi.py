@@ -13,8 +13,8 @@ from zipfile import BadZipFile, ZipFile
 
 import requests
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pomocne-scripty"))
-import stahni_katastralni_uzemi as ku
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from sprava_dat.stahovani import stahni_katastralni_uzemi as ku
 
 
 class StahniKatastralniUzemiTest(unittest.TestCase):

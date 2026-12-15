@@ -15,11 +15,11 @@ import requests
 
 URL_VYHLEDAVANI = "https://mesta.obce.cz/vyhledat.asp"
 VSTUPNI_SOUBORY = [
-    Path(__file__).resolve().parent.parent / "tabulky_nove" / "VAZ0043_0101_CS.csv",
-    Path(__file__).resolve().parent.parent / "tabulky_nove" / "VAZ0044_0043_CS.csv",
+    Path(__file__).resolve().parents[2] / "tabulky_nove" / "VAZ0043_0101_CS.csv",
+    Path(__file__).resolve().parents[2] / "tabulky_nove" / "VAZ0044_0043_CS.csv",
 ]
-CILOVY_SOUBOR = Path(__file__).resolve().parent.parent / "tabulky_nove" / "mesta_obce_id.csv"
-SOUBOR_LOGU = Path(__file__).resolve().parent.parent / "tabulky_nove" / "chybejici_mesta_obce.txt"
+CILOVY_SOUBOR = Path(__file__).resolve().parents[2] / "tabulky_nove" / "mesta_obce_id.csv"
+SOUBOR_LOGU = Path(__file__).resolve().parents[2] / "tabulky_nove" / "chybejici_mesta_obce.txt"
 PAUZA = 0.15
 
 

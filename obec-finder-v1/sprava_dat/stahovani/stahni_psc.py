@@ -11,7 +11,7 @@ from typing import Optional
 import requests
 
 URL_EXPORTU = "https://www.ceskaposta.cz/documents/d/guest/csv_cobce_psc-zip?download=true"
-CILOVY_SOUBOR = Path(__file__).resolve().parent.parent / "tabulky_nove" / "zv_cobce_psc.csv"
+CILOVY_SOUBOR = Path(__file__).resolve().parents[2] / "tabulky_nove" / "zv_cobce_psc.csv"
 HLAVICKA_PSC = [
     "kodcobce", "nazcobce", "psc", "kodobce", "nazobce", "kodokresu",
     "nazokresu", "kodkraj", "nazevkraj", "kodmomc", "nazmomc",

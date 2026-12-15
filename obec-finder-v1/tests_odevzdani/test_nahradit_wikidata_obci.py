@@ -7,8 +7,8 @@ from psycopg2 import sql
 
 from testovaci_db import ImportTest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'pomocne-scripty'))
-from nahradit_wikidata_obci import nahradit_wikidata_obci
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from sprava_dat.importy.nahradit_wikidata_obci import nahradit_wikidata_obci
 
 
 class NahrazeniWikidataObciTest(ImportTest):

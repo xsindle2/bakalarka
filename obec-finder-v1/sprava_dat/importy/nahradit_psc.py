@@ -9,10 +9,10 @@ from typing import Dict
 
 import psycopg2
 from psycopg2 import sql
-from chyby_importu import ChybaZdrojovychDat
+from sprava_dat.importy.chyby_importu import ChybaZdrojovychDat
 from databaze import pripojit_databazi
 
-SOUBOR_PSC = Path(__file__).resolve().parent.parent / "tabulky" / "zv_cobce_psc.csv"
+SOUBOR_PSC = Path(__file__).resolve().parents[2] / "tabulky" / "zv_cobce_psc.csv"
 CILOVE_SCHEMA = "data_pracovni"
 
 

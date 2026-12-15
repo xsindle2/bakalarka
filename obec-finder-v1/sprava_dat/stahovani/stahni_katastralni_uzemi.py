@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 URL_CISELNIKU = "https://services.cuzk.cz/sestavy/cis/UI_KATASTRALNI_UZEMI.zip"
-CILOVY_SOUBOR = Path(__file__).resolve().parent.parent / "tabulky_nove" / "UI_KATASTRALNI_UZEMI.csv"
+CILOVY_SOUBOR = Path(__file__).resolve().parents[2] / "tabulky_nove" / "UI_KATASTRALNI_UZEMI.csv"
 SOUBOR_V_ZIP = "UI_KATASTRALNI_UZEMI.csv"
 HLAVICKA_KU = ["KOD", "NAZEV", "OBEC_KOD"]
 

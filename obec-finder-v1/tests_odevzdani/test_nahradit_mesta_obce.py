@@ -7,8 +7,8 @@ from psycopg2 import sql
 
 from testovaci_db import ImportTest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'pomocne-scripty'))
-from nahradit_mesta_obce import nahradit_mesta_obce
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from sprava_dat.importy.nahradit_mesta_obce import nahradit_mesta_obce
 
 
 class NahrazeniMestaObceTest(ImportTest):

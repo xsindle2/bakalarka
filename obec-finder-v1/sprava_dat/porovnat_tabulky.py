@@ -6,8 +6,7 @@ from pathlib import Path
 import sys
 from typing import Dict, List, Optional, Tuple
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from nazvy import vycistit_nazev
+from sprava_dat.nazvy import vycistit_nazev
 
 SLOZKA_PUVODNI = Path(__file__).resolve().parent.parent / "tabulky"
 SLOZKA_NOVE = Path(__file__).resolve().parent.parent / "tabulky_nove"

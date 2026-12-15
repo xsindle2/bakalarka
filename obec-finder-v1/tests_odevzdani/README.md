@@ -5,7 +5,7 @@
 Ze složky `obec-finder-v1` spusťte:
 
 ```sh
-docker compose -f compose.tests.yml up --build --exit-code-from tests
+docker compose -f tests_odevzdani/compose.yml up --build --exit-code-from tests
 ```
 
 Compose spustí samostatný PostgreSQL 15 a počká, až přijímá spojení.
@@ -15,7 +15,7 @@ Výsledek běhu určuje návratový kód služby `tests`. Databáze je dočasná
 a její obsah po zastavení kontejneru zanikne.
 
 Zastavené testovací kontejnery lze odstranit příkazem
-`docker compose -f compose.tests.yml down`.
+`docker compose -f tests_odevzdani/compose.yml down`.
 
 ## Spuštění v místním Pythonu
 

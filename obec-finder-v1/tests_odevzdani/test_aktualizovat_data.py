@@ -10,10 +10,10 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-SKRIPTY = Path(__file__).resolve().parents[1] / "pomocne-scripty"
-sys.path.insert(0, str(SKRIPTY))
-import aktualizovat_data
-from porovnat_tabulky import SOUBORY
+KOREN_APLIKACE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(KOREN_APLIKACE))
+from sprava_dat import aktualizovat_data
+from sprava_dat.porovnat_tabulky import SOUBORY
 
 DOWNLOADERY = (
     "stahni_csu", "stahni_katastralni_uzemi", "stahni_ico", "stahni_ico_mestske_casti",

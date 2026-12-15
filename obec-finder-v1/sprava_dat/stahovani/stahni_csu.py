@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 URL_EXPORTU = "https://apl2.czso.cz/iSMS/do_cis_export"
-CILOVA_SLOZKA = Path(__file__).resolve().parent.parent / "tabulky_nove"
+CILOVA_SLOZKA = Path(__file__).resolve().parents[2] / "tabulky_nove"
 HLAVICKA_KRAJU = [
     "kodjaz", "akrcis", "kodcis", "chodnota", "zkrtext", "text",
     "admplod", "admnepo", "cznuts", "kod_ruian", "zkrkraj",

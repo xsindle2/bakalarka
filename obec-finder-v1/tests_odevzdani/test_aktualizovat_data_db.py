@@ -17,11 +17,11 @@ from psycopg2 import sql
 
 from testovaci_db import pripojit_testovaci_db, snapshot
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pomocne-scripty"))
-import aktualizovat_data
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from sprava_dat import aktualizovat_data
 import main
 from aktivni_data import nacist_aktivni_schema, nastavit_aktivni_schema, vytvorit_tabulku_aktivnich_dat
-from porovnat_tabulky import SOUBORY
+from sprava_dat.porovnat_tabulky import SOUBORY
 
 
 class AktualizaceDoplnkuTest(unittest.TestCase):

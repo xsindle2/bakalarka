@@ -17,7 +17,7 @@ services:
 
   tests:
     build:
-      context: ./tests_odevzdani
+      context: .
     depends_on:
       db:
         condition: service_healthy
@@ -27,4 +27,4 @@ services:
       DB_USER: postgres
       DB_PASS: test
     volumes:
-      - .:/app:ro
+      - ../:/app:ro

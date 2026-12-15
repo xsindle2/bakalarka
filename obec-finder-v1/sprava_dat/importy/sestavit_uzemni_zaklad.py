@@ -10,11 +10,10 @@ from typing import Dict, List, Optional, Tuple
 import psycopg2
 from psycopg2 import sql
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from databaze import pripojit_databazi
-from nazvy import vycistit_nazev
+from sprava_dat.nazvy import vycistit_nazev
 
-SLOZKA_TABULEK = Path(__file__).resolve().parent.parent / "tabulky"
+SLOZKA_TABULEK = Path(__file__).resolve().parents[2] / "tabulky"
 CILOVE_SCHEMA = "data_pracovni"
 
 

@@ -12,24 +12,23 @@ from zipfile import BadZipFile
 
 import psycopg2
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from aktivni_data import nacist_aktivni_schema, nastavit_aktivni_schema
-from chyby_importu import ChybaZdrojovychDat
+from sprava_dat.importy.chyby_importu import ChybaZdrojovychDat
 from databaze import pripojit_databazi
-from sestavit_uzemni_zaklad import sestavit_uzemni_zaklad
-from nahradit_ico_obci import nahradit_ico_obci
-from nahradit_ico_mestskych_casti import nahradit_ico_mestskych_casti
-from nahradit_wikidata_obci import nahradit_wikidata_obci
-from nahradit_psc import nahradit_psc
-from nahradit_mesta_obce import nahradit_mesta_obce
-from porovnat_tabulky import porovnat_tabulky
-from stahni_csu import stahni_csu
-from stahni_katastralni_uzemi import stahni_katastralni_uzemi
-from stahni_ico import stahni_ico
-from stahni_ico_mestske_casti import stahni_ico_mestske_casti
-from stahni_wikidata import stahni_q_kody
-from stahni_psc import stahni_psc
-from stahni_mesta_obce import stahni_ids
+from sprava_dat.importy.sestavit_uzemni_zaklad import sestavit_uzemni_zaklad
+from sprava_dat.importy.nahradit_ico_obci import nahradit_ico_obci
+from sprava_dat.importy.nahradit_ico_mestskych_casti import nahradit_ico_mestskych_casti
+from sprava_dat.importy.nahradit_wikidata_obci import nahradit_wikidata_obci
+from sprava_dat.importy.nahradit_psc import nahradit_psc
+from sprava_dat.importy.nahradit_mesta_obce import nahradit_mesta_obce
+from sprava_dat.porovnat_tabulky import porovnat_tabulky
+from sprava_dat.stahovani.stahni_csu import stahni_csu
+from sprava_dat.stahovani.stahni_katastralni_uzemi import stahni_katastralni_uzemi
+from sprava_dat.stahovani.stahni_ico import stahni_ico
+from sprava_dat.stahovani.stahni_ico_mestske_casti import stahni_ico_mestske_casti
+from sprava_dat.stahovani.stahni_wikidata import stahni_q_kody
+from sprava_dat.stahovani.stahni_psc import stahni_psc
+from sprava_dat.stahovani.stahni_mesta_obce import stahni_ids
 
 SLOZKA_PUVODNI = Path(__file__).resolve().parent.parent / "tabulky"
 SLOZKA_NOVE = Path(__file__).resolve().parent.parent / "tabulky_nove"

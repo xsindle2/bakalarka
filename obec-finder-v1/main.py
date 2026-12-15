@@ -5,7 +5,6 @@ from heapq import nsmallest
 import json
 from pathlib import Path
 from string import ascii_lowercase, ascii_uppercase
-import sys
 from zoneinfo import ZoneInfo
 
 import psycopg2
@@ -26,14 +25,13 @@ from validace_identifikatoru import (
     typ_v_databazi,
 )
 
-sys.path.insert(0, str(Path(__file__).resolve().parent / "pomocne-scripty"))
 from databaze import pripojit_databazi
-from sestavit_uzemni_zaklad import sestavit_uzemni_zaklad
-from nahradit_ico_obci import nahradit_ico_obci
-from nahradit_ico_mestskych_casti import nahradit_ico_mestskych_casti
-from nahradit_wikidata_obci import nahradit_wikidata_obci
-from nahradit_psc import nahradit_psc
-from nahradit_mesta_obce import nahradit_mesta_obce
+from sprava_dat.importy.sestavit_uzemni_zaklad import sestavit_uzemni_zaklad
+from sprava_dat.importy.nahradit_ico_obci import nahradit_ico_obci
+from sprava_dat.importy.nahradit_ico_mestskych_casti import nahradit_ico_mestskych_casti
+from sprava_dat.importy.nahradit_wikidata_obci import nahradit_wikidata_obci
+from sprava_dat.importy.nahradit_psc import nahradit_psc
+from sprava_dat.importy.nahradit_mesta_obce import nahradit_mesta_obce
 
 SLOZKA_TABULEK = Path(__file__).resolve().parent / "tabulky"
 VZOR_TYPU_UZEMNI_JEDNOTKY = "^(kraj|okres|obec|mestska_cast|cast_obce|katastralni_uzemi)$"

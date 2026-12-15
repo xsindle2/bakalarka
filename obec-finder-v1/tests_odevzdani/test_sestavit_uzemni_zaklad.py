@@ -12,8 +12,8 @@ from psycopg2 import sql
 
 from testovaci_db import pripojit_testovaci_db
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "pomocne-scripty"))
-from sestavit_uzemni_zaklad import sestavit_uzemni_zaklad
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from sprava_dat.importy.sestavit_uzemni_zaklad import sestavit_uzemni_zaklad
 
 
 class SestaveniUzemiTest(unittest.TestCase):

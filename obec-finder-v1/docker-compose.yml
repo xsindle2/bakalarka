@@ -16,7 +16,7 @@ services:
   aktualizace:
     profiles: [aktualizace]
     build: .
-    command: [python, -u, pomocne-scripty/planovat_aktualizace.py]
+    command: [python, -u, -m, sprava_dat.planovat_aktualizace]
     restart: unless-stopped
     depends_on:
       - db
