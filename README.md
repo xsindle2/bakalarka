@@ -1,82 +1,81 @@
-# Vyhledávání územních celků
+# Služba pro mapování identifikátorů obcí
 
-Rozpracovaný projekt bakalářské práce zaměřený na ukládání a vyhledávání
-územních celků v České republice. Cílem je vytvořit API, které dokáže najít
-obec, okres nebo jiný územní celek podle názvu i podle různých dostupných
-identifikátorů.
+Služba vyhledává české územní jednotky podle identifikátorů, převádí jejich
+kódy a ověřuje formát zadávaných hodnot. Podporuje obce, kraje, okresy,
+městské části, části obcí a katastrální území. Rozhraní poskytuje FastAPI.
+Identifikátory a hierarchii územních jednotek ukládá PostgreSQL.
 
-> **Stav projektu:** aktivní vývojový prototyp. Projekt není dokončený ani
-> určený pro produkční použití.
+## Spuštění
 
-## Co je v projektu aktuálně hotové
+Potřebujete Docker s podporou Docker Compose. Následující příkazy spusťte
+z adresáře s tímto README.
 
-- hierarchický datový model územních celků (kraj → okres → obec → část obce),
-- oddělené ukládání územních uzlů a jejich identifikátorů,
-- REST API postavené na FastAPI,
-- přesné vyhledávání a fuzzy vyhledávání pro neúplné názvy a překlepy,
-- filtrování podle typu identifikátoru a řazení výsledků podle priority,
-- přidávání a mazání územních celků včetně práce s jejich hierarchií,
-- import vybraných identifikátorů, například IČO, ZUJ/LAU2, LAU1, RÚIAN,
-  NUTS3, PSČ, Wikidata Q-kódy a GeoNames ID.
-
-## Technologie
-
-- Python
-- FastAPI a Uvicorn
-- PostgreSQL
-- Docker a Docker Compose
-
-## Spuštění vývojové verze
-
-Požadavky: Docker s podporou Docker Compose.
-
-```bash
+```sh
 cd obec-finder-v1
-docker compose up --build
+docker compose up --build -d
+docker compose logs -f web
 ```
 
-API potom běží na <http://localhost:8000>. Dokumentace endpointů je dostupná
-na <http://localhost:8000/docs>.
+Při prvním spuštění aplikace naplní prázdnou databázi z dodaných CSV ve
+složce `tabulky/` a do logu vypíše souhrn importu. Poté lze API vyzkoušet
+v [interaktivní dokumentaci](http://localhost:8000/docs).
 
-Hlavní endpointy aktuální verze:
+Příkaz `docker compose down` služby zastaví a zachová databázový svazek
+`postgres_data`. Při dalším spuštění aplikace použije uložená data.
 
-- `GET /search/{query}` – vyhledávání,
-- `POST /location` – přidání územního celku,
-- `DELETE /location/{identifier_value}` – odstranění podle identifikátoru.
+## Příklady volání API
 
-Rozhraní se ještě mění, proto není tento seznam ani API kontrakt definitivní.
+```sh
+# Přesné vyhledání obce Opava podle kódu obce
+curl 'http://localhost:8000/search/505927?search_type=lau&fuzzy=false&include_parents=false'
 
-## Co zbývá dokončit
+# Převod IČO obce Opava na kód jejího okresu v RÚIAN
+curl 'http://localhost:8000/convert?value=00300535&source_type=ico&target_type=ruian_okres'
 
-- stabilizovat API a zpřesnit možnosti filtrování výsledků,
-- navrhnout a nastavit vhodné priority identifikátorů,
-- doplnit validaci vstupů a rozšířit automatizované testy,
-- dokončit práci s datovými sadami a pokrytí všech relevantních typů územních
-  celků,
-- provést vyhodnocení rychlosti a přesnosti vyhledávání.
-
-## Struktura repozitáře
-
-- `obec-finder-v1/` – aktuální hlavní prototyp API a dat,
-- `reporty/` – průběžné reporty a poznámky k vývoji,
-- `basic_api_pg_app/`, `first_api_app/`, `first_pg_app/`, `zuj-name-app/` –
-  starší prototypy a experimenty.
-
-Projekt vzniká jako bakalářská práce a bude se v průběhu vývoje dále měnit.
-
-## Stažení číselníku krajů ČSÚ
-
-První krok automatizace aktualizuje pouze `CIS0100_CS.csv` z oficiálního
-exportu ČSÚ iSMS, platného k datu spuštění:
-
-```bash
-python -m pip install -r obec-finder-v1/requirements.txt
-python obec-finder-v1/pomocne-scripty/stahni_csu.py
+# Ověření tolerovaného zápisu téhož IČO
+curl 'http://localhost:8000/validate?type=ico&value=300535'
 ```
 
-Cílová cesta se nastavuje konstantou `SOUBOR_KRAJU` v kódu; výchozí hodnota
-se odvozuje od umístění skriptu. Cílová složka musí existovat. Před nahrazením souboru se
-ověří hlavička, počet sloupců a neprázdnost dat; při chybě stažení nebo
-kontroly původní CSV zůstane zachované. Chyba ukončí skript s kódem `1`.
-Aktualizace CSV nemění již naplněnou databázi. Další tabulky a zdroje budou
-přidávány postupně.
+- **`/search/{query}`** hledá přesnou shodu podle pravidel příslušného
+  typu. Pokud ji nenajde, ve výchozím nastavení zkusí přibližné hledání
+  s jednou povolenou opravou znaku. `max_edits=2` povolí dvě opravy.
+  `fuzzy_limit` omezuje počet přibližných shod před přidáním předků
+  a výchozí hodnota je 5. Předci jsou označeni `je_predek: true`
+  a přebírají identifikátor přímé shody.
+- **`/convert`** vychází z přesné vstupní shody a vrací kódy požadovaného
+  typu pro nalezenou jednotku nebo její předky. Příklad vrací kód
+  okresu `3806`. Pokud vstupní shoda existuje a odpovídající cílový kód
+  chybí, odpověď má stav `target_not_found`.
+- **`/validate`** kontroluje formát a u vybraných typů i kontrolní číslici
+  bez přístupu k databázi. Zkrácené IČO z příkladu má `format_valid: false`,
+  `accepted: true` a `valid: true`.
+  [Pravidla validace a význam polí odpovědi](obec-finder-v1/VALIDACE.md).
+
+## Aktualizace dat
+
+Z adresáře `obec-finder-v1/` zapněte volitelný profil `aktualizace`.
+
+```sh
+docker compose --profile aktualizace up --build -d
+docker compose logs -f aktualizace
+```
+
+Plánovač provede první kontrolu po zpřístupnění aktivních dat. Po každém
+běhu čeká 24 hodin. Nové soubory ukládá do `tabulky_nove/` a porovnává
+je s dosud používanými CSV v `tabulky/`. Podle výsledku aktualizuje
+doplňkové identifikátory nebo sestaví nové schéma s územní hierarchií.
+Nové schéma se zpřístupní až po úspěšném potvrzení jeho importu.
+
+## Testy a měření
+
+Automatizované testy spusťte z adresáře `obec-finder-v1/`. Používají
+samostatnou dočasnou databázi PostgreSQL.
+
+```sh
+docker compose -f compose.tests.yml up --build --exit-code-from tests
+docker compose -f compose.tests.yml down
+```
+
+Podrobnosti jsou v [návodu k testům](obec-finder-v1/tests_odevzdani/README.md).
+[Výsledky a návod k opakování měření pro podkapitolu 4.3](obec-finder-v1/mereni_43/README.md)
+jsou ve složce `mereni_43/`.
