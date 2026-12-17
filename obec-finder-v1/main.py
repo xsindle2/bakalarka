@@ -13,9 +13,10 @@ from aktivni_data import (
     nacist_aktivni_schema, nastavit_aktivni_schema, vytvorit_tabulku_aktivnich_dat,
 )
 from fastapi import FastAPI, HTTPException, Query
+from fastapi import Path as PathParam
 from pydantic import BaseModel
 from rapidfuzz.distance import DamerauLevenshtein
-from typing import Dict, Generator, List, Literal, Optional, Tuple
+from typing import Annotated, Dict, Generator, List, Literal, Optional, Tuple
 from validace_identifikatoru import (
     TYPY_KODU_OBCE,
     TypIdentifikatoru,
@@ -60,7 +61,10 @@ PARAMETRY_PRIORIT: List[object] = []
 for typ_identifikatoru, priorita in PRIORITY_IDENTIFIKATORU.items():
     PARAMETRY_PRIORIT.extend((typ_identifikatoru, priorita))
 
-app = FastAPI()
+app = FastAPI(
+    title="Identifikátory územních jednotek ČR",
+    description="Služba vyhledává české územní jednotky, převádí jejich identifikátory a ověřuje jejich zápis.",
+)
 
 
 @app.on_event("startup")
@@ -97,15 +101,24 @@ def startup_db() -> None:
         conn.close()
 
 
-@app.get("/validate", response_model=VysledekValidace)
+@app.get(
+    "/validate",
+    summary="Ověřit identifikátor",
+    response_model=VysledekValidace,
+    response_description="Výsledek kontroly zápisu a případné kontrolní číslice.",
+    openapi_extra={"responses": {"422": {"description": "Neplatné parametry požadavku."}}},
+)
 def validate_id(
-    type: TypIdentifikatoru = Query(...),
-    value: str = Query(...),
+    type: TypIdentifikatoru = Query(..., description="Typ ověřovaného identifikátoru."),
+    value: str = Query(..., description="Hodnota identifikátoru k ověření."),
 ) -> VysledekValidace:
-    """Ověří formát vstupu a kontrolní číslici u podporovaných typů.
+    """Ověří zápis a u vybraných typů i kontrolní číslici. Kontrola probíhá bez přístupu k databázi.
 
-    'format_valid' kontroluje přesný formát, 'accepted' povoluje i drobné úpravy.
-    'valid' navíc zohledňuje kontrolní číslici.
+    `format_valid` označuje správný zápis, `accepted` zahrnuje i tolerované úpravy
+    a `valid` navíc zohledňuje kontrolní číslici, pokud se ověřuje.
+
+    Příklad ověření kódu obce Opava
+    `GET /validate?type=kod_obce&value=505927`.
     """
     return overit_identifikator(type, value)
 
@@ -278,18 +291,39 @@ def hledat_priblizne(
     ]
 
 
-@app.get("/search/{query}", responses={
-    404: {"description": "Žádná přesná ani povolená přibližná shoda nesplňuje podmínky dotazu."},
-})
+@app.get(
+    "/search/{query}",
+    summary="Vyhledat územní jednotku",
+    response_description="Výsledky vyhledávání podle zadaných filtrů.",
+    responses={
+        404: {"description": "Žádná přesná ani povolená přibližná shoda nesplňuje podmínky dotazu."},
+    },
+    openapi_extra={"responses": {"422": {"description": "Neplatné parametry požadavku."}}},
+)
 def search_id(
-    query: str,
-    search_type: Optional[TypIdentifikatoru] = Query(None),
-    location_type: Optional[str] = Query(None, regex=VZOR_TYPU_UZEMNI_JEDNOTKY),
+    query: Annotated[str, PathParam(description="Hodnota hledaného identifikátoru.")],
+    search_type: Optional[TypIdentifikatoru] = Query(
+        None, description="Typ hledaného identifikátoru. Bez zadání se zkoušejí všechny podporované typy.",
+    ),
+    location_type: Optional[str] = Query(
+        None, regex=VZOR_TYPU_UZEMNI_JEDNOTKY,
+        description="Vrátit pouze jednotky zadaného typu, například okresy.",
+    ),
     fuzzy: bool = Query(True, description="Při nenalezení přesné shody zkusit přibližné hledání."),
-    fuzzy_limit: int = Query(5, ge=1, le=100, description="Maximum přibližných kandidátů před přidáním předků; přesné shody neomezuje."),
+    fuzzy_limit: int = Query(
+        5, ge=1, le=100,
+        description="Nejvyšší počet přibližných shod před přidáním předků. Přesné shody se počtem neomezují.",
+    ),
     max_edits: int = Query(1, ge=1, le=2, description="Nejvyšší počet oprav znaku při přibližném hledání (1 nebo 2)."),
-    include_parents: bool = Query(True, description="Přidat předky přímých shod. Při false se location_type vztahuje jen na přímé shody."),
+    include_parents: bool = Query(
+        True, description="Přidat předky přímých shod. Při false se location_type vztahuje jen na přímé shody.",
+    ),
 ) -> Dict[str, object]:
+    """Vyhledá jednotky podle identifikátoru. Při nenalezení přesné shody může nabídnout přibližné shody.
+
+    Příklad vyhledání obce Opava podle jejího kódu
+    `GET /search/505927?search_type=kod_obce&include_parents=false`.
+    """
     if not query.strip():
         raise HTTPException(status_code=422, detail="Hledaný identifikátor nesmí být prázdný.")
 
@@ -338,16 +372,31 @@ class OdpovedPrevodu(BaseModel):
     results: List[VysledekPrevodu]
 
 
-@app.get("/convert", responses={
-    404: {"description": "Přesná shoda vstupního identifikátoru nenalezena."},
-})
+@app.get(
+    "/convert",
+    summary="Převést identifikátor",
+    response_description="Výsledky převodu nebo stav target_not_found, pokud cílový kód chybí.",
+    responses={
+        404: {"description": "Přesná shoda vstupního identifikátoru nenalezena."},
+    },
+    openapi_extra={"responses": {"422": {"description": "Neplatné parametry požadavku."}}},
+)
 def convert_id(
-    value: str,
-    target_type: TypIdentifikatoru,
-    source_type: Optional[TypIdentifikatoru] = None,
-    target_unit_type: Optional[str] = Query(None, regex=VZOR_TYPU_UZEMNI_JEDNOTKY),
+    value: Annotated[str, Query(description="Hodnota vstupního identifikátoru.")],
+    target_type: Annotated[TypIdentifikatoru, Query(description="Požadovaný typ cílového identifikátoru.")],
+    source_type: Annotated[
+        Optional[TypIdentifikatoru], Query(description="Typ vstupního identifikátoru, pokud je známý."),
+    ] = None,
+    target_unit_type: Optional[str] = Query(
+        None, regex=VZOR_TYPU_UZEMNI_JEDNOTKY,
+        description="Omezit převod na cílovou jednotku zadaného typu.",
+    ),
 ) -> OdpovedPrevodu:
-    """Převede přesně nalezený identifikátor na kód téže jednotky nebo jejího předka."""
+    """Převede přesně nalezený identifikátor na kód téže jednotky nebo jejího předka.
+
+    Příklad převodu kódu obce Opava na kód okresu `CZ0805`
+    `GET /convert?value=505927&source_type=kod_obce&target_type=lau1`.
+    """
     kandidati = pripravit_presne_kandidaty(value, source_type)
     if not kandidati:
         raise HTTPException(status_code=422, detail="Vstup neodpovídá formátu identifikátoru.")
