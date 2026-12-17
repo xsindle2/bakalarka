@@ -1,8 +1,5 @@
 {
-  "zahajeni": "2026-12-07T17:17:33.501268+01:00",
-  "revize_finalni": "32b669d8b0e0d4c99d582c8d9cd322535883f000",
-  "revize_trigramy": "493f530acdbe7a63e326244752ebb631947b13fa",
-  "seed": 20261207,
+  "zahajeni": "2026-12-17T05:29:47.384624+01:00",
   "klient": "macOS-27.0-arm64-arm-64bit-Mach-O",
   "python_klient": "3.14.3",
   "docker": {
@@ -12,8 +9,8 @@
     "cpu": 8,
     "ram_B": 8319770624
   },
-  "aplikacni_obraz": "sha256:29b845178aebb62d8fd94dcaeddf2aa247ea532a969fb206346886cd7c181284",
-  "postgres_obraz": "sha256:c635fa3e3b7421a659d34abdfd6d492f679cbe8149e261a501237b55c5a94212",
+  "aplikacni_obraz": "sha256:a3c06f5baf4e3329fa5f95dda15c6720d1d02e3d97f9705572eaf4a45b55338b",
+  "postgres_obraz": "sha256:32016c79bea24c14917660106bc23a03341d94b9983aeb41f4130b4f3fbd6dd0",
   "python_api": "Python 3.9.25",
   "balicky_api": [
     {
@@ -112,12 +109,12 @@
   "db": {
     "databaze": "test_mereni_43",
     "pg": "PostgreSQL 15.17 (Debian 15.17-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
-    "schema": "data_20261207_171721",
-    "velikost_B": 30850407,
-    "ids_B": 13008896,
-    "geo_locations_B": 9854976,
+    "schema": "data_20261217_052935",
+    "velikost_B": 30891367,
+    "ids_B": 13033472,
+    "geo_locations_B": 9871360,
     "uzly": 34671,
-    "identifikatory": 90225,
+    "identifikatory": 90091,
     "pocty_identifikatoru": {
       "KOD_KU": 13074,
       "RUIAN_OKRES": 76,
@@ -130,7 +127,7 @@
       "QCODE": 6258,
       "ICO": 6311,
       "CSU_OKRES": 77,
-      "PSC": 24116,
+      "PSC": 23982,
       "GEONAMES": 5915,
       "KOD_COBCE": 15106,
       "LAU1": 77,
@@ -147,14 +144,17 @@
     "ico_mestske_casti.csv": "4243a679cbf374932d93ac651e5905245532fb49c62311b2d8e271bfe2e2d810",
     "ico_obce.csv": "bf4df40a6399d4a95d20fdbf554d2709409f20ac1c2ecbfbc3954986a96d8b10",
     "mesta_obce_id.csv": "54d01db5b0fe474b5bb3025c2f54709f308d865befc2cf02bed5c0ba9c0b496d",
-    "wikidata_obce.csv": "ef95d2bd492275c394e7b907c855a3afb2c7414661322d0ecc44f4890178785e",
-    "zv_cobce_psc.csv": "0386e57406227a1d114bf2bb3e8311a80c8bd6df39ba78999b13c91167aa9e91"
+    "psc_ruian.csv": "87a24c28fbb617ddb2c7c36bcdf639a64a9647a6031d256252b5f9a1f6340593",
+    "wikidata_obce.csv": "ef95d2bd492275c394e7b907c855a3afb2c7414661322d0ecc44f4890178785e"
   },
+  "model_hosta": "Mac14,15",
+  "procesor_hosta": "Apple M2",
+  "zdroj_finalni": "obec-finder-v1",
+  "revize_trigramy": "493f530acdbe7a63e326244752ebb631947b13fa",
+  "seed": 20261207,
   "zahrev_na_variantu": 12,
   "pozadavku_na_variantu": 120,
   "seed_poradi_odezvy": 43,
-  "model_hosta": "Mac14,15",
-  "procesor_hosta": "Apple M2",
   "pg_trgm": "1.6",
-  "dokonceni": "2026-12-07T17:22:11.861355+01:00"
+  "dokonceni": "2026-12-17T05:34:38.289110+01:00"
 }

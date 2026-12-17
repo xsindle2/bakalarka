@@ -16,6 +16,8 @@ selecting default time zone ... Etc/UTC
 creating configuration files ... ok
 running bootstrap script ... ok
 performing post-bootstrap initialization ... ok
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
 syncing data to disk ... ok
 
 
@@ -23,12 +25,10 @@ Success. You can now start the database server using:
 
     pg_ctl -D /var/lib/postgresql/data -l logfile start
 
-initdb: warning: enabling "trust" authentication for local connections
-initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
-waiting for server to start....2026-12-07 16:17:19.953 UTC [54] LOG:  starting PostgreSQL 15.17 (Debian 15.17-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
-2026-12-07 16:17:19.953 UTC [54] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
-2026-12-07 16:17:19.955 UTC [57] LOG:  database system was shut down at 2026-12-07 16:17:19 UTC
-2026-12-07 16:17:19.958 UTC [54] LOG:  database system is ready to accept connections
+waiting for server to start....2026-12-17 04:29:34.124 UTC [52] LOG:  starting PostgreSQL 15.17 (Debian 15.17-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-17 04:29:34.125 UTC [52] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-17 04:29:34.127 UTC [55] LOG:  database system was shut down at 2026-12-17 04:29:33 UTC
+2026-12-17 04:29:34.130 UTC [52] LOG:  database system is ready to accept connections
  done
 server started
 CREATE DATABASE
@@ -36,21 +36,22 @@ CREATE DATABASE
 
 /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
 
-waiting for server to shut down...2026-12-07 16:17:20.119 UTC [54] LOG:  received fast shutdown request
-.2026-12-07 16:17:20.120 UTC [54] LOG:  aborting any active transactions
-2026-12-07 16:17:20.121 UTC [54] LOG:  background worker "logical replication launcher" (PID 60) exited with exit code 1
-2026-12-07 16:17:20.121 UTC [55] LOG:  shutting down
-2026-12-07 16:17:20.122 UTC [55] LOG:  checkpoint starting: shutdown immediate
-2026-12-07 16:17:20.156 UTC [55] LOG:  checkpoint complete: wrote 922 buffers (5.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.015 s, sync=0.017 s, total=0.035 s; sync files=301, longest=0.009 s, average=0.001 s; distance=4239 kB, estimate=4239 kB
-2026-12-07 16:17:20.160 UTC [54] LOG:  database system is shut down
+2026-12-17 04:29:34.297 UTC [52] LOG:  received fast shutdown request
+waiting for server to shut down....2026-12-17 04:29:34.297 UTC [52] LOG:  aborting any active transactions
+2026-12-17 04:29:34.298 UTC [52] LOG:  background worker "logical replication launcher" (PID 58) exited with exit code 1
+2026-12-17 04:29:34.298 UTC [53] LOG:  shutting down
+2026-12-17 04:29:34.299 UTC [53] LOG:  checkpoint starting: shutdown immediate
+2026-12-17 04:29:34.345 UTC [53] LOG:  checkpoint complete: wrote 922 buffers (5.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.017 s, sync=0.029 s, total=0.048 s; sync files=301, longest=0.021 s, average=0.001 s; distance=4239 kB, estimate=4239 kB
+2026-12-17 04:29:34.350 UTC [52] LOG:  database system is shut down
  done
 server stopped
 
 PostgreSQL init process complete; ready for start up.
 
-2026-12-07 16:17:20.236 UTC [1] LOG:  starting PostgreSQL 15.17 (Debian 15.17-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
-2026-12-07 16:17:20.236 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
-2026-12-07 16:17:20.236 UTC [1] LOG:  listening on IPv6 address "::", port 5432
-2026-12-07 16:17:20.238 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
-2026-12-07 16:17:20.241 UTC [70] LOG:  database system was shut down at 2026-12-07 16:17:20 UTC
-2026-12-07 16:17:20.244 UTC [1] LOG:  database system is ready to accept connections
+2026-12-17 04:29:34.417 UTC [1] LOG:  starting PostgreSQL 15.17 (Debian 15.17-1.pgdg13+1) on aarch64-unknown-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+2026-12-17 04:29:34.418 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+2026-12-17 04:29:34.418 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+2026-12-17 04:29:34.420 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+2026-12-17 04:29:34.425 UTC [68] LOG:  database system was shut down at 2026-12-17 04:29:34 UTC
+2026-12-17 04:29:34.428 UTC [1] LOG:  database system is ready to accept connections
+2026-12-17 04:34:34.525 UTC [66] LOG:  checkpoint starting: time

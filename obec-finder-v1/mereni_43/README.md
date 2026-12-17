@@ -16,9 +16,9 @@ Skript vytvoří vlastní síť, databázový kontejner a webové kontejnery s d
 
 ### Opakování uloženého běhu
 
-Uložený běh ze 7. prosince 2026 porovnával finální revizi `32b669d` s trigramovou revizí `493f530`. V Docker Desktop na Apple M2 běžel Python 3.9.25 a PostgreSQL 15.17. Běžný import obsahoval 34 671 územních jednotek a 90 225 přiřazení identifikátorů. Velikost databáze před experimentem s odezvou byla 30 850 407 B.
+Uložený běh ze 17. prosince 2026 porovnával revizi `6bc6680` s trigramovou revizí `493f530`. Obě pracovaly s databází naplněnou z dodaných CSV včetně `psc_ruian.csv`. V Docker Desktop na Apple M2 běžel Python 3.9.25 a PostgreSQL 15.17. Import obsahoval 34 671 územních jednotek a 90 091 přiřazení identifikátorů. Velikost databáze před experimentem s odezvou byla 30 891 367 B.
 
-Volba `--vstupy` převezme uložené dotazy a zkontroluje otisky CSV. Příkaz funguje přímo z rozbalené přílohy bez Gitu.
+Volba `--vstupy` převezme uložené dotazy a zkontroluje otisky CSV. Po změně zdrojových CSV spusťte nový běh bez této volby. Skript vytvoří a uloží novou sadu dotazů. Příkaz k opakování funguje přímo z rozbalené přílohy bez Gitu.
 
 ```sh
 python3 obec-finder-v1/mereni_43/mereni.py --vystup /tmp/mereni-43-opakovani \
@@ -26,7 +26,7 @@ python3 obec-finder-v1/mereni_43/mereni.py --vystup /tmp/mereni-43-opakovani \
   --pg-obraz postgres:15.17-trixie@sha256:32016c79bea24c14917660106bc23a03341d94b9983aeb41f4130b4f3fbd6dd0
 ```
 
-Takto připnutý veřejný obraz PostgreSQL má stejnou verzi a odlišný identifikátor obrazu než při uloženém běhu. Nově naměřené časy závisejí na prostředí, včetně hardwaru a zatížení hostitele.
+Příkaz používá stejný obraz PostgreSQL jako uložený běh. Nově naměřené časy závisejí na prostředí, včetně hardwaru a zatížení hostitele.
 
 ## Doba odezvy
 

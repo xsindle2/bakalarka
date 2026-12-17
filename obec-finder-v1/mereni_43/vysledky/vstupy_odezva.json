@@ -1,12 +1,12 @@
 {
   "search_presne_0": [
     {
-      "cesta": "/search/69637",
+      "cesta": "/search/69641",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69637"
+        "kod": "69641"
       }
     },
     {
@@ -19,12 +19,12 @@
       }
     },
     {
-      "cesta": "/search/28907",
+      "cesta": "/search/28908",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28907"
+        "kod": "28908"
       }
     },
     {
@@ -55,12 +55,12 @@
       }
     },
     {
-      "cesta": "/search/69002",
+      "cesta": "/search/69101",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69002"
+        "kod": "69101"
       }
     },
     {
@@ -82,12 +82,12 @@
       }
     },
     {
-      "cesta": "/search/35124",
+      "cesta": "/search/35131",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "35124"
+        "kod": "35131"
       }
     },
     {
@@ -154,12 +154,12 @@
       }
     },
     {
-      "cesta": "/search/74764",
+      "cesta": "/search/74768",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74764"
+        "kod": "74768"
       }
     },
     {
@@ -181,12 +181,12 @@
       }
     },
     {
-      "cesta": "/search/33401",
+      "cesta": "/search/33441",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "33401"
+        "kod": "33441"
       }
     },
     {
@@ -217,30 +217,30 @@
       }
     },
     {
-      "cesta": "/search/40337",
+      "cesta": "/search/40338",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "40337"
+        "kod": "40338"
       }
     },
     {
-      "cesta": "/search/47006",
+      "cesta": "/search/47102",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "47006"
+        "kod": "47102"
       }
     },
     {
-      "cesta": "/search/78813",
+      "cesta": "/search/78816",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78813"
+        "kod": "78816"
       }
     },
     {
@@ -316,21 +316,21 @@
       }
     },
     {
-      "cesta": "/search/43159",
+      "cesta": "/search/43182",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "43159"
+        "kod": "43182"
       }
     },
     {
-      "cesta": "/search/27307",
+      "cesta": "/search/27308",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "27307"
+        "kod": "27308"
       }
     },
     {
@@ -379,21 +379,21 @@
       }
     },
     {
-      "cesta": "/search/74718",
+      "cesta": "/search/74721",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74718"
+        "kod": "74721"
       }
     },
     {
-      "cesta": "/search/74722",
+      "cesta": "/search/74725",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74722"
+        "kod": "74725"
       }
     },
     {
@@ -424,30 +424,30 @@
       }
     },
     {
-      "cesta": "/search/58273",
+      "cesta": "/search/58276",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58273"
+        "kod": "58276"
       }
     },
     {
-      "cesta": "/search/74716",
+      "cesta": "/search/74719",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74716"
+        "kod": "74719"
       }
     },
     {
-      "cesta": "/search/27353",
+      "cesta": "/search/27354",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "27353"
+        "kod": "27354"
       }
     },
     {
@@ -460,12 +460,12 @@
       }
     },
     {
-      "cesta": "/search/27036",
+      "cesta": "/search/27041",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "27036"
+        "kod": "27041"
       }
     },
     {
@@ -478,12 +478,12 @@
       }
     },
     {
-      "cesta": "/search/41108",
+      "cesta": "/search/41111",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "41108"
+        "kod": "41111"
       }
     },
     {
@@ -496,12 +496,12 @@
       }
     },
     {
-      "cesta": "/search/54375",
+      "cesta": "/search/54377",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "54375"
+        "kod": "54377"
       }
     },
     {
@@ -559,12 +559,12 @@
       }
     },
     {
-      "cesta": "/search/78964",
+      "cesta": "/search/78972",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78964"
+        "kod": "78972"
       }
     },
     {
@@ -631,12 +631,12 @@
       }
     },
     {
-      "cesta": "/search/69501",
+      "cesta": "/search/69603",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69501"
+        "kod": "69603"
       }
     },
     {
@@ -739,12 +739,12 @@
       }
     },
     {
-      "cesta": "/search/76364",
+      "cesta": "/search/76701",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "76364"
+        "kod": "76701"
       }
     },
     {
@@ -766,12 +766,12 @@
       }
     },
     {
-      "cesta": "/search/36401",
+      "cesta": "/search/36452",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "36401"
+        "kod": "36452"
       }
     },
     {
@@ -784,12 +784,12 @@
       }
     },
     {
-      "cesta": "/search/28936",
+      "cesta": "/search/28937",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28936"
+        "kod": "28937"
       }
     },
     {
@@ -802,12 +802,12 @@
       }
     },
     {
-      "cesta": "/search/67602",
+      "cesta": "/search/67902",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "67602"
+        "kod": "67902"
       }
     },
     {
@@ -829,12 +829,12 @@
       }
     },
     {
-      "cesta": "/search/75627",
+      "cesta": "/search/75642",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "75627"
+        "kod": "75642"
       }
     },
     {
@@ -856,21 +856,21 @@
       }
     },
     {
-      "cesta": "/search/54954",
+      "cesta": "/search/54956",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "54954"
+        "kod": "54956"
       }
     },
     {
-      "cesta": "/search/79342",
+      "cesta": "/search/79356",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "79342"
+        "kod": "79356"
       }
     },
     {
@@ -901,12 +901,12 @@
       }
     },
     {
-      "cesta": "/search/51734",
+      "cesta": "/search/51736",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "51734"
+        "kod": "51736"
       }
     },
     {
@@ -991,12 +991,12 @@
       }
     },
     {
-      "cesta": "/search/46343",
+      "cesta": "/search/46345",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "46343"
+        "kod": "46345"
       }
     },
     {
@@ -1045,12 +1045,12 @@
       }
     },
     {
-      "cesta": "/search/58805",
+      "cesta": "/search/58812",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58805"
+        "kod": "58812"
       }
     },
     {
@@ -1063,12 +1063,12 @@
       }
     },
     {
-      "cesta": "/search/59401",
+      "cesta": "/search/59442",
       "parametry": {},
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "59401"
+        "kod": "59442"
       }
     },
     {
@@ -1083,14 +1083,14 @@
   ],
   "search_presne_1": [
     {
-      "cesta": "/search/69637",
+      "cesta": "/search/69641",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69637"
+        "kod": "69641"
       }
     },
     {
@@ -1105,14 +1105,14 @@
       }
     },
     {
-      "cesta": "/search/28907",
+      "cesta": "/search/28908",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28907"
+        "kod": "28908"
       }
     },
     {
@@ -1149,14 +1149,14 @@
       }
     },
     {
-      "cesta": "/search/69002",
+      "cesta": "/search/69101",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69002"
+        "kod": "69101"
       }
     },
     {
@@ -1182,14 +1182,14 @@
       }
     },
     {
-      "cesta": "/search/35124",
+      "cesta": "/search/35131",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "35124"
+        "kod": "35131"
       }
     },
     {
@@ -1270,14 +1270,14 @@
       }
     },
     {
-      "cesta": "/search/74764",
+      "cesta": "/search/74768",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74764"
+        "kod": "74768"
       }
     },
     {
@@ -1303,14 +1303,14 @@
       }
     },
     {
-      "cesta": "/search/33401",
+      "cesta": "/search/33441",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "33401"
+        "kod": "33441"
       }
     },
     {
@@ -1347,36 +1347,36 @@
       }
     },
     {
-      "cesta": "/search/40337",
+      "cesta": "/search/40338",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "40337"
+        "kod": "40338"
       }
     },
     {
-      "cesta": "/search/47006",
+      "cesta": "/search/47102",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "47006"
+        "kod": "47102"
       }
     },
     {
-      "cesta": "/search/78813",
+      "cesta": "/search/78816",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78813"
+        "kod": "78816"
       }
     },
     {
@@ -1468,25 +1468,25 @@
       }
     },
     {
-      "cesta": "/search/43159",
+      "cesta": "/search/43182",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "43159"
+        "kod": "43182"
       }
     },
     {
-      "cesta": "/search/27307",
+      "cesta": "/search/27308",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "27307"
+        "kod": "27308"
       }
     },
     {
@@ -1545,25 +1545,25 @@
       }
     },
     {
-      "cesta": "/search/74718",
+      "cesta": "/search/74721",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74718"
+        "kod": "74721"
       }
     },
     {
-      "cesta": "/search/74722",
+      "cesta": "/search/74725",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74722"
+        "kod": "74725"
       }
     },
     {
@@ -1600,36 +1600,36 @@
       }
     },
     {
-      "cesta": "/search/58273",
+      "cesta": "/search/58276",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58273"
+        "kod": "58276"
       }
     },
     {
-      "cesta": "/search/74716",
+      "cesta": "/search/74719",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74716"
+        "kod": "74719"
       }
     },
     {
-      "cesta": "/search/27353",
+      "cesta": "/search/27354",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "27353"
+        "kod": "27354"
       }
     },
     {
@@ -1644,14 +1644,14 @@
       }
     },
     {
-      "cesta": "/search/27036",
+      "cesta": "/search/27041",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "27036"
+        "kod": "27041"
       }
     },
     {
@@ -1666,14 +1666,14 @@
       }
     },
     {
-      "cesta": "/search/41108",
+      "cesta": "/search/41111",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "41108"
+        "kod": "41111"
       }
     },
     {
@@ -1688,14 +1688,14 @@
       }
     },
     {
-      "cesta": "/search/54375",
+      "cesta": "/search/54377",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "54375"
+        "kod": "54377"
       }
     },
     {
@@ -1765,14 +1765,14 @@
       }
     },
     {
-      "cesta": "/search/78964",
+      "cesta": "/search/78972",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78964"
+        "kod": "78972"
       }
     },
     {
@@ -1853,14 +1853,14 @@
       }
     },
     {
-      "cesta": "/search/69501",
+      "cesta": "/search/69603",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69501"
+        "kod": "69603"
       }
     },
     {
@@ -1985,14 +1985,14 @@
       }
     },
     {
-      "cesta": "/search/76364",
+      "cesta": "/search/76701",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "76364"
+        "kod": "76701"
       }
     },
     {
@@ -2018,14 +2018,14 @@
       }
     },
     {
-      "cesta": "/search/36401",
+      "cesta": "/search/36452",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "36401"
+        "kod": "36452"
       }
     },
     {
@@ -2040,14 +2040,14 @@
       }
     },
     {
-      "cesta": "/search/28936",
+      "cesta": "/search/28937",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28936"
+        "kod": "28937"
       }
     },
     {
@@ -2062,14 +2062,14 @@
       }
     },
     {
-      "cesta": "/search/67602",
+      "cesta": "/search/67902",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "67602"
+        "kod": "67902"
       }
     },
     {
@@ -2095,14 +2095,14 @@
       }
     },
     {
-      "cesta": "/search/75627",
+      "cesta": "/search/75642",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "75627"
+        "kod": "75642"
       }
     },
     {
@@ -2128,25 +2128,25 @@
       }
     },
     {
-      "cesta": "/search/54954",
+      "cesta": "/search/54956",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "54954"
+        "kod": "54956"
       }
     },
     {
-      "cesta": "/search/79342",
+      "cesta": "/search/79356",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "79342"
+        "kod": "79356"
       }
     },
     {
@@ -2183,14 +2183,14 @@
       }
     },
     {
-      "cesta": "/search/51734",
+      "cesta": "/search/51736",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "51734"
+        "kod": "51736"
       }
     },
     {
@@ -2293,14 +2293,14 @@
       }
     },
     {
-      "cesta": "/search/46343",
+      "cesta": "/search/46345",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "46343"
+        "kod": "46345"
       }
     },
     {
@@ -2359,14 +2359,14 @@
       }
     },
     {
-      "cesta": "/search/58805",
+      "cesta": "/search/58812",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58805"
+        "kod": "58812"
       }
     },
     {
@@ -2381,14 +2381,14 @@
       }
     },
     {
-      "cesta": "/search/59401",
+      "cesta": "/search/59442",
       "parametry": {
         "search_type": "psc"
       },
       "stav": "exact_match",
       "cil": {
         "typ": "PSC",
-        "kod": "59401"
+        "kod": "59442"
       }
     },
     {
@@ -2629,7 +2629,7 @@
       }
     },
     {
-      "cesta": "/search/798216",
+      "cesta": "/search/58365",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -2638,12 +2638,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "79816",
-        "id": 513
+        "kod": "58265",
+        "id": 491
       }
     },
     {
-      "cesta": "/search/7266",
+      "cesta": "/search/85265",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -2652,8 +2652,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74266",
-        "id": 634
+        "kod": "58265",
+        "id": 492
       }
     },
     {
@@ -2713,7 +2713,7 @@
       }
     },
     {
-      "cesta": "/search/34001",
+      "cesta": "/search/34002",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -2722,12 +2722,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "34021",
+        "kod": "34022",
         "id": 667
       }
     },
     {
-      "cesta": "/search/280573",
+      "cesta": "/search/731541",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -2736,8 +2736,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28573",
-        "id": 481
+        "kod": "73541",
+        "id": 689
       }
     },
     {
@@ -2797,7 +2797,7 @@
       }
     },
     {
-      "cesta": "/search/76125",
+      "cesta": "/search/76128",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -2806,7 +2806,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "67125",
+        "kod": "67128",
         "id": 540
       }
     },
@@ -2839,7 +2839,7 @@
       }
     },
     {
-      "cesta": "/search/4003",
+      "cesta": "/search/29440",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -2848,8 +2848,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "40703",
-        "id": 626
+        "kod": "29404",
+        "id": 500
       }
     },
     {
@@ -2993,7 +2993,7 @@
       }
     },
     {
-      "cesta": "/search/96303",
+      "cesta": "/search/280574",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3002,12 +3002,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "46303",
-        "id": 523
+        "kod": "28574",
+        "id": 481
       }
     },
     {
-      "cesta": "/search/46033",
+      "cesta": "/search/798293",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3016,8 +3016,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "46303",
-        "id": 524
+        "kod": "79823",
+        "id": 513
       }
     },
     {
@@ -3091,7 +3091,7 @@
       }
     },
     {
-      "cesta": "/search/582634",
+      "cesta": "/search/582652",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3100,7 +3100,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
+        "kod": "58265",
         "id": 489
       }
     },
@@ -3119,7 +3119,7 @@
       }
     },
     {
-      "cesta": "/search/73988",
+      "cesta": "/search/63992",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3128,7 +3128,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "73984",
+        "kod": "73992",
         "id": 611
       }
     },
@@ -3161,7 +3161,7 @@
       }
     },
     {
-      "cesta": "/search/25873",
+      "cesta": "/search/25874",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3170,7 +3170,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28573",
+        "kod": "28574",
         "id": 484
       }
     },
@@ -3189,7 +3189,7 @@
       }
     },
     {
-      "cesta": "/search/3281",
+      "cesta": "/search/138404",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3198,12 +3198,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38281",
-        "id": 658
+        "kod": "38404",
+        "id": 705
       }
     },
     {
-      "cesta": "/search/29503",
+      "cesta": "/search/29504",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3212,12 +3212,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "29403",
+        "kod": "29404",
         "id": 499
       }
     },
     {
-      "cesta": "/search/138403",
+      "cesta": "/search/79885",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3226,8 +3226,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38403",
-        "id": 705
+        "kod": "78985",
+        "id": 556
       }
     },
     {
@@ -3343,7 +3343,7 @@
       }
     },
     {
-      "cesta": "/search/85263",
+      "cesta": "/search/369165",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3352,8 +3352,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
-        "id": 492
+        "kod": "69165",
+        "id": 593
       }
     },
     {
@@ -3371,7 +3371,7 @@
       }
     },
     {
-      "cesta": "/search/565951",
+      "cesta": "/search/4397",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3380,8 +3380,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "56951",
-        "id": 617
+        "kod": "43987",
+        "id": 682
       }
     },
     {
@@ -3399,7 +3399,7 @@
       }
     },
     {
-      "cesta": "/search/38231",
+      "cesta": "/search/596955",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3408,8 +3408,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38281",
-        "id": 659
+        "kod": "56955",
+        "id": 617
       }
     },
     {
@@ -3483,7 +3483,7 @@
       }
     },
     {
-      "cesta": "/search/74975",
+      "cesta": "/search/74985",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3492,7 +3492,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78975",
+        "kod": "78985",
         "id": 555
       }
     },
@@ -3525,7 +3525,7 @@
       }
     },
     {
-      "cesta": "/search/3843",
+      "cesta": "/search/06101",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3534,8 +3534,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38403",
-        "id": 706
+        "kod": "26101",
+        "id": 579
       }
     },
     {
@@ -3651,7 +3651,7 @@
       }
     },
     {
-      "cesta": "/search/58363",
+      "cesta": "/search/96312",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3660,8 +3660,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
-        "id": 491
+        "kod": "46312",
+        "id": 523
       }
     },
     {
@@ -3688,12 +3688,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69162",
+        "kod": "69165",
         "id": 594
       }
     },
     {
-      "cesta": "/search/439852",
+      "cesta": "/search/439870",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3702,7 +3702,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "43985",
+        "kod": "43987",
         "id": 681
       }
     },
@@ -3735,7 +3735,7 @@
       }
     },
     {
-      "cesta": "/search/1156",
+      "cesta": "/search/1162",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3744,12 +3744,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "41156",
+        "kod": "41162",
         "id": 562
       }
     },
     {
-      "cesta": "/search/731533",
+      "cesta": "/search/3282",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3758,12 +3758,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "73533",
-        "id": 689
+        "kod": "38282",
+        "id": 658
       }
     },
     {
-      "cesta": "/search/460703",
+      "cesta": "/search/026401",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3772,8 +3772,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "40703",
-        "id": 625
+        "kod": "26401",
+        "id": 641
       }
     },
     {
@@ -3786,7 +3786,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "67125",
+        "kod": "67128",
         "id": 538
       }
     },
@@ -3819,7 +3819,7 @@
       }
     },
     {
-      "cesta": "/search/43021",
+      "cesta": "/search/407118",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3828,8 +3828,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "34021",
-        "id": 668
+        "kod": "40711",
+        "id": 625
       }
     },
     {
@@ -3973,7 +3973,7 @@
       }
     },
     {
-      "cesta": "/search/369162",
+      "cesta": "/search/34202",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -3982,8 +3982,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69162",
-        "id": 593
+        "kod": "34022",
+        "id": 668
       }
     },
     {
@@ -4015,7 +4015,7 @@
       }
     },
     {
-      "cesta": "/search/79875",
+      "cesta": "/search/569856",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4024,12 +4024,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78975",
-        "id": 556
+        "kod": "56956",
+        "id": 673
       }
     },
     {
-      "cesta": "/search/562953",
+      "cesta": "/search/7472",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4038,8 +4038,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "56953",
-        "id": 673
+        "kod": "74272",
+        "id": 634
       }
     },
     {
@@ -4327,7 +4327,7 @@
       }
     },
     {
-      "cesta": "/search/798216",
+      "cesta": "/search/58365",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4337,12 +4337,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "79816",
-        "id": 513
+        "kod": "58265",
+        "id": 491
       }
     },
     {
-      "cesta": "/search/7266",
+      "cesta": "/search/85265",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4352,8 +4352,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74266",
-        "id": 634
+        "kod": "58265",
+        "id": 492
       }
     },
     {
@@ -4417,7 +4417,7 @@
       }
     },
     {
-      "cesta": "/search/34001",
+      "cesta": "/search/34002",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4427,12 +4427,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "34021",
+        "kod": "34022",
         "id": 667
       }
     },
     {
-      "cesta": "/search/280573",
+      "cesta": "/search/731541",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4442,8 +4442,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28573",
-        "id": 481
+        "kod": "73541",
+        "id": 689
       }
     },
     {
@@ -4507,7 +4507,7 @@
       }
     },
     {
-      "cesta": "/search/76125",
+      "cesta": "/search/76128",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4517,7 +4517,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "67125",
+        "kod": "67128",
         "id": 540
       }
     },
@@ -4552,7 +4552,7 @@
       }
     },
     {
-      "cesta": "/search/4003",
+      "cesta": "/search/29440",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4562,8 +4562,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "40703",
-        "id": 626
+        "kod": "29404",
+        "id": 500
       }
     },
     {
@@ -4717,7 +4717,7 @@
       }
     },
     {
-      "cesta": "/search/96303",
+      "cesta": "/search/280574",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4727,12 +4727,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "46303",
-        "id": 523
+        "kod": "28574",
+        "id": 481
       }
     },
     {
-      "cesta": "/search/46033",
+      "cesta": "/search/798293",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4742,8 +4742,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "46303",
-        "id": 524
+        "kod": "79823",
+        "id": 513
       }
     },
     {
@@ -4822,7 +4822,7 @@
       }
     },
     {
-      "cesta": "/search/582634",
+      "cesta": "/search/582652",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4832,7 +4832,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
+        "kod": "58265",
         "id": 489
       }
     },
@@ -4852,7 +4852,7 @@
       }
     },
     {
-      "cesta": "/search/73988",
+      "cesta": "/search/63992",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4862,7 +4862,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "73984",
+        "kod": "73992",
         "id": 611
       }
     },
@@ -4897,7 +4897,7 @@
       }
     },
     {
-      "cesta": "/search/25873",
+      "cesta": "/search/25874",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4907,7 +4907,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28573",
+        "kod": "28574",
         "id": 484
       }
     },
@@ -4927,7 +4927,7 @@
       }
     },
     {
-      "cesta": "/search/3281",
+      "cesta": "/search/138404",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4937,12 +4937,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38281",
-        "id": 658
+        "kod": "38404",
+        "id": 705
       }
     },
     {
-      "cesta": "/search/29503",
+      "cesta": "/search/29504",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4952,12 +4952,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "29403",
+        "kod": "29404",
         "id": 499
       }
     },
     {
-      "cesta": "/search/138403",
+      "cesta": "/search/79885",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -4967,8 +4967,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38403",
-        "id": 705
+        "kod": "78985",
+        "id": 556
       }
     },
     {
@@ -5092,7 +5092,7 @@
       }
     },
     {
-      "cesta": "/search/85263",
+      "cesta": "/search/369165",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5102,8 +5102,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
-        "id": 492
+        "kod": "69165",
+        "id": 593
       }
     },
     {
@@ -5122,7 +5122,7 @@
       }
     },
     {
-      "cesta": "/search/565951",
+      "cesta": "/search/4397",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5132,8 +5132,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "56951",
-        "id": 617
+        "kod": "43987",
+        "id": 682
       }
     },
     {
@@ -5152,7 +5152,7 @@
       }
     },
     {
-      "cesta": "/search/38231",
+      "cesta": "/search/596955",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5162,8 +5162,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38281",
-        "id": 659
+        "kod": "56955",
+        "id": 617
       }
     },
     {
@@ -5242,7 +5242,7 @@
       }
     },
     {
-      "cesta": "/search/74975",
+      "cesta": "/search/74985",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5252,7 +5252,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78975",
+        "kod": "78985",
         "id": 555
       }
     },
@@ -5287,7 +5287,7 @@
       }
     },
     {
-      "cesta": "/search/3843",
+      "cesta": "/search/06101",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5297,8 +5297,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38403",
-        "id": 706
+        "kod": "26101",
+        "id": 579
       }
     },
     {
@@ -5422,7 +5422,7 @@
       }
     },
     {
-      "cesta": "/search/58363",
+      "cesta": "/search/96312",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5432,8 +5432,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
-        "id": 491
+        "kod": "46312",
+        "id": 523
       }
     },
     {
@@ -5462,12 +5462,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69162",
+        "kod": "69165",
         "id": 594
       }
     },
     {
-      "cesta": "/search/439852",
+      "cesta": "/search/439870",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5477,7 +5477,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "43985",
+        "kod": "43987",
         "id": 681
       }
     },
@@ -5512,7 +5512,7 @@
       }
     },
     {
-      "cesta": "/search/1156",
+      "cesta": "/search/1162",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5522,12 +5522,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "41156",
+        "kod": "41162",
         "id": 562
       }
     },
     {
-      "cesta": "/search/731533",
+      "cesta": "/search/3282",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5537,12 +5537,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "73533",
-        "id": 689
+        "kod": "38282",
+        "id": 658
       }
     },
     {
-      "cesta": "/search/460703",
+      "cesta": "/search/026401",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5552,8 +5552,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "40703",
-        "id": 625
+        "kod": "26401",
+        "id": 641
       }
     },
     {
@@ -5567,7 +5567,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "67125",
+        "kod": "67128",
         "id": 538
       }
     },
@@ -5602,7 +5602,7 @@
       }
     },
     {
-      "cesta": "/search/43021",
+      "cesta": "/search/407118",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5612,8 +5612,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "34021",
-        "id": 668
+        "kod": "40711",
+        "id": 625
       }
     },
     {
@@ -5767,7 +5767,7 @@
       }
     },
     {
-      "cesta": "/search/369162",
+      "cesta": "/search/34202",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5777,8 +5777,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69162",
-        "id": 593
+        "kod": "34022",
+        "id": 668
       }
     },
     {
@@ -5812,7 +5812,7 @@
       }
     },
     {
-      "cesta": "/search/79875",
+      "cesta": "/search/569856",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5822,12 +5822,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78975",
-        "id": 556
+        "kod": "56956",
+        "id": 673
       }
     },
     {
-      "cesta": "/search/562953",
+      "cesta": "/search/7472",
       "parametry": {
         "max_edits": 1,
         "fuzzy_limit": 5,
@@ -5837,8 +5837,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "56953",
-        "id": 673
+        "kod": "74272",
+        "id": 634
       }
     },
     {
@@ -6113,7 +6113,7 @@
       }
     },
     {
-      "cesta": "/search/798216",
+      "cesta": "/search/58365",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6122,12 +6122,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "79816",
-        "id": 513
+        "kod": "58265",
+        "id": 491
       }
     },
     {
-      "cesta": "/search/7266",
+      "cesta": "/search/85265",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6136,8 +6136,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74266",
-        "id": 634
+        "kod": "58265",
+        "id": 492
       }
     },
     {
@@ -6197,7 +6197,7 @@
       }
     },
     {
-      "cesta": "/search/34001",
+      "cesta": "/search/34002",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6206,12 +6206,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "34021",
+        "kod": "34022",
         "id": 667
       }
     },
     {
-      "cesta": "/search/280573",
+      "cesta": "/search/731541",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6220,8 +6220,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28573",
-        "id": 481
+        "kod": "73541",
+        "id": 689
       }
     },
     {
@@ -6281,7 +6281,7 @@
       }
     },
     {
-      "cesta": "/search/76125",
+      "cesta": "/search/76128",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6290,7 +6290,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "67125",
+        "kod": "67128",
         "id": 540
       }
     },
@@ -6323,7 +6323,7 @@
       }
     },
     {
-      "cesta": "/search/4003",
+      "cesta": "/search/29440",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6332,8 +6332,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "40703",
-        "id": 626
+        "kod": "29404",
+        "id": 500
       }
     },
     {
@@ -6477,7 +6477,7 @@
       }
     },
     {
-      "cesta": "/search/96303",
+      "cesta": "/search/280574",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6486,12 +6486,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "46303",
-        "id": 523
+        "kod": "28574",
+        "id": 481
       }
     },
     {
-      "cesta": "/search/46033",
+      "cesta": "/search/798293",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6500,8 +6500,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "46303",
-        "id": 524
+        "kod": "79823",
+        "id": 513
       }
     },
     {
@@ -6575,7 +6575,7 @@
       }
     },
     {
-      "cesta": "/search/582634",
+      "cesta": "/search/582652",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6584,7 +6584,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
+        "kod": "58265",
         "id": 489
       }
     },
@@ -6603,7 +6603,7 @@
       }
     },
     {
-      "cesta": "/search/73988",
+      "cesta": "/search/63992",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6612,7 +6612,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "73984",
+        "kod": "73992",
         "id": 611
       }
     },
@@ -6645,7 +6645,7 @@
       }
     },
     {
-      "cesta": "/search/25873",
+      "cesta": "/search/25874",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6654,7 +6654,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28573",
+        "kod": "28574",
         "id": 484
       }
     },
@@ -6673,7 +6673,7 @@
       }
     },
     {
-      "cesta": "/search/3281",
+      "cesta": "/search/138404",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6682,12 +6682,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38281",
-        "id": 658
+        "kod": "38404",
+        "id": 705
       }
     },
     {
-      "cesta": "/search/29503",
+      "cesta": "/search/29504",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6696,12 +6696,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "29403",
+        "kod": "29404",
         "id": 499
       }
     },
     {
-      "cesta": "/search/138403",
+      "cesta": "/search/79885",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6710,8 +6710,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38403",
-        "id": 705
+        "kod": "78985",
+        "id": 556
       }
     },
     {
@@ -6827,7 +6827,7 @@
       }
     },
     {
-      "cesta": "/search/85263",
+      "cesta": "/search/369165",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6836,8 +6836,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
-        "id": 492
+        "kod": "69165",
+        "id": 593
       }
     },
     {
@@ -6855,7 +6855,7 @@
       }
     },
     {
-      "cesta": "/search/565951",
+      "cesta": "/search/4397",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6864,8 +6864,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "56951",
-        "id": 617
+        "kod": "43987",
+        "id": 682
       }
     },
     {
@@ -6883,7 +6883,7 @@
       }
     },
     {
-      "cesta": "/search/38231",
+      "cesta": "/search/596955",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6892,8 +6892,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38281",
-        "id": 659
+        "kod": "56955",
+        "id": 617
       }
     },
     {
@@ -6967,7 +6967,7 @@
       }
     },
     {
-      "cesta": "/search/74975",
+      "cesta": "/search/74985",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -6976,7 +6976,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78975",
+        "kod": "78985",
         "id": 555
       }
     },
@@ -7009,7 +7009,7 @@
       }
     },
     {
-      "cesta": "/search/3843",
+      "cesta": "/search/06101",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7018,8 +7018,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38403",
-        "id": 706
+        "kod": "26101",
+        "id": 579
       }
     },
     {
@@ -7135,7 +7135,7 @@
       }
     },
     {
-      "cesta": "/search/58363",
+      "cesta": "/search/96312",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7144,8 +7144,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
-        "id": 491
+        "kod": "46312",
+        "id": 523
       }
     },
     {
@@ -7172,12 +7172,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69162",
+        "kod": "69165",
         "id": 594
       }
     },
     {
-      "cesta": "/search/439852",
+      "cesta": "/search/439870",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7186,7 +7186,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "43985",
+        "kod": "43987",
         "id": 681
       }
     },
@@ -7219,7 +7219,7 @@
       }
     },
     {
-      "cesta": "/search/1156",
+      "cesta": "/search/1162",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7228,12 +7228,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "41156",
+        "kod": "41162",
         "id": 562
       }
     },
     {
-      "cesta": "/search/731533",
+      "cesta": "/search/3282",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7242,12 +7242,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "73533",
-        "id": 689
+        "kod": "38282",
+        "id": 658
       }
     },
     {
-      "cesta": "/search/460703",
+      "cesta": "/search/026401",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7256,8 +7256,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "40703",
-        "id": 625
+        "kod": "26401",
+        "id": 641
       }
     },
     {
@@ -7270,7 +7270,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "67125",
+        "kod": "67128",
         "id": 538
       }
     },
@@ -7303,7 +7303,7 @@
       }
     },
     {
-      "cesta": "/search/43021",
+      "cesta": "/search/407118",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7312,8 +7312,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "34021",
-        "id": 668
+        "kod": "40711",
+        "id": 625
       }
     },
     {
@@ -7457,7 +7457,7 @@
       }
     },
     {
-      "cesta": "/search/369162",
+      "cesta": "/search/34202",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7466,8 +7466,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69162",
-        "id": 593
+        "kod": "34022",
+        "id": 668
       }
     },
     {
@@ -7499,7 +7499,7 @@
       }
     },
     {
-      "cesta": "/search/79875",
+      "cesta": "/search/569856",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7508,12 +7508,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78975",
-        "id": 556
+        "kod": "56956",
+        "id": 673
       }
     },
     {
-      "cesta": "/search/562953",
+      "cesta": "/search/7472",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7522,8 +7522,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "56953",
-        "id": 673
+        "kod": "74272",
+        "id": 634
       }
     },
     {
@@ -7811,7 +7811,7 @@
       }
     },
     {
-      "cesta": "/search/798216",
+      "cesta": "/search/58365",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7821,12 +7821,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "79816",
-        "id": 513
+        "kod": "58265",
+        "id": 491
       }
     },
     {
-      "cesta": "/search/7266",
+      "cesta": "/search/85265",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7836,8 +7836,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "74266",
-        "id": 634
+        "kod": "58265",
+        "id": 492
       }
     },
     {
@@ -7901,7 +7901,7 @@
       }
     },
     {
-      "cesta": "/search/34001",
+      "cesta": "/search/34002",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7911,12 +7911,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "34021",
+        "kod": "34022",
         "id": 667
       }
     },
     {
-      "cesta": "/search/280573",
+      "cesta": "/search/731541",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -7926,8 +7926,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28573",
-        "id": 481
+        "kod": "73541",
+        "id": 689
       }
     },
     {
@@ -7991,7 +7991,7 @@
       }
     },
     {
-      "cesta": "/search/76125",
+      "cesta": "/search/76128",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8001,7 +8001,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "67125",
+        "kod": "67128",
         "id": 540
       }
     },
@@ -8036,7 +8036,7 @@
       }
     },
     {
-      "cesta": "/search/4003",
+      "cesta": "/search/29440",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8046,8 +8046,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "40703",
-        "id": 626
+        "kod": "29404",
+        "id": 500
       }
     },
     {
@@ -8201,7 +8201,7 @@
       }
     },
     {
-      "cesta": "/search/96303",
+      "cesta": "/search/280574",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8211,12 +8211,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "46303",
-        "id": 523
+        "kod": "28574",
+        "id": 481
       }
     },
     {
-      "cesta": "/search/46033",
+      "cesta": "/search/798293",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8226,8 +8226,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "46303",
-        "id": 524
+        "kod": "79823",
+        "id": 513
       }
     },
     {
@@ -8306,7 +8306,7 @@
       }
     },
     {
-      "cesta": "/search/582634",
+      "cesta": "/search/582652",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8316,7 +8316,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
+        "kod": "58265",
         "id": 489
       }
     },
@@ -8336,7 +8336,7 @@
       }
     },
     {
-      "cesta": "/search/73988",
+      "cesta": "/search/63992",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8346,7 +8346,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "73984",
+        "kod": "73992",
         "id": 611
       }
     },
@@ -8381,7 +8381,7 @@
       }
     },
     {
-      "cesta": "/search/25873",
+      "cesta": "/search/25874",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8391,7 +8391,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "28573",
+        "kod": "28574",
         "id": 484
       }
     },
@@ -8411,7 +8411,7 @@
       }
     },
     {
-      "cesta": "/search/3281",
+      "cesta": "/search/138404",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8421,12 +8421,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38281",
-        "id": 658
+        "kod": "38404",
+        "id": 705
       }
     },
     {
-      "cesta": "/search/29503",
+      "cesta": "/search/29504",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8436,12 +8436,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "29403",
+        "kod": "29404",
         "id": 499
       }
     },
     {
-      "cesta": "/search/138403",
+      "cesta": "/search/79885",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8451,8 +8451,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38403",
-        "id": 705
+        "kod": "78985",
+        "id": 556
       }
     },
     {
@@ -8576,7 +8576,7 @@
       }
     },
     {
-      "cesta": "/search/85263",
+      "cesta": "/search/369165",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8586,8 +8586,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
-        "id": 492
+        "kod": "69165",
+        "id": 593
       }
     },
     {
@@ -8606,7 +8606,7 @@
       }
     },
     {
-      "cesta": "/search/565951",
+      "cesta": "/search/4397",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8616,8 +8616,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "56951",
-        "id": 617
+        "kod": "43987",
+        "id": 682
       }
     },
     {
@@ -8636,7 +8636,7 @@
       }
     },
     {
-      "cesta": "/search/38231",
+      "cesta": "/search/596955",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8646,8 +8646,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38281",
-        "id": 659
+        "kod": "56955",
+        "id": 617
       }
     },
     {
@@ -8726,7 +8726,7 @@
       }
     },
     {
-      "cesta": "/search/74975",
+      "cesta": "/search/74985",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8736,7 +8736,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78975",
+        "kod": "78985",
         "id": 555
       }
     },
@@ -8771,7 +8771,7 @@
       }
     },
     {
-      "cesta": "/search/3843",
+      "cesta": "/search/06101",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8781,8 +8781,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "38403",
-        "id": 706
+        "kod": "26101",
+        "id": 579
       }
     },
     {
@@ -8906,7 +8906,7 @@
       }
     },
     {
-      "cesta": "/search/58363",
+      "cesta": "/search/96312",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8916,8 +8916,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "58263",
-        "id": 491
+        "kod": "46312",
+        "id": 523
       }
     },
     {
@@ -8946,12 +8946,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69162",
+        "kod": "69165",
         "id": 594
       }
     },
     {
-      "cesta": "/search/439852",
+      "cesta": "/search/439870",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -8961,7 +8961,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "43985",
+        "kod": "43987",
         "id": 681
       }
     },
@@ -8996,7 +8996,7 @@
       }
     },
     {
-      "cesta": "/search/1156",
+      "cesta": "/search/1162",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -9006,12 +9006,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "41156",
+        "kod": "41162",
         "id": 562
       }
     },
     {
-      "cesta": "/search/731533",
+      "cesta": "/search/3282",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -9021,12 +9021,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "73533",
-        "id": 689
+        "kod": "38282",
+        "id": 658
       }
     },
     {
-      "cesta": "/search/460703",
+      "cesta": "/search/026401",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -9036,8 +9036,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "40703",
-        "id": 625
+        "kod": "26401",
+        "id": 641
       }
     },
     {
@@ -9051,7 +9051,7 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "67125",
+        "kod": "67128",
         "id": 538
       }
     },
@@ -9086,7 +9086,7 @@
       }
     },
     {
-      "cesta": "/search/43021",
+      "cesta": "/search/407118",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -9096,8 +9096,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "34021",
-        "id": 668
+        "kod": "40711",
+        "id": 625
       }
     },
     {
@@ -9251,7 +9251,7 @@
       }
     },
     {
-      "cesta": "/search/369162",
+      "cesta": "/search/34202",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -9261,8 +9261,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "69162",
-        "id": 593
+        "kod": "34022",
+        "id": 668
       }
     },
     {
@@ -9296,7 +9296,7 @@
       }
     },
     {
-      "cesta": "/search/79875",
+      "cesta": "/search/569856",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -9306,12 +9306,12 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "78975",
-        "id": 556
+        "kod": "56956",
+        "id": 673
       }
     },
     {
-      "cesta": "/search/562953",
+      "cesta": "/search/7472",
       "parametry": {
         "max_edits": 2,
         "fuzzy_limit": 5,
@@ -9321,8 +9321,8 @@
       "stav": "fuzzy_match",
       "cil": {
         "typ": "PSC",
-        "kod": "56953",
-        "id": 673
+        "kod": "74272",
+        "id": 634
       }
     },
     {

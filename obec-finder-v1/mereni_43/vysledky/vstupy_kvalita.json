@@ -2,8 +2,8 @@
   {
     "id": 540,
     "typ": "PSC",
-    "kod": "67125",
-    "vstup": "76125",
+    "kod": "67128",
+    "vstup": "76128",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -13,8 +13,8 @@
   {
     "id": 484,
     "typ": "PSC",
-    "kod": "28573",
-    "vstup": "25873",
+    "kod": "28574",
+    "vstup": "25874",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -24,8 +24,8 @@
   {
     "id": 667,
     "typ": "PSC",
-    "kod": "34021",
-    "vstup": "34001",
+    "kod": "34022",
+    "vstup": "34002",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -46,8 +46,8 @@
   {
     "id": 489,
     "typ": "PSC",
-    "kod": "58263",
-    "vstup": "582634",
+    "kod": "58265",
+    "vstup": "582652",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -57,32 +57,32 @@
   {
     "id": 575,
     "typ": "PSC",
-    "kod": "50362",
-    "vstup": "70326",
+    "kod": "50364",
+    "vstup": "70346",
     "chyby": 2,
     "operace": [
       "zamena",
       "prohozeni"
     ],
-    "mezivysledek": "70362"
+    "mezivysledek": "70364"
   },
   {
     "id": 624,
     "typ": "PSC",
-    "kod": "56951",
-    "vstup": "56519",
+    "kod": "56955",
+    "vstup": "5595",
     "chyby": 2,
     "operace": [
       "prohozeni",
-      "prohozeni"
+      "vynechani"
     ],
-    "mezivysledek": "56591"
+    "mezivysledek": "56595"
   },
   {
     "id": 555,
     "typ": "PSC",
-    "kod": "78975",
-    "vstup": "74975",
+    "kod": "78985",
+    "vstup": "74985",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -103,8 +103,8 @@
   {
     "id": 681,
     "typ": "PSC",
-    "kod": "43985",
-    "vstup": "439852",
+    "kod": "43987",
+    "vstup": "439870",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -206,14 +206,14 @@
   {
     "id": 527,
     "typ": "PSC",
-    "kod": "46303",
-    "vstup": "46830",
+    "kod": "46312",
+    "vstup": "46821",
     "chyby": 2,
     "operace": [
       "zamena",
       "prohozeni"
     ],
-    "mezivysledek": "46803"
+    "mezivysledek": "46812"
   },
   {
     "id": 390,
@@ -276,8 +276,8 @@
   {
     "id": 611,
     "typ": "PSC",
-    "kod": "73984",
-    "vstup": "73988",
+    "kod": "73992",
+    "vstup": "63992",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -310,14 +310,14 @@
   {
     "id": 488,
     "typ": "PSC",
-    "kod": "28573",
-    "vstup": "287530",
+    "kod": "28574",
+    "vstup": "287534",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vlozeni"
     ],
-    "mezivysledek": "28753"
+    "mezivysledek": "28754"
   },
   {
     "id": 45,
@@ -369,14 +369,14 @@
   {
     "id": 567,
     "typ": "PSC",
-    "kod": "41156",
-    "vstup": "41182",
+    "kod": "41162",
+    "vstup": "41183",
     "chyby": 2,
     "operace": [
       "zamena",
       "zamena"
     ],
-    "mezivysledek": "41186"
+    "mezivysledek": "41182"
   },
   {
     "id": 450,
@@ -414,14 +414,14 @@
   {
     "id": 501,
     "typ": "PSC",
-    "kod": "29403",
+    "kod": "29404",
     "vstup": "298408",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "zamena"
     ],
-    "mezivysledek": "298403"
+    "mezivysledek": "298404"
   },
   {
     "id": 133,
@@ -450,7 +450,7 @@
   {
     "id": 594,
     "typ": "PSC",
-    "kod": "69162",
+    "kod": "69165",
     "vstup": "6916",
     "chyby": 1,
     "operace": [
@@ -542,8 +542,8 @@
   {
     "id": 562,
     "typ": "PSC",
-    "kod": "41156",
-    "vstup": "1156",
+    "kod": "41162",
+    "vstup": "1162",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -633,14 +633,14 @@
   {
     "id": 685,
     "typ": "PSC",
-    "kod": "43985",
-    "vstup": "4319875",
+    "kod": "43987",
+    "vstup": "4319879",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vlozeni"
     ],
-    "mezivysledek": "431985"
+    "mezivysledek": "431987"
   },
   {
     "id": 746,
@@ -667,7 +667,7 @@
   {
     "id": 538,
     "typ": "PSC",
-    "kod": "67125",
+    "kod": "67128",
     "vstup": "6712",
     "chyby": 1,
     "operace": [
@@ -678,8 +678,8 @@
   {
     "id": 499,
     "typ": "PSC",
-    "kod": "29403",
-    "vstup": "29503",
+    "kod": "29404",
+    "vstup": "29504",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -725,14 +725,14 @@
   {
     "id": 534,
     "typ": "PSC",
-    "kod": "75366",
-    "vstup": "736",
+    "kod": "75501",
+    "vstup": "751",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vynechani"
     ],
-    "mezivysledek": "7366"
+    "mezivysledek": "7501"
   },
   {
     "id": 104,
@@ -783,14 +783,14 @@
   {
     "id": 640,
     "typ": "PSC",
-    "kod": "74266",
-    "vstup": "67266",
+    "kod": "74272",
+    "vstup": "32472",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "zamena"
     ],
-    "mezivysledek": "47266"
+    "mezivysledek": "72472"
   },
   {
     "id": 438,
@@ -842,20 +842,20 @@
   {
     "id": 504,
     "typ": "PSC",
-    "kod": "29403",
-    "vstup": "924083",
+    "kod": "29404",
+    "vstup": "924084",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vlozeni"
     ],
-    "mezivysledek": "92403"
+    "mezivysledek": "92404"
   },
   {
     "id": 682,
     "typ": "PSC",
-    "kod": "43985",
-    "vstup": "4395",
+    "kod": "43987",
+    "vstup": "4397",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -865,20 +865,20 @@
   {
     "id": 493,
     "typ": "PSC",
-    "kod": "58263",
-    "vstup": "52163",
+    "kod": "58265",
+    "vstup": "52165",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vynechani"
     ],
-    "mezivysledek": "582163"
+    "mezivysledek": "582165"
   },
   {
     "id": 617,
     "typ": "PSC",
-    "kod": "56951",
-    "vstup": "565951",
+    "kod": "56955",
+    "vstup": "596955",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -946,8 +946,8 @@
   {
     "id": 659,
     "typ": "PSC",
-    "kod": "38281",
-    "vstup": "38231",
+    "kod": "38282",
+    "vstup": "38232",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -957,14 +957,14 @@
   {
     "id": 670,
     "typ": "PSC",
-    "kod": "34021",
-    "vstup": "30216",
+    "kod": "34022",
+    "vstup": "30225",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vlozeni"
     ],
-    "mezivysledek": "3021"
+    "mezivysledek": "3022"
   },
   {
     "id": 724,
@@ -1094,8 +1094,8 @@
   {
     "id": 524,
     "typ": "PSC",
-    "kod": "46303",
-    "vstup": "46033",
+    "kod": "46312",
+    "vstup": "46132",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -1161,8 +1161,8 @@
   {
     "id": 513,
     "typ": "PSC",
-    "kod": "79816",
-    "vstup": "798216",
+    "kod": "79823",
+    "vstup": "798293",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -1183,8 +1183,8 @@
   {
     "id": 580,
     "typ": "PSC",
-    "kod": "25901",
-    "vstup": "25091",
+    "kod": "26101",
+    "vstup": "21601",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -1217,20 +1217,20 @@
   {
     "id": 606,
     "typ": "PSC",
-    "kod": "58242",
-    "vstup": "5292",
+    "kod": "58244",
+    "vstup": "524",
     "chyby": 2,
     "operace": [
       "vynechani",
-      "zamena"
+      "vynechani"
     ],
-    "mezivysledek": "5242"
+    "mezivysledek": "5244"
   },
   {
     "id": 491,
     "typ": "PSC",
-    "kod": "58263",
-    "vstup": "58363",
+    "kod": "58265",
+    "vstup": "58365",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -1240,8 +1240,8 @@
   {
     "id": 523,
     "typ": "PSC",
-    "kod": "46303",
-    "vstup": "96303",
+    "kod": "46312",
+    "vstup": "96312",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -1273,8 +1273,8 @@
   {
     "id": 481,
     "typ": "PSC",
-    "kod": "28573",
-    "vstup": "280573",
+    "kod": "28574",
+    "vstup": "280574",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -1295,14 +1295,14 @@
   {
     "id": 576,
     "typ": "PSC",
-    "kod": "50362",
-    "vstup": "5026",
+    "kod": "50364",
+    "vstup": "5046",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vynechani"
     ],
-    "mezivysledek": "50326"
+    "mezivysledek": "50346"
   },
   {
     "id": 819,
@@ -1318,14 +1318,14 @@
   {
     "id": 608,
     "typ": "PSC",
-    "kod": "58242",
-    "vstup": "5284",
+    "kod": "58244",
+    "vstup": "52864",
     "chyby": 2,
     "operace": [
       "prohozeni",
-      "vynechani"
+      "zamena"
     ],
-    "mezivysledek": "52842"
+    "mezivysledek": "52844"
   },
   {
     "id": 105,
@@ -1388,14 +1388,14 @@
   {
     "id": 671,
     "typ": "PSC",
-    "kod": "34021",
-    "vstup": "04012",
+    "kod": "34022",
+    "vstup": "40022",
     "chyby": 2,
     "operace": [
       "zamena",
       "prohozeni"
     ],
-    "mezivysledek": "04021"
+    "mezivysledek": "04022"
   },
   {
     "id": 267,
@@ -1422,8 +1422,8 @@
   {
     "id": 689,
     "typ": "PSC",
-    "kod": "73533",
-    "vstup": "731533",
+    "kod": "73541",
+    "vstup": "731541",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -1489,26 +1489,26 @@
   {
     "id": 550,
     "typ": "PSC",
-    "kod": "39833",
-    "vstup": "8933",
+    "kod": "39834",
+    "vstup": "394",
     "chyby": 2,
     "operace": [
       "vynechani",
-      "prohozeni"
+      "vynechani"
     ],
-    "mezivysledek": "9833"
+    "mezivysledek": "3984"
   },
   {
     "id": 526,
     "typ": "PSC",
-    "kod": "46303",
-    "vstup": "4623",
+    "kod": "46312",
+    "vstup": "4622",
     "chyby": 2,
     "operace": [
       "vynechani",
       "zamena"
     ],
-    "mezivysledek": "4633"
+    "mezivysledek": "4632"
   },
   {
     "id": 26,
@@ -1524,20 +1524,20 @@
   {
     "id": 583,
     "typ": "PSC",
-    "kod": "25901",
+    "kod": "26101",
     "vstup": "2801",
     "chyby": 2,
     "operace": [
       "zamena",
       "vynechani"
     ],
-    "mezivysledek": "28901"
+    "mezivysledek": "28101"
   },
   {
     "id": 706,
     "typ": "PSC",
-    "kod": "38403",
-    "vstup": "3843",
+    "kod": "38404",
+    "vstup": "3844",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -1547,14 +1547,14 @@
   {
     "id": 502,
     "typ": "PSC",
-    "kod": "29403",
-    "vstup": "903",
+    "kod": "29404",
+    "vstup": "904",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vynechani"
     ],
-    "mezivysledek": "2903"
+    "mezivysledek": "2904"
   },
   {
     "id": 23,
@@ -1571,8 +1571,8 @@
   {
     "id": 603,
     "typ": "PSC",
-    "kod": "58242",
-    "vstup": "58262",
+    "kod": "58244",
+    "vstup": "58264",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -1582,14 +1582,14 @@
   {
     "id": 648,
     "typ": "PSC",
-    "kod": "26301",
-    "vstup": "23610",
+    "kod": "26401",
+    "vstup": "24610",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "prohozeni"
     ],
-    "mezivysledek": "26310"
+    "mezivysledek": "26410"
   },
   {
     "id": 722,
@@ -1605,8 +1605,8 @@
   {
     "id": 658,
     "typ": "PSC",
-    "kod": "38281",
-    "vstup": "3281",
+    "kod": "38282",
+    "vstup": "3282",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -1627,8 +1627,8 @@
   {
     "id": 579,
     "typ": "PSC",
-    "kod": "25901",
-    "vstup": "05901",
+    "kod": "26101",
+    "vstup": "06101",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -1638,8 +1638,8 @@
   {
     "id": 705,
     "typ": "PSC",
-    "kod": "38403",
-    "vstup": "138403",
+    "kod": "38404",
+    "vstup": "138404",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -1685,8 +1685,8 @@
   {
     "id": 514,
     "typ": "PSC",
-    "kod": "79816",
-    "vstup": "7916",
+    "kod": "79823",
+    "vstup": "7923",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -1696,26 +1696,26 @@
   {
     "id": 717,
     "typ": "PSC",
-    "kod": "46005",
-    "vstup": "406505",
+    "kod": "46007",
+    "vstup": "406507",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "prohozeni"
     ],
-    "mezivysledek": "460505"
+    "mezivysledek": "460507"
   },
   {
     "id": 599,
     "typ": "PSC",
-    "kod": "69162",
-    "vstup": "21962",
+    "kod": "69165",
+    "vstup": "21965",
     "chyby": 2,
     "operace": [
       "zamena",
       "prohozeni"
     ],
-    "mezivysledek": "29162"
+    "mezivysledek": "29165"
   },
   {
     "id": 207,
@@ -1732,8 +1732,8 @@
   {
     "id": 642,
     "typ": "PSC",
-    "kod": "26301",
-    "vstup": "6301",
+    "kod": "26401",
+    "vstup": "2641",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -1743,8 +1743,8 @@
   {
     "id": 556,
     "typ": "PSC",
-    "kod": "78975",
-    "vstup": "79875",
+    "kod": "78985",
+    "vstup": "79885",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -1754,14 +1754,14 @@
   {
     "id": 605,
     "typ": "PSC",
-    "kod": "58242",
-    "vstup": "584212",
+    "kod": "58244",
+    "vstup": "584214",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "prohozeni"
     ],
-    "mezivysledek": "582412"
+    "mezivysledek": "582414"
   },
   {
     "id": 172,
@@ -1777,8 +1777,8 @@
   {
     "id": 626,
     "typ": "PSC",
-    "kod": "40703",
-    "vstup": "4003",
+    "kod": "40711",
+    "vstup": "0711",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -1811,8 +1811,8 @@
   {
     "id": 673,
     "typ": "PSC",
-    "kod": "56953",
-    "vstup": "562953",
+    "kod": "56956",
+    "vstup": "569856",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -1857,14 +1857,14 @@
   {
     "id": 581,
     "typ": "PSC",
-    "kod": "25901",
-    "vstup": "529051",
+    "kod": "26101",
+    "vstup": "621301",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "prohozeni"
     ],
-    "mezivysledek": "259051"
+    "mezivysledek": "261301"
   },
   {
     "id": 406,
@@ -1903,8 +1903,8 @@
   {
     "id": 500,
     "typ": "PSC",
-    "kod": "29403",
-    "vstup": "29430",
+    "kod": "29404",
+    "vstup": "29440",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -2059,8 +2059,8 @@
   {
     "id": 634,
     "typ": "PSC",
-    "kod": "74266",
-    "vstup": "7266",
+    "kod": "74272",
+    "vstup": "7472",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -2105,8 +2105,8 @@
   {
     "id": 492,
     "typ": "PSC",
-    "kod": "58263",
-    "vstup": "85263",
+    "kod": "58265",
+    "vstup": "85265",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -2128,14 +2128,14 @@
   {
     "id": 632,
     "typ": "PSC",
-    "kod": "40703",
-    "vstup": "4007",
+    "kod": "40711",
+    "vstup": "04171",
     "chyby": 2,
     "operace": [
       "prohozeni",
-      "vynechani"
+      "prohozeni"
     ],
-    "mezivysledek": "40073"
+    "mezivysledek": "04711"
   },
   {
     "id": 255,
@@ -2163,8 +2163,8 @@
   {
     "id": 593,
     "typ": "PSC",
-    "kod": "69162",
-    "vstup": "369162",
+    "kod": "69165",
+    "vstup": "369165",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -2209,26 +2209,26 @@
   {
     "id": 647,
     "typ": "PSC",
-    "kod": "26301",
-    "vstup": "76381",
+    "kod": "26401",
+    "vstup": "264731",
     "chyby": 2,
     "operace": [
       "zamena",
-      "zamena"
+      "vlozeni"
     ],
-    "mezivysledek": "26381"
+    "mezivysledek": "26471"
   },
   {
     "id": 541,
     "typ": "PSC",
-    "kod": "67125",
-    "vstup": "2867125",
+    "kod": "67128",
+    "vstup": "2867128",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vlozeni"
     ],
-    "mezivysledek": "267125"
+    "mezivysledek": "267128"
   },
   {
     "id": 191,
@@ -2245,8 +2245,8 @@
   {
     "id": 668,
     "typ": "PSC",
-    "kod": "34021",
-    "vstup": "43021",
+    "kod": "34022",
+    "vstup": "34202",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -2326,8 +2326,8 @@
   {
     "id": 625,
     "typ": "PSC",
-    "kod": "40703",
-    "vstup": "460703",
+    "kod": "40711",
+    "vstup": "407118",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -2361,14 +2361,14 @@
   {
     "id": 710,
     "typ": "PSC",
-    "kod": "38403",
-    "vstup": "84103",
+    "kod": "38404",
+    "vstup": "84104",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vlozeni"
     ],
-    "mezivysledek": "8403"
+    "mezivysledek": "8404"
   },
   {
     "id": 785,
@@ -2407,8 +2407,8 @@
   {
     "id": 641,
     "typ": "PSC",
-    "kod": "26301",
-    "vstup": "263071",
+    "kod": "26401",
+    "vstup": "026401",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -2465,14 +2465,14 @@
   {
     "id": 517,
     "typ": "PSC",
-    "kod": "79816",
-    "vstup": "798962",
+    "kod": "79823",
+    "vstup": "798934",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "zamena"
     ],
-    "mezivysledek": "798162"
+    "mezivysledek": "798234"
   },
   {
     "id": 241,
@@ -2523,8 +2523,8 @@
   {
     "id": 610,
     "typ": "PSC",
-    "kod": "73984",
-    "vstup": "3984",
+    "kod": "73992",
+    "vstup": "3992",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -2546,8 +2546,8 @@
   {
     "id": 564,
     "typ": "PSC",
-    "kod": "41156",
-    "vstup": "14156",
+    "kod": "41162",
+    "vstup": "14162",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -2569,14 +2569,14 @@
   {
     "id": 495,
     "typ": "PSC",
-    "kod": "58263",
-    "vstup": "58553",
+    "kod": "58265",
+    "vstup": "58555",
     "chyby": 2,
     "operace": [
       "zamena",
       "zamena"
     ],
-    "mezivysledek": "58563"
+    "mezivysledek": "58565"
   },
   {
     "id": 211,
@@ -2592,14 +2592,14 @@
   {
     "id": 511,
     "typ": "PSC",
-    "kod": "27064",
-    "vstup": "23044",
+    "kod": "27065",
+    "vstup": "23045",
     "chyby": 2,
     "operace": [
       "zamena",
       "zamena"
     ],
-    "mezivysledek": "23064"
+    "mezivysledek": "23065"
   },
   {
     "id": 343,
@@ -2674,20 +2674,20 @@
   {
     "id": 645,
     "typ": "PSC",
-    "kod": "26301",
-    "vstup": "2868301",
+    "kod": "26401",
+    "vstup": "265014",
     "chyby": 2,
     "operace": [
       "vlozeni",
-      "vlozeni"
+      "zamena"
     ],
-    "mezivysledek": "268301"
+    "mezivysledek": "264014"
   },
   {
     "id": 602,
     "typ": "PSC",
-    "kod": "58242",
-    "vstup": "5824",
+    "kod": "58244",
+    "vstup": "5844",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -2766,14 +2766,14 @@
   {
     "id": 664,
     "typ": "PSC",
-    "kod": "38281",
-    "vstup": "88218",
+    "kod": "38282",
+    "vstup": "88228",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "zamena"
     ],
-    "mezivysledek": "38218"
+    "mezivysledek": "38228"
   },
   {
     "id": 82,
@@ -2800,8 +2800,8 @@
   {
     "id": 619,
     "typ": "PSC",
-    "kod": "56951",
-    "vstup": "56955",
+    "kod": "56955",
+    "vstup": "56951",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -2904,19 +2904,19 @@
   {
     "id": 672,
     "typ": "PSC",
-    "kod": "34021",
-    "vstup": "4012",
+    "kod": "34022",
+    "vstup": "0422",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vynechani"
     ],
-    "mezivysledek": "34012"
+    "mezivysledek": "30422"
   },
   {
     "id": 654,
     "typ": "PSC",
-    "kod": "27737",
+    "kod": "27738",
     "vstup": "7273",
     "chyby": 2,
     "operace": [
@@ -2940,8 +2940,8 @@
   {
     "id": 627,
     "typ": "PSC",
-    "kod": "40703",
-    "vstup": "40773",
+    "kod": "40711",
+    "vstup": "40731",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -2962,8 +2962,8 @@
   {
     "id": 714,
     "typ": "PSC",
-    "kod": "46005",
-    "vstup": "4605",
+    "kod": "46007",
+    "vstup": "4607",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -2973,8 +2973,8 @@
   {
     "id": 684,
     "typ": "PSC",
-    "kod": "43985",
-    "vstup": "49385",
+    "kod": "43987",
+    "vstup": "49387",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -2984,20 +2984,20 @@
   {
     "id": 512,
     "typ": "PSC",
-    "kod": "27064",
-    "vstup": "271604",
+    "kod": "27065",
+    "vstup": "271605",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vlozeni"
     ],
-    "mezivysledek": "27604"
+    "mezivysledek": "27605"
   },
   {
     "id": 482,
     "typ": "PSC",
-    "kod": "28573",
-    "vstup": "2573",
+    "kod": "28574",
+    "vstup": "2574",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -3019,14 +3019,14 @@
   {
     "id": 677,
     "typ": "PSC",
-    "kod": "56953",
-    "vstup": "557953",
+    "kod": "56956",
+    "vstup": "569469",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "zamena"
     ],
-    "mezivysledek": "567953"
+    "mezivysledek": "569569"
   },
   {
     "id": 420,
@@ -3042,8 +3042,8 @@
   {
     "id": 578,
     "typ": "PSC",
-    "kod": "25901",
-    "vstup": "2901",
+    "kod": "26101",
+    "vstup": "2611",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -3110,14 +3110,14 @@
   {
     "id": 519,
     "typ": "PSC",
-    "kod": "79816",
-    "vstup": "598136",
+    "kod": "79823",
+    "vstup": "598223",
     "chyby": 2,
     "operace": [
       "zamena",
       "vlozeni"
     ],
-    "mezivysledek": "59816"
+    "mezivysledek": "59823"
   },
   {
     "id": 759,
@@ -3146,7 +3146,7 @@
   {
     "id": 718,
     "typ": "PSC",
-    "kod": "46005",
+    "kod": "46007",
     "vstup": "4500",
     "chyby": 2,
     "operace": [
@@ -3240,8 +3240,8 @@
   {
     "id": 563,
     "typ": "PSC",
-    "kod": "41156",
-    "vstup": "41356",
+    "kod": "41162",
+    "vstup": "41362",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -3296,14 +3296,14 @@
   {
     "id": 536,
     "typ": "PSC",
-    "kod": "75366",
-    "vstup": "37566",
+    "kod": "75501",
+    "vstup": "57051",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "prohozeni"
     ],
-    "mezivysledek": "73566"
+    "mezivysledek": "75051"
   },
   {
     "id": 125,
@@ -3320,26 +3320,26 @@
   {
     "id": 584,
     "typ": "PSC",
-    "kod": "25901",
-    "vstup": "529201",
+    "kod": "26101",
+    "vstup": "621801",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vlozeni"
     ],
-    "mezivysledek": "52901"
+    "mezivysledek": "62101"
   },
   {
     "id": 646,
     "typ": "PSC",
-    "kod": "26301",
+    "kod": "26401",
     "vstup": "601",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vynechani"
     ],
-    "mezivysledek": "6301"
+    "mezivysledek": "6401"
   },
   {
     "id": 129,
@@ -3367,14 +3367,14 @@
   {
     "id": 661,
     "typ": "PSC",
-    "kod": "38281",
+    "kod": "38282",
     "vstup": "39828",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vynechani"
     ],
-    "mezivysledek": "398281"
+    "mezivysledek": "398282"
   },
   {
     "id": 123,
@@ -3390,8 +3390,8 @@
   {
     "id": 675,
     "typ": "PSC",
-    "kod": "56953",
-    "vstup": "56903",
+    "kod": "56956",
+    "vstup": "56456",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -3436,14 +3436,14 @@
   {
     "id": 558,
     "typ": "PSC",
-    "kod": "78975",
-    "vstup": "975",
+    "kod": "78985",
+    "vstup": "985",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vynechani"
     ],
-    "mezivysledek": "8975"
+    "mezivysledek": "8985"
   },
   {
     "id": 476,
@@ -3483,26 +3483,26 @@
   {
     "id": 542,
     "typ": "PSC",
-    "kod": "67125",
-    "vstup": "7725",
+    "kod": "67128",
+    "vstup": "7728",
     "chyby": 2,
     "operace": [
       "vynechani",
       "zamena"
     ],
-    "mezivysledek": "6725"
+    "mezivysledek": "6728"
   },
   {
     "id": 566,
     "typ": "PSC",
-    "kod": "41156",
-    "vstup": "41526",
+    "kod": "41162",
+    "vstup": "41620",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vlozeni"
     ],
-    "mezivysledek": "4156"
+    "mezivysledek": "4162"
   },
   {
     "id": 187,
@@ -3589,7 +3589,7 @@
   {
     "id": 503,
     "typ": "PSC",
-    "kod": "29403",
+    "kod": "29404",
     "vstup": "29048",
     "chyby": 2,
     "operace": [
@@ -3613,8 +3613,8 @@
   {
     "id": 529,
     "typ": "PSC",
-    "kod": "75366",
-    "vstup": "753662",
+    "kod": "75501",
+    "vstup": "755031",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -3669,38 +3669,38 @@
   {
     "id": 494,
     "typ": "PSC",
-    "kod": "58263",
-    "vstup": "82063",
+    "kod": "58265",
+    "vstup": "82065",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vlozeni"
     ],
-    "mezivysledek": "8263"
+    "mezivysledek": "8265"
   },
   {
     "id": 704,
     "typ": "PSC",
-    "kod": "56182",
-    "vstup": "5628",
+    "kod": "56185",
+    "vstup": "561578",
     "chyby": 2,
     "operace": [
       "prohozeni",
-      "vynechani"
+      "vlozeni"
     ],
-    "mezivysledek": "56128"
+    "mezivysledek": "56158"
   },
   {
     "id": 709,
     "typ": "PSC",
-    "kod": "38403",
+    "kod": "38404",
     "vstup": "38410",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vynechani"
     ],
-    "mezivysledek": "384103"
+    "mezivysledek": "384104"
   },
   {
     "id": 288,
@@ -3717,8 +3717,8 @@
   {
     "id": 604,
     "typ": "PSC",
-    "kod": "58242",
-    "vstup": "85242",
+    "kod": "58244",
+    "vstup": "85244",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -3740,14 +3740,14 @@
   {
     "id": 695,
     "typ": "PSC",
-    "kod": "73533",
-    "vstup": "75536",
+    "kod": "73541",
+    "vstup": "73943",
     "chyby": 2,
     "operace": [
       "zamena",
       "zamena"
     ],
-    "mezivysledek": "73536"
+    "mezivysledek": "73941"
   },
   {
     "id": 452,
@@ -3774,14 +3774,14 @@
   {
     "id": 663,
     "typ": "PSC",
-    "kod": "38281",
-    "vstup": "32831",
+    "kod": "38282",
+    "vstup": "32832",
     "chyby": 2,
     "operace": [
       "zamena",
       "prohozeni"
     ],
-    "mezivysledek": "38231"
+    "mezivysledek": "38232"
   },
   {
     "id": 138,
@@ -3808,7 +3808,7 @@
   {
     "id": 674,
     "typ": "PSC",
-    "kod": "56953",
+    "kod": "56956",
     "vstup": "5695",
     "chyby": 1,
     "operace": [
@@ -3865,8 +3865,8 @@
   {
     "id": 505,
     "typ": "PSC",
-    "kod": "27064",
-    "vstup": "270664",
+    "kod": "27065",
+    "vstup": "270665",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -3899,14 +3899,14 @@
   {
     "id": 637,
     "typ": "PSC",
-    "kod": "74266",
-    "vstup": "7402656",
+    "kod": "74272",
+    "vstup": "42 72",
     "chyby": 2,
     "operace": [
       "vlozeni",
-      "vlozeni"
+      "vynechani"
     ],
-    "mezivysledek": "742656"
+    "mezivysledek": "742 72"
   },
   {
     "id": 769,
@@ -3945,8 +3945,8 @@
   {
     "id": 651,
     "typ": "PSC",
-    "kod": "27737",
-    "vstup": "27767",
+    "kod": "27738",
+    "vstup": "27768",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -3956,8 +3956,8 @@
   {
     "id": 532,
     "typ": "PSC",
-    "kod": "75366",
-    "vstup": "57366",
+    "kod": "75501",
+    "vstup": "57501",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -3979,14 +3979,14 @@
   {
     "id": 591,
     "typ": "PSC",
-    "kod": "37801",
-    "vstup": "3711",
+    "kod": "37802",
+    "vstup": "3781",
     "chyby": 2,
     "operace": [
       "zamena",
       "vynechani"
     ],
-    "mezivysledek": "37811"
+    "mezivysledek": "37812"
   },
   {
     "id": 806,
@@ -4027,14 +4027,14 @@
   {
     "id": 719,
     "typ": "PSC",
-    "kod": "46005",
-    "vstup": "460078",
+    "kod": "46007",
+    "vstup": "460068",
     "chyby": 2,
     "operace": [
       "zamena",
       "vlozeni"
     ],
-    "mezivysledek": "46007"
+    "mezivysledek": "46006"
   },
   {
     "id": 119,
@@ -4051,8 +4051,8 @@
   {
     "id": 547,
     "typ": "PSC",
-    "kod": "39833",
-    "vstup": "39803",
+    "kod": "39834",
+    "vstup": "39836",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -4141,8 +4141,8 @@
   {
     "id": 570,
     "typ": "PSC",
-    "kod": "50362",
-    "vstup": "5032",
+    "kod": "50364",
+    "vstup": "5034",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -4175,8 +4175,8 @@
   {
     "id": 650,
     "typ": "PSC",
-    "kod": "27737",
-    "vstup": "7737",
+    "kod": "27738",
+    "vstup": "7738",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -4186,14 +4186,14 @@
   {
     "id": 597,
     "typ": "PSC",
-    "kod": "69162",
-    "vstup": "259162",
+    "kod": "69165",
+    "vstup": "259165",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "zamena"
     ],
-    "mezivysledek": "659162"
+    "mezivysledek": "659165"
   },
   {
     "id": 392,
@@ -4245,32 +4245,32 @@
   {
     "id": 711,
     "typ": "PSC",
-    "kod": "38403",
-    "vstup": "59403",
+    "kod": "38404",
+    "vstup": "59404",
     "chyby": 2,
     "operace": [
       "zamena",
       "zamena"
     ],
-    "mezivysledek": "39403"
+    "mezivysledek": "39404"
   },
   {
     "id": 680,
     "typ": "PSC",
-    "kod": "56953",
-    "vstup": "95653",
+    "kod": "56956",
+    "vstup": "95656",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "prohozeni"
     ],
-    "mezivysledek": "59653"
+    "mezivysledek": "59656"
   },
   {
     "id": 506,
     "typ": "PSC",
-    "kod": "27064",
-    "vstup": "2764",
+    "kod": "27065",
+    "vstup": "2765",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -4303,8 +4303,8 @@
   {
     "id": 691,
     "typ": "PSC",
-    "kod": "73533",
-    "vstup": "73833",
+    "kod": "73541",
+    "vstup": "73241",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -4337,26 +4337,26 @@
   {
     "id": 622,
     "typ": "PSC",
-    "kod": "56951",
-    "vstup": "56561",
+    "kod": "56955",
+    "vstup": "5675",
     "chyby": 2,
     "operace": [
       "vynechani",
-      "vlozeni"
+      "zamena"
     ],
-    "mezivysledek": "5651"
+    "mezivysledek": "5655"
   },
   {
     "id": 552,
     "typ": "PSC",
-    "kod": "39833",
-    "vstup": "379383",
+    "kod": "39834",
+    "vstup": "379843",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vlozeni"
     ],
-    "mezivysledek": "39383"
+    "mezivysledek": "39843"
   },
   {
     "id": 259,
@@ -4430,8 +4430,8 @@
   {
     "id": 676,
     "typ": "PSC",
-    "kod": "56953",
-    "vstup": "56935",
+    "kod": "56956",
+    "vstup": "59656",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -4464,8 +4464,8 @@
   {
     "id": 585,
     "typ": "PSC",
-    "kod": "37801",
-    "vstup": "379801",
+    "kod": "37802",
+    "vstup": "379802",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -4553,26 +4553,26 @@
   {
     "id": 551,
     "typ": "PSC",
-    "kod": "39833",
-    "vstup": "9863",
+    "kod": "39834",
+    "vstup": "93837",
     "chyby": 2,
     "operace": [
       "zamena",
-      "vynechani"
+      "prohozeni"
     ],
-    "mezivysledek": "39863"
+    "mezivysledek": "39837"
   },
   {
     "id": 615,
     "typ": "PSC",
-    "kod": "73984",
-    "vstup": "73945",
+    "kod": "73992",
+    "vstup": "37942",
     "chyby": 2,
     "operace": [
       "zamena",
-      "zamena"
+      "prohozeni"
     ],
-    "mezivysledek": "73985"
+    "mezivysledek": "73942"
   },
   {
     "id": 317,
@@ -4589,8 +4589,8 @@
   {
     "id": 537,
     "typ": "PSC",
-    "kod": "67125",
-    "vstup": "667125",
+    "kod": "67128",
+    "vstup": "667128",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -4714,14 +4714,14 @@
   {
     "id": 614,
     "typ": "PSC",
-    "kod": "73984",
-    "vstup": "3798",
+    "kod": "73992",
+    "vstup": "39692",
     "chyby": 2,
     "operace": [
       "vynechani",
-      "prohozeni"
+      "vlozeni"
     ],
-    "mezivysledek": "7398"
+    "mezivysledek": "3992"
   },
   {
     "id": 162,
@@ -4761,8 +4761,8 @@
   {
     "id": 620,
     "typ": "PSC",
-    "kod": "56951",
-    "vstup": "59651",
+    "kod": "56955",
+    "vstup": "59655",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -4806,7 +4806,7 @@
   {
     "id": 598,
     "typ": "PSC",
-    "kod": "69162",
+    "kod": "69165",
     "vstup": "691",
     "chyby": 2,
     "operace": [
@@ -4840,8 +4840,8 @@
   {
     "id": 554,
     "typ": "PSC",
-    "kod": "78975",
-    "vstup": "7975",
+    "kod": "78985",
+    "vstup": "7985",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -4851,14 +4851,14 @@
   {
     "id": 589,
     "typ": "PSC",
-    "kod": "37801",
-    "vstup": "372301",
+    "kod": "37802",
+    "vstup": "372302",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "zamena"
     ],
-    "mezivysledek": "372801"
+    "mezivysledek": "372802"
   },
   {
     "id": 770,
@@ -4886,14 +4886,14 @@
   {
     "id": 573,
     "typ": "PSC",
-    "kod": "50362",
-    "vstup": "807362",
+    "kod": "50364",
+    "vstup": "807364",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "zamena"
     ],
-    "mezivysledek": "507362"
+    "mezivysledek": "507364"
   },
   {
     "id": 278,
@@ -4922,26 +4922,26 @@
   {
     "id": 621,
     "typ": "PSC",
-    "kod": "56951",
-    "vstup": "509451",
+    "kod": "56955",
+    "vstup": "0516955",
     "chyby": 2,
     "operace": [
       "vlozeni",
-      "zamena"
+      "vlozeni"
     ],
-    "mezivysledek": "569451"
+    "mezivysledek": "056955"
   },
   {
     "id": 629,
     "typ": "PSC",
-    "kod": "40703",
-    "vstup": "490730",
+    "kod": "40711",
+    "vstup": "4071617",
     "chyby": 2,
     "operace": [
       "vlozeni",
-      "prohozeni"
+      "vlozeni"
     ],
-    "mezivysledek": "490703"
+    "mezivysledek": "407161"
   },
   {
     "id": 113,
@@ -4981,14 +4981,14 @@
   {
     "id": 696,
     "typ": "PSC",
-    "kod": "73533",
-    "vstup": "3353",
+    "kod": "73541",
+    "vstup": "7531",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vynechani"
     ],
-    "mezivysledek": "73353"
+    "mezivysledek": "75341"
   },
   {
     "id": 756,
@@ -5073,8 +5073,8 @@
   {
     "id": 548,
     "typ": "PSC",
-    "kod": "39833",
-    "vstup": "39383",
+    "kod": "39834",
+    "vstup": "39843",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -5107,14 +5107,14 @@
   {
     "id": 655,
     "typ": "PSC",
-    "kod": "27737",
-    "vstup": "27267",
+    "kod": "27738",
+    "vstup": "27268",
     "chyby": 2,
     "operace": [
       "zamena",
       "zamena"
     ],
-    "mezivysledek": "27767"
+    "mezivysledek": "27768"
   },
   {
     "id": 260,
@@ -5176,19 +5176,19 @@
   {
     "id": 669,
     "typ": "PSC",
-    "kod": "34021",
-    "vstup": "040241",
+    "kod": "34022",
+    "vstup": "040242",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "zamena"
     ],
-    "mezivysledek": "340241"
+    "mezivysledek": "340242"
   },
   {
     "id": 559,
     "typ": "PSC",
-    "kod": "78975",
+    "kod": "78985",
     "vstup": "78966",
     "chyby": 2,
     "operace": [
@@ -5200,14 +5200,14 @@
   {
     "id": 543,
     "typ": "PSC",
-    "kod": "67125",
-    "vstup": "5125",
+    "kod": "67128",
+    "vstup": "5128",
     "chyby": 2,
     "operace": [
       "zamena",
       "vynechani"
     ],
-    "mezivysledek": "57125"
+    "mezivysledek": "57128"
   },
   {
     "id": 335,
@@ -5224,14 +5224,14 @@
   {
     "id": 568,
     "typ": "PSC",
-    "kod": "41156",
-    "vstup": "14165",
+    "kod": "41162",
+    "vstup": "14126",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "prohozeni"
     ],
-    "mezivysledek": "14156"
+    "mezivysledek": "14162"
   },
   {
     "id": 807,
@@ -5329,8 +5329,8 @@
   {
     "id": 666,
     "typ": "PSC",
-    "kod": "34021",
-    "vstup": "3021",
+    "kod": "34022",
+    "vstup": "3022",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -5340,14 +5340,14 @@
   {
     "id": 688,
     "typ": "PSC",
-    "kod": "43985",
-    "vstup": "48395",
+    "kod": "43987",
+    "vstup": "48397",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "prohozeni"
     ],
-    "mezivysledek": "43895"
+    "mezivysledek": "43897"
   },
   {
     "id": 829,
@@ -5422,7 +5422,7 @@
   {
     "id": 507,
     "typ": "PSC",
-    "kod": "27064",
+    "kod": "27065",
     "vstup": "27061",
     "chyby": 1,
     "operace": [
@@ -5468,8 +5468,8 @@
   {
     "id": 612,
     "typ": "PSC",
-    "kod": "73984",
-    "vstup": "79384",
+    "kod": "73992",
+    "vstup": "73929",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -5479,26 +5479,26 @@
   {
     "id": 528,
     "typ": "PSC",
-    "kod": "46303",
-    "vstup": "6033",
+    "kod": "46312",
+    "vstup": "4613",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vynechani"
     ],
-    "mezivysledek": "46033"
+    "mezivysledek": "46132"
   },
   {
     "id": 592,
     "typ": "PSC",
-    "kod": "37801",
-    "vstup": "738061",
+    "kod": "37802",
+    "vstup": "738062",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vlozeni"
     ],
-    "mezivysledek": "73801"
+    "mezivysledek": "73802"
   },
   {
     "id": 174,
@@ -5515,14 +5515,14 @@
   {
     "id": 535,
     "typ": "PSC",
-    "kod": "75366",
-    "vstup": "77362",
+    "kod": "75501",
+    "vstup": "77507",
     "chyby": 2,
     "operace": [
       "zamena",
       "zamena"
     ],
-    "mezivysledek": "77366"
+    "mezivysledek": "77501"
   },
   {
     "id": 424,
@@ -5550,8 +5550,8 @@
   {
     "id": 665,
     "typ": "PSC",
-    "kod": "34021",
-    "vstup": "340 21",
+    "kod": "34022",
+    "vstup": "340 22",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -5757,14 +5757,14 @@
   {
     "id": 631,
     "typ": "PSC",
-    "kod": "40703",
-    "vstup": "60203",
+    "kod": "40711",
+    "vstup": "47718",
     "chyby": 2,
     "operace": [
       "zamena",
       "zamena"
     ],
-    "mezivysledek": "40203"
+    "mezivysledek": "47711"
   },
   {
     "id": 767,
@@ -5781,14 +5781,14 @@
   {
     "id": 560,
     "typ": "PSC",
-    "kod": "78975",
-    "vstup": "87957",
+    "kod": "78985",
+    "vstup": "87958",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "prohozeni"
     ],
-    "mezivysledek": "87975"
+    "mezivysledek": "87985"
   },
   {
     "id": 145,
@@ -5838,20 +5838,20 @@
   {
     "id": 510,
     "typ": "PSC",
-    "kod": "27064",
-    "vstup": "7264",
+    "kod": "27065",
+    "vstup": "7265",
     "chyby": 2,
     "operace": [
       "vynechani",
       "prohozeni"
     ],
-    "mezivysledek": "2764"
+    "mezivysledek": "2765"
   },
   {
     "id": 490,
     "typ": "PSC",
-    "kod": "58263",
-    "vstup": "5263",
+    "kod": "58265",
+    "vstup": "5265",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -5884,8 +5884,8 @@
   {
     "id": 515,
     "typ": "PSC",
-    "kod": "79816",
-    "vstup": "71816",
+    "kod": "79823",
+    "vstup": "71823",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -5939,8 +5939,8 @@
   {
     "id": 692,
     "typ": "PSC",
-    "kod": "73533",
-    "vstup": "73353",
+    "kod": "73541",
+    "vstup": "73514",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -5962,8 +5962,8 @@
   {
     "id": 698,
     "typ": "PSC",
-    "kod": "56182",
-    "vstup": "6182",
+    "kod": "56185",
+    "vstup": "5618",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -5973,8 +5973,8 @@
   {
     "id": 497,
     "typ": "PSC",
-    "kod": "29403",
-    "vstup": "295403",
+    "kod": "29404",
+    "vstup": "295404",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -6043,14 +6043,14 @@
   {
     "id": 679,
     "typ": "PSC",
-    "kod": "56953",
-    "vstup": "5193",
+    "kod": "56956",
+    "vstup": "5953",
     "chyby": 2,
     "operace": [
       "zamena",
       "vynechani"
     ],
-    "mezivysledek": "51953"
+    "mezivysledek": "56953"
   },
   {
     "id": 357,
@@ -6126,8 +6126,8 @@
   {
     "id": 700,
     "typ": "PSC",
-    "kod": "56182",
-    "vstup": "56812",
+    "kod": "56185",
+    "vstup": "51685",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -6181,8 +6181,8 @@
   {
     "id": 571,
     "typ": "PSC",
-    "kod": "50362",
-    "vstup": "52362",
+    "kod": "50364",
+    "vstup": "52364",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -6225,26 +6225,26 @@
   {
     "id": 702,
     "typ": "PSC",
-    "kod": "56182",
-    "vstup": "95682",
+    "kod": "56185",
+    "vstup": "6585",
     "chyby": 2,
     "operace": [
       "vynechani",
-      "vlozeni"
+      "prohozeni"
     ],
-    "mezivysledek": "5682"
+    "mezivysledek": "5685"
   },
   {
     "id": 701,
     "typ": "PSC",
-    "kod": "56182",
-    "vstup": "565128",
+    "kod": "56185",
+    "vstup": "55615",
     "chyby": 2,
     "operace": [
       "vlozeni",
-      "prohozeni"
+      "vynechani"
     ],
-    "mezivysledek": "565182"
+    "mezivysledek": "556185"
   },
   {
     "id": 398,
@@ -6261,14 +6261,14 @@
   {
     "id": 686,
     "typ": "PSC",
-    "kod": "43985",
-    "vstup": "5985",
+    "kod": "43987",
+    "vstup": "5987",
     "chyby": 2,
     "operace": [
       "vynechani",
       "zamena"
     ],
-    "mezivysledek": "3985"
+    "mezivysledek": "3987"
   },
   {
     "id": 309,
@@ -6296,7 +6296,7 @@
   {
     "id": 683,
     "typ": "PSC",
-    "kod": "43985",
+    "kod": "43987",
     "vstup": "43988",
     "chyby": 1,
     "operace": [
@@ -6353,14 +6353,14 @@
   {
     "id": 486,
     "typ": "PSC",
-    "kod": "28573",
-    "vstup": "2883",
+    "kod": "28574",
+    "vstup": "2884",
     "chyby": 2,
     "operace": [
       "vynechani",
       "zamena"
     ],
-    "mezivysledek": "2873"
+    "mezivysledek": "2874"
   },
   {
     "id": 428,
@@ -6388,14 +6388,14 @@
   {
     "id": 509,
     "typ": "PSC",
-    "kod": "27064",
-    "vstup": "20564",
+    "kod": "27065",
+    "vstup": "20565",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vynechani"
     ],
-    "mezivysledek": "270564"
+    "mezivysledek": "270565"
   },
   {
     "id": 434,
@@ -6444,20 +6444,20 @@
   {
     "id": 694,
     "typ": "PSC",
-    "kod": "73533",
-    "vstup": "73653",
+    "kod": "73541",
+    "vstup": "73516",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vlozeni"
     ],
-    "mezivysledek": "7353"
+    "mezivysledek": "7351"
   },
   {
     "id": 628,
     "typ": "PSC",
-    "kod": "40703",
-    "vstup": "40073",
+    "kod": "40711",
+    "vstup": "04711",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -6547,8 +6547,8 @@
   {
     "id": 545,
     "typ": "PSC",
-    "kod": "39833",
-    "vstup": "389833",
+    "kod": "39834",
+    "vstup": "389834",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -6558,8 +6558,8 @@
   {
     "id": 483,
     "typ": "PSC",
-    "kod": "28573",
-    "vstup": "58573",
+    "kod": "28574",
+    "vstup": "58574",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -6569,20 +6569,20 @@
   {
     "id": 533,
     "typ": "PSC",
-    "kod": "75366",
-    "vstup": "7538366",
+    "kod": "75501",
+    "vstup": "7556011",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vlozeni"
     ],
-    "mezivysledek": "753866"
+    "mezivysledek": "755601"
   },
   {
     "id": 713,
     "typ": "PSC",
-    "kod": "46005",
-    "vstup": "468005",
+    "kod": "46007",
+    "vstup": "468007",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -6604,8 +6604,8 @@
   {
     "id": 522,
     "typ": "PSC",
-    "kod": "46303",
-    "vstup": "4303",
+    "kod": "46312",
+    "vstup": "4312",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -6637,14 +6637,14 @@
   {
     "id": 485,
     "typ": "PSC",
-    "kod": "28573",
-    "vstup": "825973",
+    "kod": "28574",
+    "vstup": "825974",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "prohozeni"
     ],
-    "mezivysledek": "285973"
+    "mezivysledek": "285974"
   },
   {
     "id": 124,
@@ -6660,8 +6660,8 @@
   {
     "id": 716,
     "typ": "PSC",
-    "kod": "46005",
-    "vstup": "64005",
+    "kod": "46007",
+    "vstup": "64007",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -6718,8 +6718,8 @@
   {
     "id": 652,
     "typ": "PSC",
-    "kod": "27737",
-    "vstup": "72737",
+    "kod": "27738",
+    "vstup": "72738",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -6729,8 +6729,8 @@
   {
     "id": 561,
     "typ": "PSC",
-    "kod": "41156",
-    "vstup": "411596",
+    "kod": "41162",
+    "vstup": "411682",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -6751,8 +6751,8 @@
   {
     "id": 690,
     "typ": "PSC",
-    "kod": "73533",
-    "vstup": "7333",
+    "kod": "73541",
+    "vstup": "7541",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -6806,14 +6806,14 @@
   {
     "id": 600,
     "typ": "PSC",
-    "kod": "69162",
-    "vstup": "696129",
+    "kod": "69165",
+    "vstup": "696156",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vlozeni"
     ],
-    "mezivysledek": "69612"
+    "mezivysledek": "69615"
   },
   {
     "id": 115,
@@ -6841,20 +6841,20 @@
   {
     "id": 565,
     "typ": "PSC",
-    "kod": "41156",
+    "kod": "41162",
     "vstup": "41216",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vynechani"
     ],
-    "mezivysledek": "412156"
+    "mezivysledek": "412162"
   },
   {
     "id": 636,
     "typ": "PSC",
-    "kod": "74266",
-    "vstup": "74626",
+    "kod": "74272",
+    "vstup": "74722",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -6898,14 +6898,14 @@
   {
     "id": 582,
     "typ": "PSC",
-    "kod": "25901",
-    "vstup": "2900",
+    "kod": "26101",
+    "vstup": "2614",
     "chyby": 2,
     "operace": [
       "vynechani",
       "zamena"
     ],
-    "mezivysledek": "2901"
+    "mezivysledek": "2611"
   },
   {
     "id": 739,
@@ -6921,14 +6921,14 @@
   {
     "id": 607,
     "typ": "PSC",
-    "kod": "58242",
-    "vstup": "682424",
+    "kod": "58244",
+    "vstup": "587414",
     "chyby": 2,
     "operace": [
       "zamena",
       "vlozeni"
     ],
-    "mezivysledek": "68242"
+    "mezivysledek": "58744"
   },
   {
     "id": 221,
@@ -6945,14 +6945,14 @@
   {
     "id": 703,
     "typ": "PSC",
-    "kod": "56182",
-    "vstup": "56163",
+    "kod": "56185",
+    "vstup": "56162",
     "chyby": 2,
     "operace": [
       "zamena",
       "zamena"
     ],
-    "mezivysledek": "56162"
+    "mezivysledek": "56165"
   },
   {
     "id": 98,
@@ -6992,14 +6992,14 @@
   {
     "id": 720,
     "typ": "PSC",
-    "kod": "46005",
-    "vstup": "4650",
+    "kod": "46007",
+    "vstup": "4670",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vynechani"
     ],
-    "mezivysledek": "46050"
+    "mezivysledek": "46070"
   },
   {
     "id": 178,
@@ -7027,14 +7027,14 @@
   {
     "id": 520,
     "typ": "PSC",
-    "kod": "79816",
-    "vstup": "97186",
+    "kod": "79823",
+    "vstup": "97283",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "prohozeni"
     ],
-    "mezivysledek": "79186"
+    "mezivysledek": "79283"
   },
   {
     "id": 411,
@@ -7050,20 +7050,20 @@
   {
     "id": 693,
     "typ": "PSC",
-    "kod": "73533",
-    "vstup": "375233",
+    "kod": "73541",
+    "vstup": "375241",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "prohozeni"
     ],
-    "mezivysledek": "735233"
+    "mezivysledek": "735241"
   },
   {
     "id": 521,
     "typ": "PSC",
-    "kod": "46303",
-    "vstup": "464303",
+    "kod": "46312",
+    "vstup": "464312",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -7073,8 +7073,8 @@
   {
     "id": 553,
     "typ": "PSC",
-    "kod": "78975",
-    "vstup": "789075",
+    "kod": "78985",
+    "vstup": "789085",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -7142,14 +7142,14 @@
   {
     "id": 574,
     "typ": "PSC",
-    "kod": "50362",
-    "vstup": "53462",
+    "kod": "50364",
+    "vstup": "53464",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vlozeni"
     ],
-    "mezivysledek": "5362"
+    "mezivysledek": "5364"
   },
   {
     "id": 727,
@@ -7211,8 +7211,8 @@
   {
     "id": 660,
     "typ": "PSC",
-    "kod": "38281",
-    "vstup": "38218",
+    "kod": "38282",
+    "vstup": "38228",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -7303,8 +7303,8 @@
   {
     "id": 657,
     "typ": "PSC",
-    "kod": "38281",
-    "vstup": "328281",
+    "kod": "38282",
+    "vstup": "328282",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -7360,14 +7360,14 @@
   {
     "id": 525,
     "typ": "PSC",
-    "kod": "46303",
-    "vstup": "4603073",
+    "kod": "46312",
+    "vstup": "4603162",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vlozeni"
     ],
-    "mezivysledek": "463073"
+    "mezivysledek": "463162"
   },
   {
     "id": 797,
@@ -7439,8 +7439,8 @@
   {
     "id": 601,
     "typ": "PSC",
-    "kod": "58242",
-    "vstup": "581242",
+    "kod": "58244",
+    "vstup": "581244",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -7462,14 +7462,14 @@
   {
     "id": 638,
     "typ": "PSC",
-    "kod": "74266",
-    "vstup": "266",
+    "kod": "74272",
+    "vstup": "4727",
     "chyby": 2,
     "operace": [
       "vynechani",
-      "vynechani"
+      "prohozeni"
     ],
-    "mezivysledek": "7266"
+    "mezivysledek": "7427"
   },
   {
     "id": 726,
@@ -7566,14 +7566,14 @@
   {
     "id": 662,
     "typ": "PSC",
-    "kod": "38281",
-    "vstup": "32381",
+    "kod": "38282",
+    "vstup": "32382",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vlozeni"
     ],
-    "mezivysledek": "3281"
+    "mezivysledek": "3282"
   },
   {
     "id": 329,
@@ -7624,8 +7624,8 @@
   {
     "id": 609,
     "typ": "PSC",
-    "kod": "73984",
-    "vstup": "7 3984",
+    "kod": "73992",
+    "vstup": "739952",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -7716,8 +7716,8 @@
   {
     "id": 588,
     "typ": "PSC",
-    "kod": "37801",
-    "vstup": "37081",
+    "kod": "37802",
+    "vstup": "37082",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -7727,8 +7727,8 @@
   {
     "id": 498,
     "typ": "PSC",
-    "kod": "29403",
-    "vstup": "2943",
+    "kod": "29404",
+    "vstup": "2944",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -7738,14 +7738,14 @@
   {
     "id": 639,
     "typ": "PSC",
-    "kod": "74266",
-    "vstup": "47262",
+    "kod": "74272",
+    "vstup": "514272",
     "chyby": 2,
     "operace": [
       "zamena",
-      "prohozeni"
+      "vlozeni"
     ],
-    "mezivysledek": "74262"
+    "mezivysledek": "54272"
   },
   {
     "id": 473,
@@ -7840,8 +7840,8 @@
   {
     "id": 508,
     "typ": "PSC",
-    "kod": "27064",
-    "vstup": "27046",
+    "kod": "27065",
+    "vstup": "27056",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -7887,8 +7887,8 @@
   {
     "id": 546,
     "typ": "PSC",
-    "kod": "39833",
-    "vstup": "9833",
+    "kod": "39834",
+    "vstup": "9834",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -7910,14 +7910,14 @@
   {
     "id": 616,
     "typ": "PSC",
-    "kod": "73984",
-    "vstup": "379584",
+    "kod": "73992",
+    "vstup": "3792",
     "chyby": 2,
     "operace": [
       "prohozeni",
-      "vlozeni"
+      "vynechani"
     ],
-    "mezivysledek": "37984"
+    "mezivysledek": "37992"
   },
   {
     "id": 747,
@@ -7969,20 +7969,20 @@
   {
     "id": 623,
     "typ": "PSC",
-    "kod": "56951",
-    "vstup": "6691",
+    "kod": "56955",
+    "vstup": "89655",
     "chyby": 2,
     "operace": [
       "zamena",
-      "vynechani"
+      "prohozeni"
     ],
-    "mezivysledek": "66951"
+    "mezivysledek": "86955"
   },
   {
     "id": 586,
     "typ": "PSC",
-    "kod": "37801",
-    "vstup": "3801",
+    "kod": "37802",
+    "vstup": "3802",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -8052,20 +8052,20 @@
   {
     "id": 496,
     "typ": "PSC",
-    "kod": "58263",
-    "vstup": "58326",
+    "kod": "58265",
+    "vstup": "58526",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "prohozeni"
     ],
-    "mezivysledek": "58236"
+    "mezivysledek": "58256"
   },
   {
     "id": 699,
     "typ": "PSC",
-    "kod": "56182",
-    "vstup": "56132",
+    "kod": "56185",
+    "vstup": "56189",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -8122,8 +8122,8 @@
   {
     "id": 633,
     "typ": "PSC",
-    "kod": "74266",
-    "vstup": "274266",
+    "kod": "74272",
+    "vstup": "742172",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -8189,14 +8189,14 @@
   {
     "id": 544,
     "typ": "PSC",
-    "kod": "67125",
-    "vstup": "76215",
+    "kod": "67128",
+    "vstup": "76218",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "prohozeni"
     ],
-    "mezivysledek": "76125"
+    "mezivysledek": "76128"
   },
   {
     "id": 131,
@@ -8224,20 +8224,20 @@
   {
     "id": 687,
     "typ": "PSC",
-    "kod": "43985",
-    "vstup": "3905",
+    "kod": "43987",
+    "vstup": "3907",
     "chyby": 2,
     "operace": [
       "zamena",
       "vynechani"
     ],
-    "mezivysledek": "43905"
+    "mezivysledek": "43907"
   },
   {
     "id": 569,
     "typ": "PSC",
-    "kod": "50362",
-    "vstup": "507362",
+    "kod": "50364",
+    "vstup": "507364",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -8339,14 +8339,14 @@
   {
     "id": 653,
     "typ": "PSC",
-    "kod": "27737",
-    "vstup": "78737",
+    "kod": "27738",
+    "vstup": "78738",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vynechani"
     ],
-    "mezivysledek": "278737"
+    "mezivysledek": "278738"
   },
   {
     "id": 477,
@@ -8399,8 +8399,8 @@
   {
     "id": 516,
     "typ": "PSC",
-    "kod": "79816",
-    "vstup": "97816",
+    "kod": "79823",
+    "vstup": "97823",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -8421,14 +8421,14 @@
   {
     "id": 590,
     "typ": "PSC",
-    "kod": "37801",
-    "vstup": "3071",
+    "kod": "37802",
+    "vstup": "3072",
     "chyby": 2,
     "operace": [
       "vynechani",
       "prohozeni"
     ],
-    "mezivysledek": "3701"
+    "mezivysledek": "3702"
   },
   {
     "id": 132,
@@ -8444,8 +8444,8 @@
   {
     "id": 643,
     "typ": "PSC",
-    "kod": "26301",
-    "vstup": "28301",
+    "kod": "26401",
+    "vstup": "26491",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -8479,20 +8479,20 @@
   {
     "id": 557,
     "typ": "PSC",
-    "kod": "78975",
-    "vstup": "7819715",
+    "kod": "78985",
+    "vstup": "7819805",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "vlozeni"
     ],
-    "mezivysledek": "781975"
+    "mezivysledek": "781985"
   },
   {
     "id": 644,
     "typ": "PSC",
-    "kod": "26301",
-    "vstup": "26031",
+    "kod": "26401",
+    "vstup": "26041",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -8619,8 +8619,8 @@
   {
     "id": 577,
     "typ": "PSC",
-    "kod": "25901",
-    "vstup": "253901",
+    "kod": "26101",
+    "vstup": "2610 1",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -8664,14 +8664,14 @@
   {
     "id": 549,
     "typ": "PSC",
-    "kod": "39833",
-    "vstup": "4 9833",
+    "kod": "39834",
+    "vstup": "4 9834",
     "chyby": 2,
     "operace": [
       "vlozeni",
       "zamena"
     ],
-    "mezivysledek": "3 9833"
+    "mezivysledek": "3 9834"
   },
   {
     "id": 414,
@@ -8688,8 +8688,8 @@
   {
     "id": 531,
     "typ": "PSC",
-    "kod": "75366",
-    "vstup": "55366",
+    "kod": "75501",
+    "vstup": "55501",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -8710,14 +8710,14 @@
   {
     "id": 712,
     "typ": "PSC",
-    "kod": "38403",
-    "vstup": "34830",
+    "kod": "38404",
+    "vstup": "34840",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "prohozeni"
     ],
-    "mezivysledek": "38430"
+    "mezivysledek": "38440"
   },
   {
     "id": 295,
@@ -8756,14 +8756,14 @@
   {
     "id": 630,
     "typ": "PSC",
-    "kod": "40703",
-    "vstup": "47034",
+    "kod": "40711",
+    "vstup": "071",
     "chyby": 2,
     "operace": [
       "vynechani",
-      "vlozeni"
+      "vynechani"
     ],
-    "mezivysledek": "4703"
+    "mezivysledek": "0711"
   },
   {
     "id": 435,
@@ -8827,8 +8827,8 @@
   {
     "id": 649,
     "typ": "PSC",
-    "kod": "27737",
-    "vstup": "277537",
+    "kod": "27738",
+    "vstup": "277538",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -8862,8 +8862,8 @@
   {
     "id": 635,
     "typ": "PSC",
-    "kod": "74266",
-    "vstup": "74226",
+    "kod": "74272",
+    "vstup": "74472",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -8920,8 +8920,8 @@
   {
     "id": 708,
     "typ": "PSC",
-    "kod": "38403",
-    "vstup": "83403",
+    "kod": "38404",
+    "vstup": "83404",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -8998,8 +8998,8 @@
   {
     "id": 587,
     "typ": "PSC",
-    "kod": "37801",
-    "vstup": "37811",
+    "kod": "37802",
+    "vstup": "37812",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -9112,8 +9112,8 @@
   {
     "id": 697,
     "typ": "PSC",
-    "kod": "56182",
-    "vstup": "561682",
+    "kod": "56185",
+    "vstup": "561885",
     "chyby": 1,
     "operace": [
       "vlozeni"
@@ -9145,7 +9145,7 @@
   {
     "id": 539,
     "typ": "PSC",
-    "kod": "67125",
+    "kod": "67128",
     "vstup": "67122",
     "chyby": 1,
     "operace": [
@@ -9180,8 +9180,8 @@
   {
     "id": 715,
     "typ": "PSC",
-    "kod": "46005",
-    "vstup": "06005",
+    "kod": "46007",
+    "vstup": "06007",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -9202,8 +9202,8 @@
   {
     "id": 572,
     "typ": "PSC",
-    "kod": "50362",
-    "vstup": "05362",
+    "kod": "50364",
+    "vstup": "05364",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -9271,8 +9271,8 @@
   {
     "id": 618,
     "typ": "PSC",
-    "kod": "56951",
-    "vstup": "5651",
+    "kod": "56955",
+    "vstup": "5655",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -9282,14 +9282,14 @@
   {
     "id": 487,
     "typ": "PSC",
-    "kod": "28573",
-    "vstup": "2773",
+    "kod": "28574",
+    "vstup": "2774",
     "chyby": 2,
     "operace": [
       "zamena",
       "vynechani"
     ],
-    "mezivysledek": "28773"
+    "mezivysledek": "28774"
   },
   {
     "id": 286,
@@ -9317,14 +9317,14 @@
   {
     "id": 678,
     "typ": "PSC",
-    "kod": "56953",
-    "vstup": "58695",
+    "kod": "56956",
+    "vstup": "69567",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vlozeni"
     ],
-    "mezivysledek": "5695"
+    "mezivysledek": "6956"
   },
   {
     "id": 20,
@@ -9340,20 +9340,20 @@
   {
     "id": 613,
     "typ": "PSC",
-    "kod": "73984",
-    "vstup": "07398",
+    "kod": "73992",
+    "vstup": "759972",
     "chyby": 2,
     "operace": [
       "vlozeni",
-      "vynechani"
+      "zamena"
     ],
-    "mezivysledek": "073984"
+    "mezivysledek": "739972"
   },
   {
     "id": 596,
     "typ": "PSC",
-    "kod": "69162",
-    "vstup": "69126",
+    "kod": "69165",
+    "vstup": "69156",
     "chyby": 1,
     "operace": [
       "prohozeni"
@@ -9432,8 +9432,8 @@
   {
     "id": 595,
     "typ": "PSC",
-    "kod": "69162",
-    "vstup": "61162",
+    "kod": "69165",
+    "vstup": "61165",
     "chyby": 1,
     "operace": [
       "zamena"
@@ -9443,14 +9443,14 @@
   {
     "id": 518,
     "typ": "PSC",
-    "kod": "79816",
+    "kod": "79823",
     "vstup": "798",
     "chyby": 2,
     "operace": [
       "vynechani",
       "vynechani"
     ],
-    "mezivysledek": "7986"
+    "mezivysledek": "7983"
   },
   {
     "id": 425,
@@ -9502,8 +9502,8 @@
   {
     "id": 530,
     "typ": "PSC",
-    "kod": "75366",
-    "vstup": "7566",
+    "kod": "75501",
+    "vstup": "7551",
     "chyby": 1,
     "operace": [
       "vynechani"
@@ -9536,7 +9536,7 @@
   {
     "id": 707,
     "typ": "PSC",
-    "kod": "38403",
+    "kod": "38404",
     "vstup": "38408",
     "chyby": 1,
     "operace": [
@@ -9558,13 +9558,13 @@
   {
     "id": 656,
     "typ": "PSC",
-    "kod": "27737",
-    "vstup": "227377",
+    "kod": "27738",
+    "vstup": "227378",
     "chyby": 2,
     "operace": [
       "prohozeni",
       "vlozeni"
     ],
-    "mezivysledek": "27377"
+    "mezivysledek": "27378"
   }
 ]
