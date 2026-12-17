@@ -9,10 +9,10 @@ from pydantic import BaseModel, StrictStr
 TypIdentifikatoru = Literal[
     "ico", "zuj", "nuts3", "lau1", "ruian_kraj", "ruian_okres", "qcode",
     "geonames", "momc", "kod_cobce", "psc", "mesta_obce", "kod_ku",
-    "csu_obec", "ruian_obec", "lau", "csu_kraj", "csu_okres",
+    "csu_obec", "ruian_obec", "lau", "kod_obce", "csu_kraj", "csu_okres",
 ]
 
-TYPY_KODU_OBCE = ("csu_obec", "ruian_obec", "lau")
+TYPY_KODU_OBCE = ("csu_obec", "ruian_obec", "lau", "kod_obce")
 SESTIMISTNE_TYPY = (*TYPY_KODU_OBCE, "zuj", "momc", "kod_ku")
 TYPY_S_KONTROLNI_CISLICI = ("ico", *SESTIMISTNE_TYPY, "kod_cobce", "csu_kraj", "csu_okres")
 FORMAT_KODU_OBCE = (r"5[0-9]{5}", "Kód obce musí mít 6 číslic a začínat číslicí 5.")
@@ -22,6 +22,7 @@ FORMATY: Dict[str, Tuple[str, str]] = {
     "csu_obec": FORMAT_KODU_OBCE,
     "ruian_obec": FORMAT_KODU_OBCE,
     "lau": FORMAT_KODU_OBCE,
+    "kod_obce": FORMAT_KODU_OBCE,
     "csu_kraj": (r"3[0-9]{3}", "Kód kraje ČSÚ musí mít 4 číslice a začínat číslicí 3."),
     "csu_okres": (r"4[0-9]{4}", "Kód okresu ČSÚ musí mít 5 číslic a začínat číslicí 4."),
     "kod_ku": (r"[679][0-9]{5}", "Kód katastrálního území musí mít 6 číslic a začínat číslicí 6, 7 nebo 9."),

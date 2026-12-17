@@ -38,7 +38,7 @@ mimo uvedený formát.
 | Typ | Formát | Tolerovaný zápis |
 | --- | --- | --- |
 | `ico` | 8 číslic včetně úvodních nul. | Zkrácený zápis o 1–7 číslicích nebo nadbytečné úvodní nuly. |
-| `csu_obec`, `ruian_obec`, `lau`, `zuj`, `momc` | 6 číslic, první je `5`. | Nadbytečné úvodní nuly. |
+| `csu_obec`, `ruian_obec`, `lau`, `kod_obce`, `zuj`, `momc` | 6 číslic, první je `5`. | Nadbytečné úvodní nuly. |
 | `kod_ku` | 6 číslic, první je `6`, `7` nebo `9`. | Nadbytečné úvodní nuly. |
 | `kod_cobce` | Kladný kód o 6 číslicích začínající `0`, `1`, `3` nebo `4`, případně o 1–5 číslicích bez úvodních nul. Například `000019` i `19`. | Další zápisy s úvodními nulami, například `019` nebo `0000019`. |
 | `csu_kraj` | 4 číslice, první je `3`. | Nadbytečné úvodní nuly. |
@@ -52,7 +52,7 @@ mimo uvedený formát.
 | `psc` | 5 číslic. Mezi třetí a čtvrtou může být jedna běžná, nezlomitelná nebo úzká nezlomitelná mezera. | Žádný. |
 
 Kontrolní číslice se ověřuje u `ico`, kódů obce (`csu_obec`,
-`ruian_obec`, `lau`), `zuj`, `momc`, `kod_cobce`, `kod_ku`,
+`ruian_obec`, `lau`, `kod_obce`), `zuj`, `momc`, `kod_cobce`, `kod_ku`,
 `csu_kraj` a `csu_okres`. Přesné vyhledávání a převod používají
 stejná pravidla přijatelnosti a normalizace zápisu. Kontrolní číslici
 samostatně ověřuje `/validate`. Postup popisuje podkapitola 3.3.1 bakalářské
