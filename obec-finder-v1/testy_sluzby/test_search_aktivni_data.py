@@ -48,16 +48,16 @@ class SearchAktivniDataTest(unittest.TestCase):
                     );
                     CREATE TABLE {ids} (
                         location_pk INTEGER REFERENCES {uzly}(pk_id),
-                        value TEXT, type TEXT, priority INTEGER
+                        value TEXT, type TEXT
                     );
                     INSERT INTO {uzly} VALUES
                         (1,NULL,'KRAJ',%s,'1'), (2,1,'OKRES',%s,'1.2'), (3,2,'OBEC',%s,'1.2.3');
                     INSERT INTO {ids} VALUES
-                        (3,'00523456','ICO',80), (3,'523456','KOD_OBCE',100),
-                        (3,'523456','ZUJ',90),
-                        (3,'Q123','QCODE',90), (3,'Javorov','NAZEV',100),
-                        (1,'CZ010','NUTS3',80), (2,'CZ0100','LAU1',80),
-                        (1,'3140','CSU_KRAJ',80), (2,'40908','CSU_OKRES',80);
+                        (3,'00523456','ICO'), (3,'523456','KOD_OBCE'),
+                        (3,'523456','ZUJ'),
+                        (3,'Q123','QCODE'), (3,'Javorov','NAZEV'),
+                        (1,'CZ010','NUTS3'), (2,'CZ0100','LAU1'),
+                        (1,'3140','CSU_KRAJ'), (2,'40908','CSU_OKRES');
                 """).format(uzly=sql.Identifier(schema, "geo_locations"), ids=sql.Identifier(schema, "ids")),
                     ("Kraj " + verze, "Okres " + verze, "Obec " + verze))
             nastavit_aktivni_schema(self.c, self.schemata[0])
@@ -135,8 +135,8 @@ class SearchAktivniDataTest(unittest.TestCase):
         self.doplnit_data("""
             INSERT INTO {uzly} VALUES (4,2,'OBEC','Druhá obec','1.2.4');
             INSERT INTO {ids} VALUES
-                (4,'523456','ZUJ',90), (2,'CZ0100','LAU1',80),
-                (3,'12345','PSC',80), (3,'12346','PSC',80);
+                (4,'523456','ZUJ'), (2,'CZ0100','LAU1'),
+                (3,'12345','PSC'), (3,'12346','PSC');
         """)
         for target_type, ocekavane in (
             ("lau1", [("Obec A", "CZ0100"), ("Druhá obec", "CZ0100")]),
@@ -202,10 +202,10 @@ class SearchAktivniDataTest(unittest.TestCase):
                     self.assertEqual(self.hledat(**filtry).status_code, 422)
             self.assertEqual(self.hledat("   ").status_code, 422)
 
-    def test_filtr_typu_pred_fuzzy_limitem(self) -> None:
+    def test_filtr_typu_uzemni_jednotky_pred_fuzzy_limitem(self) -> None:
         self.doplnit_data("""
             INSERT INTO {uzly} VALUES (4,3,'CAST_OBCE','Část','1.2.3.4');
-            INSERT INTO {ids} VALUES (1,'123440','PSC',100), (4,'123450','PSC',50);
+            INSERT INTO {ids} VALUES (1,'123440','PSC'), (4,'123450','PSC');
         """)
         bez_filtru = self.json_200(self.hledat("1234x0", "psc", fuzzy_limit=1, include_parents=False))
         self.assertEqual([r["kod"] for r in bez_filtru["results"]], ["123440"])
@@ -224,8 +224,8 @@ class SearchAktivniDataTest(unittest.TestCase):
                 (5,3,'CAST_OBCE','Jaktař','1.2.3.5'),
                 (6,3,'KATASTRALNI_UZEMI','Sousední katastr','1.2.3.6');
             INSERT INTO {ids} VALUES
-                (3,'74601','PSC',50), (4,'74601','PSC',60),
-                (5,'74601','PSC',60), (6,'600019','KOD_KU',85);
+                (3,'74601','PSC'), (4,'74601','PSC'),
+                (5,'74601','PSC'), (6,'600019','KOD_KU');
         """)
         for dotaz, status in (("74601", "exact_match"), ("746 01", "exact_match"),
                               ("7460x", "fuzzy_match")):
@@ -253,7 +253,7 @@ class SearchAktivniDataTest(unittest.TestCase):
                 (4,3,'CAST_OBCE','Stejný název','1.2.3.4'),
                 (5,2,'OBEC','Druhá obec','1.2.5'),
                 (6,5,'CAST_OBCE','Stejný název','1.2.5.6');
-            INSERT INTO {ids} VALUES (4,'74601','PSC',60), (6,'74601','PSC',60);
+            INSERT INTO {ids} VALUES (4,'74601','PSC'), (6,'74601','PSC');
         """)
         response = self.hledat("74601", "psc")
         data = self.json_200(response)
@@ -268,7 +268,7 @@ class SearchAktivniDataTest(unittest.TestCase):
     def test_presna_shoda_dava_prednost_presnemu_zapisu_a_vaze_upravu_na_typ(self) -> None:
         self.doplnit_data("""
             UPDATE {ids} SET location_pk = 2 WHERE type = 'ZUJ';
-            INSERT INTO {ids} VALUES (1,'00523456','GEONAMES',200);
+            INSERT INTO {ids} VALUES (1,'00523456','GEONAMES');
         """)
         response = self.hledat("00523456", "", fuzzy="false", include_parents="false")
         data = self.json_200(response)
@@ -278,9 +278,9 @@ class SearchAktivniDataTest(unittest.TestCase):
                           ("ZUJ", "523456", "100 %")])
 
     def test_fuzzy_priorita_rozhodne_pred_razenim_kodu_a_limitem(self) -> None:
-        # Oba kódy jsou jednu opravu od 52345x. ZÚJ je lexikograficky první
-        # a má vyšší prioritu v tabulce, ale KOD_OBCE má vyšší prioritu typu.
-        self.doplnit_data("UPDATE {ids} SET value='523455', priority=200 WHERE type='ZUJ'")
+        # U obou kódů stačí jedna oprava. Při řazení podle hodnoty by byl ZÚJ
+        # 523455 první. Priorita typu dává přednost KOD_OBCE 523456.
+        self.doplnit_data("UPDATE {ids} SET value='523455' WHERE type='ZUJ'")
         for limit, ocekavane in (
             (2, [("KOD_OBCE", "523456", "1 oprava"), ("ZUJ", "523455", "1 oprava")]),
             (1, [("KOD_OBCE", "523456", "1 oprava")]),
@@ -295,7 +295,7 @@ class SearchAktivniDataTest(unittest.TestCase):
             INSERT INTO {uzly} VALUES
                 (4,3,'KATASTRALNI_UZEMI','Katastr 1','1.2.3.4'),
                 (5,3,'KATASTRALNI_UZEMI','Katastr 2','1.2.3.5');
-            INSERT INTO {ids} VALUES (4,'600016','KOD_KU',85), (5,'600019','KOD_KU',85);
+            INSERT INTO {ids} VALUES (4,'600016','KOD_KU'), (5,'600019','KOD_KU');
         """)
         data = self.json_200(self.hledat("600016x", "kod_ku", max_edits=2))
         self.assertEqual((data["status"], data["count"]), ("fuzzy_match", 8))

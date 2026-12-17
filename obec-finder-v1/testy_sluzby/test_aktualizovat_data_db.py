@@ -49,21 +49,21 @@ class AktualizaceDoplnkuTest(unittest.TestCase):
                     );
                     CREATE TABLE {ids} (
                         pk SERIAL PRIMARY KEY, location_pk INTEGER REFERENCES {uzly}(pk_id),
-                        type TEXT, value VARCHAR(50), priority INTEGER
+                        type TEXT, value VARCHAR(50)
                     );
                     INSERT INTO {uzly}(pk_id,typ,nazev) VALUES
                         (1,'OBEC','A'), (2,'OBEC','B'), (3,'MESTSKA_CAST','Praha 1'),
                         (4,'CAST_OBCE','Část'), (5,'KRAJ','Kraj'),
                         (6,'KATASTRALNI_UZEMI','Katastr');
                     UPDATE {uzly} SET ltree_path = pk_id::text::public.ltree;
-                    INSERT INTO {ids}(location_pk,type,value,priority) VALUES
-                        (1,'KOD_OBCE','500001',100), (2,'KOD_OBCE','500002',100),
-                        (3,'MOMC','500054',90), (4,'KOD_COBCE','19',85),
-                        (5,'NUTS3','CZ010',80), (6,'KOD_KU','600016',85),
-                        (1,'ICO','00000001',80), (2,'ICO','00000003',80), (3,'ICO','00000002',80),
-                        (1,'QCODE','Q1',90), (1,'GEONAMES','11',70),
-                        (1,'PSC','11000',50), (3,'PSC','11000',60), (4,'PSC','11000',60),
-                        (1,'MESTA_OBCE','1',40), (3,'MESTA_OBCE','1',40);
+                    INSERT INTO {ids}(location_pk,type,value) VALUES
+                        (1,'KOD_OBCE','500001'), (2,'KOD_OBCE','500002'),
+                        (3,'MOMC','500054'), (4,'KOD_COBCE','19'),
+                        (5,'NUTS3','CZ010'), (6,'KOD_KU','600016'),
+                        (1,'ICO','00000001'), (2,'ICO','00000003'), (3,'ICO','00000002'),
+                        (1,'QCODE','Q1'), (1,'GEONAMES','11'),
+                        (1,'PSC','11000'), (3,'PSC','11000'), (4,'PSC','11000'),
+                        (1,'MESTA_OBCE','1'), (3,'MESTA_OBCE','1');
                 """).format(uzly=sql.Identifier(schema, "geo_locations"), ids=sql.Identifier(schema, "ids")))
             self.aktivni, self.jine = self.schemata
             nastavit_aktivni_schema(self.c, self.aktivni)
@@ -179,7 +179,7 @@ class AktualizaceDoplnkuTest(unittest.TestCase):
         with self.conn:
             self.c.execute(sql.SQL("""
                 INSERT INTO {uzly} VALUES (7,'OBEC','C','7');
-                INSERT INTO {ids}(location_pk,type,value,priority) VALUES (7,'KOD_OBCE','500003',100);
+                INSERT INTO {ids}(location_pk,type,value) VALUES (7,'KOD_OBCE','500003');
             """).format(uzly=sql.Identifier(self.aktivni, "geo_locations"),
                         ids=sql.Identifier(self.aktivni, "ids")))
         self.zmenit_vsechny_doplnky()

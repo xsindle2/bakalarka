@@ -9,7 +9,7 @@ docker compose -f testy_sluzby/compose.yml up --build --exit-code-from tests
 ```
 
 Compose spustí samostatný PostgreSQL 15 a počká, až přijímá spojení.
-Potom spustí 68 testů přes `unittest` v kontejneru s Pythonem 3.12.2
+Potom spustí 68 testů přes `unittest` v kontejneru s Pythonem 3.12
 a verzemi závislostí z `testy_sluzby/requirements.txt`.
 Výsledek běhu určuje návratový kód služby `tests`. Databáze je dočasná
 a její obsah po zastavení kontejneru zanikne.
@@ -19,7 +19,7 @@ Zastavené testovací kontejnery lze odstranit příkazem
 
 ## Spuštění v místním Pythonu
 
-Z adresáře `obec-finder-v1` nainstalujte závislosti v prostředí s Pythonem 3.12.2
+Z adresáře `obec-finder-v1` nainstalujte závislosti v prostředí s Pythonem 3.12
 a spusťte `unittest`:
 
 ```sh
