@@ -1,4 +1,4 @@
-# Služba pro mapování identifikátorů obcí
+# Územní identifikátory
 
 Služba vyhledává české územní jednotky podle identifikátorů, převádí jejich
 kódy a ověřuje formát zadávaných hodnot. Podporuje obce, kraje, okresy,
@@ -11,7 +11,7 @@ Potřebujete Docker s podporou Docker Compose. Následující příkazy spusťte
 z adresáře s tímto README.
 
 ```sh
-cd obec-finder-v1
+cd uzemni-identifikatory
 docker compose up --build -d
 docker compose logs -f web
 ```
@@ -22,6 +22,10 @@ v [interaktivní dokumentaci](http://localhost:8000/docs).
 
 Příkaz `docker compose down` služby zastaví a zachová databázový svazek
 `postgres_data`. Při dalším spuštění aplikace použije uložená data.
+
+Pokud už máte databázi z instalace před přejmenováním a spouštěli jste
+Compose s výchozím názvem projektu, používejte u příkazů z této složky
+`docker compose -p obec-finder-v1`. Tím se použije původní databázový svazek.
 
 ## Příklady volání API
 
@@ -49,11 +53,11 @@ curl 'http://localhost:8000/validate?type=ico&value=300535'
 - **`/validate`** kontroluje formát a u vybraných typů i kontrolní číslici
   bez přístupu k databázi. Zkrácené IČO z příkladu má `format_valid: false`,
   `accepted: true` a `valid: true`.
-  [Pravidla validace a význam polí odpovědi](obec-finder-v1/VALIDACE.md).
+  [Pravidla validace a význam polí odpovědi](uzemni-identifikatory/VALIDACE.md).
 
 ## Aktualizace dat
 
-Z adresáře `obec-finder-v1/` zapněte volitelný profil `aktualizace`.
+Z adresáře `uzemni-identifikatory/` zapněte volitelný profil `aktualizace`.
 
 ```sh
 docker compose --profile aktualizace up --build -d
@@ -74,7 +78,7 @@ Dodávaný soubor s PSČ vychází z [exportu adresních míst RÚIAN od ČÚZK]
 
 ## Testy a měření
 
-Automatizované testy spusťte z adresáře `obec-finder-v1/`. Používají
+Automatizované testy spusťte z adresáře `uzemni-identifikatory/`. Používají
 samostatnou dočasnou databázi PostgreSQL.
 
 ```sh
@@ -82,6 +86,6 @@ docker compose -f testy_sluzby/compose.yml up --build --exit-code-from tests
 docker compose -f testy_sluzby/compose.yml down
 ```
 
-Podrobnosti jsou v [návodu k testům](obec-finder-v1/testy_sluzby/README.md).
-[Výsledky a návod k opakování měření pro podkapitolu 4.3](obec-finder-v1/mereni_43/README.md)
+Podrobnosti jsou v [návodu k testům](uzemni-identifikatory/testy_sluzby/README.md).
+[Výsledky a návod k opakování měření pro podkapitolu 4.3](uzemni-identifikatory/mereni_43/README.md)
 jsou ve složce `mereni_43/`.

@@ -62,7 +62,7 @@ for typ_identifikatoru, priorita in PRIORITY_IDENTIFIKATORU.items():
     PARAMETRY_PRIORIT.extend((typ_identifikatoru, priorita))
 
 app = FastAPI(
-    title="Identifikátory územních jednotek ČR",
+    title="Územní identifikátory",
     description="Služba vyhledává české územní jednotky, převádí jejich identifikátory a ověřuje jejich zápis.",
     swagger_ui_parameters={"tryItOutEnabled": True},
 )

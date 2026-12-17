@@ -1,8 +1,8 @@
-# Odevzdávané testy Obec Finderu
+# Odevzdávané testy služby
 
 ## Celá sada přes Docker Compose
 
-Ze složky `obec-finder-v1` spusťte:
+Ze složky `uzemni-identifikatory` spusťte:
 
 ```sh
 docker compose -f testy_sluzby/compose.yml up --build --exit-code-from tests
@@ -19,7 +19,7 @@ Zastavené testovací kontejnery lze odstranit příkazem
 
 ## Spuštění v místním Pythonu
 
-Z adresáře `obec-finder-v1` nainstalujte závislosti v prostředí s Pythonem 3.12
+Z adresáře `uzemni-identifikatory` nainstalujte závislosti v prostředí s Pythonem 3.12
 a spusťte `unittest`:
 
 ```sh

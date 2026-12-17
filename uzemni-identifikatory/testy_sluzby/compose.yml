@@ -1,4 +1,4 @@
-name: obec-finder-testy
+name: uzemni-identifikatory-testy
 
 services:
   db:

@@ -4,13 +4,13 @@
 
 ## Spuštění
 
-Rozbalte přílohu a spusťte příkaz ze složky, která obsahuje `obec-finder-v1/`. Klient potřebuje Python 3.9 nebo novější a běžící Docker. Výstupní adresář musí být nový.
+Rozbalte přílohu a spusťte příkaz ze složky, která obsahuje `uzemni-identifikatory/`. Klient potřebuje Python 3.9 nebo novější a běžící Docker. Výstupní adresář musí být nový.
 
 ```sh
-python3 obec-finder-v1/mereni_43/mereni.py --vystup /tmp/mereni-43-novy-beh
+python3 uzemni-identifikatory/mereni_43/mereni.py --vystup /tmp/mereni-43-novy-beh
 ```
 
-Skript spustí finální službu ze složky `obec-finder-v1/` a trigramovou službu z přiložené složky `mereni_43/trigramy/`. Ta obsahuje zdrojové soubory potřebné ke spuštění historické revize `493f530` nad databází naplněnou finální službou. Obě složky se do kontejnerů připojí jen pro čtení. Skript sestaví společný obraz podle [Dockerfile měření](Dockerfile) s [připnutými závislostmi](requirements-mereni.txt). Existující obraz lze použít přes `--api-obraz NAZEV_OBRAZU`. Výchozí obraz PostgreSQL je `postgres:15` a lze ho změnit přes `--pg-obraz`.
+Skript spustí finální službu ze složky `uzemni-identifikatory/` a trigramovou službu z přiložené složky `mereni_43/trigramy/`. Ta obsahuje zdrojové soubory potřebné ke spuštění historické revize `493f530` nad databází naplněnou finální službou. Obě složky se do kontejnerů připojí jen pro čtení. Skript sestaví společný obraz podle [Dockerfile měření](Dockerfile) s [připnutými závislostmi](requirements-mereni.txt). Existující obraz lze použít přes `--api-obraz NAZEV_OBRAZU`. Výchozí obraz PostgreSQL je `postgres:15` a lze ho změnit přes `--pg-obraz`.
 
 Skript vytvoří vlastní síť, databázový kontejner a webové kontejnery s dynamickými porty na `127.0.0.1`. Finální služba běžným startem naplní prázdnou databázi z dodaných CSV. Potom skript provede `ANALYZE`. Po skončení uklidí vlastní kontejnery, síť a sestavený obraz. Pro nový vzorek lze volit `--seed`.
 
@@ -21,8 +21,8 @@ Uložený běh ze 17. prosince 2026 porovnával revizi `6bc6680` s trigramovou r
 Volba `--vstupy` převezme uložené dotazy a zkontroluje otisky CSV. Po změně zdrojových CSV spusťte nový běh bez této volby. Skript vytvoří a uloží novou sadu dotazů. Příkaz k opakování funguje přímo z rozbalené přílohy bez Gitu.
 
 ```sh
-python3 obec-finder-v1/mereni_43/mereni.py --vystup /tmp/mereni-43-opakovani \
-  --vstupy obec-finder-v1/mereni_43/vysledky \
+python3 uzemni-identifikatory/mereni_43/mereni.py --vystup /tmp/mereni-43-opakovani \
+  --vstupy uzemni-identifikatory/mereni_43/vysledky \
   --pg-obraz postgres:15.17-trixie@sha256:32016c79bea24c14917660106bc23a03341d94b9983aeb41f4130b4f3fbd6dd0
 ```
 
