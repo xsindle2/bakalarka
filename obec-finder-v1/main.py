@@ -63,7 +63,6 @@ for typ_identifikatoru, priorita in PRIORITY_IDENTIFIKATORU.items():
 app = FastAPI()
 
 
-# -------------------------------------------
 @app.on_event("startup")
 def startup_db() -> None:
     for pokus in range(1, 11):
@@ -310,7 +309,7 @@ def search_id(
             )
             status = "fuzzy_match"
 
-        # U obecních kódů vrátím veřejný typ, který klient zvolil.
+        # U obecních kódů se vrací veřejný typ, který klient zvolil.
         if typ_filtru and search_type in TYPY_KODU_OBCE:
             shody = [(pk, kod, typ_filtru, shoda) for pk, kod, _, shoda in shody]
         vysledky = sestavit_vysledky_hledani(cursor, shody, typ_uzlu, include_parents)

@@ -9,7 +9,7 @@ docker compose -f tests_odevzdani/compose.yml up --build --exit-code-from tests
 ```
 
 Compose spustí samostatný PostgreSQL 15 a počká, až přijímá spojení.
-Potom spustí 63 testů přes `unittest` v kontejneru s Pythonem 3.12.2
+Potom spustí 68 testů přes `unittest` v kontejneru s Pythonem 3.12.2
 a verzemi závislostí z `tests_odevzdani/requirements.txt`.
 Výsledek běhu určuje návratový kód služby `tests`. Databáze je dočasná
 a její obsah po zastavení kontejneru zanikne.

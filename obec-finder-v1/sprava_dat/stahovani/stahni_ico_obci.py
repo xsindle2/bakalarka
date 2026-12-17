@@ -23,14 +23,14 @@ URL_EXPORTU = "https://monitor.statnipokladna.gov.cz/api/ciselniky/7/data"
 CILOVY_SOUBOR = Path(__file__).resolve().parents[2] / "tabulky_nove" / "ico_obce.csv"
 
 
-def stahni_ico() -> int:
+def stahni_ico_obci() -> int:
     """Stáhne filtrované obce, sjednotí zápis a uloží CSV."""
     parametry = {
         "date": datetime.now(ZoneInfo("Europe/Prague")).strftime("%Y-%m-%d"),
         "filters": '{"druhuj_id":"4"}',  # 4 = obec
         "page": 1,
         "pageSize": 10000,
-        "sortColumn": "ucjed_id", # řazení nepoužívám, ale server vyžaduje, aby bylo zadáno
+        "sortColumn": "ucjed_id", # řazení se nevyužívá, ale server vyžaduje, aby bylo zadáno
         "sortDir": "asc",
     }
     with requests.get(URL_EXPORTU, params=parametry, timeout=(15, 120)) as odpoved:
@@ -69,7 +69,7 @@ def stahni_ico() -> int:
 
 if __name__ == "__main__":
     try:
-        pocet = stahni_ico()
+        pocet = stahni_ico_obci()
     except Exception as chyba:
         print(f"Stažení IČO obcí z MONITOR JSON selhalo: {chyba}", file=sys.stderr)
         raise SystemExit(1)

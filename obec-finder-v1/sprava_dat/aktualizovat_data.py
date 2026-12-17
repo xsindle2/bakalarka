@@ -24,11 +24,11 @@ from sprava_dat.importy.nahradit_mesta_obce import nahradit_mesta_obce
 from sprava_dat.porovnat_tabulky import porovnat_tabulky
 from sprava_dat.stahovani.stahni_csu import stahni_csu
 from sprava_dat.stahovani.stahni_katastralni_uzemi import stahni_katastralni_uzemi
-from sprava_dat.stahovani.stahni_ico import stahni_ico
+from sprava_dat.stahovani.stahni_ico_obci import stahni_ico_obci
 from sprava_dat.stahovani.stahni_ico_mestske_casti import stahni_ico_mestske_casti
-from sprava_dat.stahovani.stahni_wikidata import stahni_q_kody
+from sprava_dat.stahovani.stahni_wikidata import stahni_wikidata
 from sprava_dat.stahovani.stahni_psc import stahni_psc
-from sprava_dat.stahovani.stahni_mesta_obce import stahni_ids
+from sprava_dat.stahovani.stahni_mesta_obce import stahni_mesta_obce
 
 SLOZKA_PUVODNI = Path(__file__).resolve().parent.parent / "tabulky"
 SLOZKA_NOVE = Path(__file__).resolve().parent.parent / "tabulky_nove"
@@ -71,11 +71,11 @@ def aktualizovat_data() -> Dict[str, object]:
 
     novy_strom = bool(porovnani["zmenene"])
     zdroje = (
-        ("ico_obce.csv", stahni_ico, nahradit_ico_obci),
+        ("ico_obce.csv", stahni_ico_obci, nahradit_ico_obci),
         ("ico_mestske_casti.csv", stahni_ico_mestske_casti, nahradit_ico_mestskych_casti),
-        ("wikidata_obce.csv", stahni_q_kody, nahradit_wikidata_obci),
+        ("wikidata_obce.csv", stahni_wikidata, nahradit_wikidata_obci),
         ("psc_ruian.csv", stahni_psc, nahradit_psc),
-        ("mesta_obce_id.csv", stahni_ids, nahradit_mesta_obce),
+        ("mesta_obce_id.csv", stahni_mesta_obce, nahradit_mesta_obce),
     )
     chyby_zdroju = {}
     for nazev, stahnout, _ in zdroje:
@@ -181,11 +181,11 @@ def main() -> None:
     elif vysledek["uzemni_zaklad"] is not None:
         print(f"Nová datová verze {vysledek['cilove_schema']} byla sestavena a aktivována.")
         if vysledek["stav"] == "castecny":
-            print("Doplňkové údaje jsou částečné. Podrobnosti jsou v repoortech importů a chyby_zdroju.")
+            print("Doplňkové údaje jsou částečné. Podrobnosti jsou v polích importy a chyby_zdroju.")
         if vysledek["pouzite_puvodni_csv"]:
             print("Použita původní CSV: " + ", ".join(vysledek["pouzite_puvodni_csv"]))
     elif vysledek["stav"] == "castecny":
-        print("Aktualizace doplňků je částečná. Podrobnosti jsou v importech a chyby_zdroju.")
+        print("Aktualizace doplňků je částečná. Podrobnosti jsou v polích importy a chyby_zdroju.")
     else:
         print("Změněné doplňkové údaje byly aktualizovány v aktivním schématu.")
 

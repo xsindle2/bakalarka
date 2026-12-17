@@ -36,7 +36,7 @@ def vytvor_slovnik_zuj() -> dict[str, str]:
     return zuj_dict
 
 
-def stahni_ids() -> int:
+def stahni_mesta_obce() -> int:
     """Stáhne vazby, uloží CSV a log nenalezených kódů a vrátí počet vazeb."""
     zacatek = time.monotonic()
     zuj_map = vytvor_slovnik_zuj()
@@ -112,7 +112,7 @@ def stahni_ids() -> int:
 
 if __name__ == "__main__":
     try:
-        stahni_ids()
+        stahni_mesta_obce()
     except Exception as chyba:
         print(f"Stažení ID z mesta.obce.cz selhalo: {chyba}", file=sys.stderr)
         raise SystemExit(1)

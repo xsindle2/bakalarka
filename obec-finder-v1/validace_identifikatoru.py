@@ -32,7 +32,7 @@ FORMATY: Dict[str, Tuple[str, str]] = {
     "ruian_kraj": (r"[1-9][0-9]{0,2}", "Kód kraje v RÚIAN musí být kladné číslo s nejvýše 3 číslicemi po odstranění úvodních nul."),
     "ruian_okres": (r"[1-9][0-9]{0,3}", "Kód okresu v RÚIAN musí být kladné číslo s nejvýše 4 číslicemi po odstranění úvodních nul."),
     "qcode": (r"[Qq][1-9][0-9]*", "QCODE musí obsahovat Q a kladné celé číslo bez úvodních nul."),
-    "geonames": (r"[1-9][0-9]*", "GEONAMES musí být kladné celé číslo bez úvodních nul; přijímají se i nuly na začátku."),
+    "geonames": (r"[1-9][0-9]*", "Identifikátor GeoNames musí být kladné celé číslo."),
     "momc": (r"5[0-9]{5}", "Kód MOMC musí mít 6 číslic a začínat číslicí 5."),
     # Kratší zápis má v šestimístném tvaru na začátku nulu.
     "kod_cobce": (

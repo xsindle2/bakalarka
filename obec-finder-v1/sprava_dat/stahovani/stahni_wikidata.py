@@ -18,7 +18,7 @@ SELECT ?item ?kod_obce ?geonames WHERE {
 """
 
 
-def stahni_q_kody() -> int:
+def stahni_wikidata() -> int:
     """Stáhne výsledky dotazu, sjednotí zápis a uloží CSV."""
     with requests.get(
         URL_EXPORTU,
@@ -63,7 +63,7 @@ def stahni_q_kody() -> int:
 
 if __name__ == "__main__":
     try:
-        pocet = stahni_q_kody()
+        pocet = stahni_wikidata()
     except Exception as chyba:
         print(f"Stažení Wikidat selhalo: {chyba}", file=sys.stderr)
         raise SystemExit(1)

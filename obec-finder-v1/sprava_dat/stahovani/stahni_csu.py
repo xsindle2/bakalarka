@@ -49,7 +49,7 @@ def stahni_tabulku(
 
     reader = csv.DictReader(io.StringIO(obsah.decode("utf-8"), newline=""), strict=True)
     if not set(hlavicka).issubset(reader.fieldnames or []):
-        raise ValueError(f"ČSÚ vrátilo neočekávanou hlavičku tabulky {cilovy_soubor}.")
+        raise ValueError(f"ČSÚ vrátil neočekávanou hlavičku tabulky {cilovy_soubor}.")
 
     radky = []
     sloupce_kodu = ("chodnota1", "chodnota2") if cisvaz else ("chodnota", "kod_ruian")
@@ -58,14 +58,14 @@ def stahni_tabulku(
             raise ValueError(f"Tabulka {cilovy_soubor}, řádek {reader.line_num}: nesprávný počet sloupců.")
         radek = {sloupec: radek[sloupec].strip() for sloupec in hlavicka}
         if not any(radek.values()):
-            raise ValueError(f"Tabulka {cilovy_soubor} obsahuje neplatný řádek.")
+            raise ValueError(f"Tabulka {cilovy_soubor}, řádek {reader.line_num}: prázdný řádek.")
         for sloupec in sloupce_kodu:
             radek[sloupec] = radek[sloupec].lstrip("0")
         radky.append(radek)
     if not radky:
         raise ValueError(f"Tabulka {cilovy_soubor} neobsahuje žádná data.")
 
-    # Atomicka vymena dat stareho a noveho souboru
+    # Atomická výměna dat souboru
     docasna_cesta: Optional[str] = None
     try:
         with tempfile.NamedTemporaryFile(

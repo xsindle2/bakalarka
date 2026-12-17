@@ -33,7 +33,7 @@ def stahni_ico_mestske_casti() -> int:
         if subjekt.get("datumZaniku"):
             continue
         ico = str(subjekt["ico"] if subjekt["ico"] is not None else "").strip()
-        # Pro budoucí párování s názvy městských částí.
+        # Import páruje IČO podle názvu městské části.
         nazev = (subjekt["obchodniJmeno"] or "").strip().removeprefix("Městská část ").strip()
         radky.append([ico, nazev])
 

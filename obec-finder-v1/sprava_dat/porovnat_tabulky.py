@@ -24,8 +24,7 @@ SOUBORY = {
     "psc_ruian.csv": (("psc", "kodobce", "kodmomc", "kodcobce"), ";", "windows-1250"),
     "mesta_obce_id.csv": (("zuj", "id_mesta_obce"), ";", "utf-8"),
 }
-# Stejná pole jako v downloaderech; IČO, NUTS3, LAU1 a Wiki Q-code nuly zachovávají.
-# U ostatních polí dowloadery odstraní úvodní nuly.
+# U níže uvedených sloupců se při porovnání odstraní úvodní nuly.
 KODY_BEZ_UVODNICH_NUL = {
     "CIS0100_CS.csv": ("chodnota", "kod_ruian"),
     "CIS0101_CS.csv": ("chodnota", "kod_ruian"),

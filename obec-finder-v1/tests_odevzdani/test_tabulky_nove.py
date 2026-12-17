@@ -16,7 +16,7 @@ STAHOVANI = KOREN_APLIKACE / "sprava_dat" / "stahovani"
 from sprava_dat import porovnat_tabulky
 
 DOWNLOADERY = (
-    "stahni_csu.py", "stahni_ico.py",
+    "stahni_csu.py", "stahni_ico_obci.py",
 )
 
 
@@ -99,11 +99,11 @@ class TabulkyNoveTest(unittest.TestCase):
         )
 
     def test_chyba_stazeni_zachova_i_predchozi_novy_soubor(self) -> None:
-        modul = self.nacist_downloader("stahni_ico.py")
+        modul = self.nacist_downloader("stahni_ico_obci.py")
         cil = self.nove / "ico_obce.csv"
         cil.write_bytes(b"predchozi_pokus\n")
         with patch("requests.get", return_value=self.odpoved(data={"data": [], "page": {"totalElements": 1}})):
             with self.assertRaises(ValueError):
-                modul.stahni_ico()
+                modul.stahni_ico_obci()
         self.assertEqual(cil.read_bytes(), b"predchozi_pokus\n")
         self.assertEqual([p.name for p in self.nove.iterdir()], ["ico_obce.csv"])

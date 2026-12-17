@@ -16,8 +16,8 @@ from sprava_dat import aktualizovat_data
 from sprava_dat.porovnat_tabulky import SOUBORY
 
 DOWNLOADERY = (
-    "stahni_csu", "stahni_katastralni_uzemi", "stahni_ico", "stahni_ico_mestske_casti",
-    "stahni_q_kody", "stahni_psc", "stahni_ids",
+    "stahni_csu", "stahni_katastralni_uzemi", "stahni_ico_obci", "stahni_ico_mestske_casti",
+    "stahni_wikidata", "stahni_psc", "stahni_mesta_obce",
 )
 
 
@@ -55,5 +55,5 @@ class AktualizaceDatTest(unittest.TestCase):
         (self.nove / "CIS0100_CS.csv").unlink()
         with redirect_stdout(io.StringIO()), self.assertRaisesRegex(ValueError, "Chybějící.*CIS0100"):
             aktualizovat_data.aktualizovat_data()
-        aktualizovat_data.stahni_ico.assert_not_called()
+        aktualizovat_data.stahni_ico_obci.assert_not_called()
         self.pripojit.assert_not_called()

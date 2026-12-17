@@ -135,8 +135,8 @@ class AktualizaceDoplnkuTest(unittest.TestCase):
             stack.enter_context(patch.object(aktualizovat_data, "SLOZKA_NOVE", self.nove))
             hodiny = stack.enter_context(patch.object(aktualizovat_data, "datetime"))
             hodiny.now.return_value.strftime.return_value = self.nove_schema
-            for funkce in ("stahni_csu", "stahni_katastralni_uzemi", "stahni_ico", "stahni_ico_mestske_casti",
-                           "stahni_q_kody", "stahni_psc", "stahni_ids"):
+            for funkce in ("stahni_csu", "stahni_katastralni_uzemi", "stahni_ico_obci", "stahni_ico_mestske_casti",
+                           "stahni_wikidata", "stahni_psc", "stahni_mesta_obce"):
                 chyba = (chyby_stahovani or {}).get(funkce)
                 stack.enter_context(patch.object(aktualizovat_data, funkce, side_effect=chyba))
             stack.enter_context(redirect_stdout(io.StringIO()))
@@ -291,7 +291,7 @@ class AktualizaceDoplnkuTest(unittest.TestCase):
         # Použitelná, ale zastaralá data z dřívějšího pokusu zůstala v nové složce.
         self.csv(soubor, [dict(ico="00000011", kod_obce="500001")])
 
-        report = self.aktualizovat({"stahni_ico": OSError("Zdroj je nedostupný")})
+        report = self.aktualizovat({"stahni_ico_obci": OSError("Zdroj je nedostupný")})
 
         self.assertEqual(report["stav"], "castecny")
         self.assertEqual(report["pouzite_puvodni_csv"], [soubor])
@@ -332,7 +332,7 @@ class AktualizaceDoplnkuTest(unittest.TestCase):
 
         with patch.object(aktualizovat_data, "nastavit_aktivni_schema", side_effect=nastavit_a_selhat):
             with self.assertRaisesRegex(RuntimeError, "Chyba po přepnutí"):
-                self.aktualizovat({"stahni_q_kody": OSError("Zdroj je nedostupný")})
+                self.aktualizovat({"stahni_wikidata": OSError("Zdroj je nedostupný")})
         self.overit_neuspesne_sestaveni(pred, soubory_pred)
 
     def overit_neuspesne_sestaveni(self, pred: dict, soubory_pred: dict) -> None:
