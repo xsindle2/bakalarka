@@ -6,4 +6,4 @@ COPY requirements.txt /tmp/test-requirements.txt
 RUN python -m pip install --no-cache-dir -r /tmp/test-requirements.txt \
     && python -m pip check
 
-CMD ["python", "-B", "-m", "unittest", "discover", "-s", "tests_odevzdani", "-p", "test_*.py", "-v"]
+CMD ["python", "-B", "-m", "unittest", "discover", "-s", "testy_sluzby", "-p", "test_*.py", "-v"]
