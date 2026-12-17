@@ -7,7 +7,7 @@ services:
       - db
     environment:
       DB_HOST: db
-      DB_NAME: zuj-name_db
+      DB_NAME: uzemni_identifikatory
       DB_USER: student
       DB_PASS: heslo123
     volumes:
@@ -22,7 +22,7 @@ services:
       - db
     environment:
       DB_HOST: db
-      DB_NAME: zuj-name_db
+      DB_NAME: uzemni_identifikatory
       DB_USER: student
       DB_PASS: heslo123
     volumes:
@@ -37,7 +37,7 @@ services:
   db:
     image: postgres:15
     environment:
-      POSTGRES_DB: zuj-name_db
+      POSTGRES_DB: uzemni_identifikatory
       POSTGRES_USER: student
       POSTGRES_PASSWORD: heslo123
     volumes:
