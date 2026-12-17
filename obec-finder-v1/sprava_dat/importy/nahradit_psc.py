@@ -12,7 +12,7 @@ from psycopg2 import sql
 from sprava_dat.importy.chyby_importu import ChybaZdrojovychDat
 from databaze import pripojit_databazi
 
-SOUBOR_PSC = Path(__file__).resolve().parents[2] / "tabulky" / "zv_cobce_psc.csv"
+SOUBOR_PSC = Path(__file__).resolve().parents[2] / "tabulky" / "psc_ruian.csv"
 CILOVE_SCHEMA = "data_pracovni"
 
 

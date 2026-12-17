@@ -90,7 +90,7 @@ def startup_db() -> None:
                 importy["ico_mestske_casti.csv"] = nahradit_ico_mestskych_casti(
                     cursor, SLOZKA_TABULEK / "ico_mestske_casti.csv", schema)
                 importy["wikidata_obce.csv"] = nahradit_wikidata_obci(cursor, SLOZKA_TABULEK / "wikidata_obce.csv", schema)
-                importy["zv_cobce_psc.csv"] = nahradit_psc(cursor, SLOZKA_TABULEK / "zv_cobce_psc.csv", schema)
+                importy["psc_ruian.csv"] = nahradit_psc(cursor, SLOZKA_TABULEK / "psc_ruian.csv", schema)
                 importy["mesta_obce_id.csv"] = nahradit_mesta_obce(cursor, SLOZKA_TABULEK / "mesta_obce_id.csv", schema)
                 nastavit_aktivni_schema(cursor, schema)
         print(json.dumps({"uzemni_zaklad": uzemni_zaklad, "importy": importy}, ensure_ascii=False))

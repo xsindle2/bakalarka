@@ -77,7 +77,7 @@ class AktualizaceDoplnkuTest(unittest.TestCase):
             "ico_obce.csv": [dict(ico="00000001", kod_obce="500001")],
             "ico_mestske_casti.csv": [dict(ico="00000002", nazev="Praha 1")],
             "wikidata_obce.csv": [dict(qcode="Q1", kod_obce="500001", geonames="11")],
-            "zv_cobce_psc.csv": [dict(psc="11000", kodobce="500001", kodmomc="500054", kodcobce="19")],
+            "psc_ruian.csv": [dict(psc="11000", kodobce="500001", kodmomc="500054", kodcobce="19")],
             "mesta_obce_id.csv": [dict(zuj="500001", id_mesta_obce="1")],
         }
         for nazev, (sloupce, _, _) in SOUBORY.items():
@@ -109,7 +109,7 @@ class AktualizaceDoplnkuTest(unittest.TestCase):
         self.csv("ico_obce.csv", [dict(ico="00000011", kod_obce="500001")])
         self.csv("ico_mestske_casti.csv", [dict(ico="00000012", nazev="Praha 1")])
         self.csv("wikidata_obce.csv", [dict(qcode="Q2", kod_obce="500001", geonames="12")])
-        self.csv("zv_cobce_psc.csv", [dict(psc="12000", kodobce="500001", kodmomc="500054", kodcobce="19")])
+        self.csv("psc_ruian.csv", [dict(psc="12000", kodobce="500001", kodmomc="500054", kodcobce="19")])
         self.csv("mesta_obce_id.csv", [dict(zuj="500001", id_mesta_obce="2")])
 
     def pripravit_zmenu_csu(self) -> None:

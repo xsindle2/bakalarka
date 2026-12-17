@@ -74,7 +74,7 @@ def aktualizovat_data() -> Dict[str, object]:
         ("ico_obce.csv", stahni_ico, nahradit_ico_obci),
         ("ico_mestske_casti.csv", stahni_ico_mestske_casti, nahradit_ico_mestskych_casti),
         ("wikidata_obce.csv", stahni_q_kody, nahradit_wikidata_obci),
-        ("zv_cobce_psc.csv", stahni_psc, nahradit_psc),
+        ("psc_ruian.csv", stahni_psc, nahradit_psc),
         ("mesta_obce_id.csv", stahni_ids, nahradit_mesta_obce),
     )
     chyby_zdroju = {}

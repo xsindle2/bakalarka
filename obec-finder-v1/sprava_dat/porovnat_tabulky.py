@@ -4,7 +4,7 @@ import csv
 import json
 from pathlib import Path
 import sys
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, Iterable, List, Optional, Tuple
 
 from sprava_dat.nazvy import vycistit_nazev
 
@@ -21,7 +21,7 @@ SOUBORY = {
     "ico_obce.csv": (("ico", "kod_obce"), ";", "utf-8"),
     "ico_mestske_casti.csv": (("ico", "nazev"), ";", "utf-8"),
     "wikidata_obce.csv": (("qcode", "kod_obce", "geonames"), ",", "utf-8"),
-    "zv_cobce_psc.csv": (("psc", "kodobce", "kodmomc", "kodcobce"), ";", "windows-1250"),
+    "psc_ruian.csv": (("psc", "kodobce", "kodmomc", "kodcobce"), ";", "windows-1250"),
     "mesta_obce_id.csv": (("zuj", "id_mesta_obce"), ";", "utf-8"),
 }
 # Stejná pole jako v downloaderech; IČO, NUTS3, LAU1 a Wiki Q-code nuly zachovávají.
@@ -34,7 +34,7 @@ KODY_BEZ_UVODNICH_NUL = {
     "VAZ0042_0043_CS.csv": ("chodnota1", "chodnota2"),
     "ico_obce.csv": ("kod_obce",),
     "wikidata_obce.csv": ("kod_obce", "geonames"),
-    "zv_cobce_psc.csv": ("psc", "kodobce", "kodmomc", "kodcobce"),
+    "psc_ruian.csv": ("psc", "kodobce", "kodmomc", "kodcobce"),
     "mesta_obce_id.csv": ("zuj", "id_mesta_obce"),
 }
 
@@ -54,7 +54,7 @@ def nacist_pouzivane_hodnoty(soubor: Path) -> List[Tuple[str, ...]]:
                 continue
             if soubor.name == "VAZ0043_0101_CS.csv":
                 hodnoty["text1"] = vycistit_nazev(hodnoty["text1"])
-            if soubor.name == "zv_cobce_psc.csv":
+            if soubor.name == "psc_ruian.csv":
                 hodnoty["psc"] = hodnoty["psc"].replace(" ", "")
             if soubor.name == "wikidata_obce.csv" and hodnoty["qcode"].startswith("q"):
                 hodnoty["qcode"] = "Q" + hodnoty["qcode"][1:]
@@ -62,6 +62,16 @@ def nacist_pouzivane_hodnoty(soubor: Path) -> List[Tuple[str, ...]]:
                 hodnoty[pole] = hodnoty[pole].lstrip("0")
             radky.append(tuple(hodnoty[pole] for pole in sloupce))
     return sorted(radky)
+
+
+def vazby_psc(radky: Iterable[Tuple[str, ...]]) -> set[Tuple[str, str, str]]:
+    """Promítne řádky CSV na nezávislé vazby, které ukládá import PSČ."""
+    return {
+        (typ, kod, psc)
+        for psc, obec, momc, cast_obce in radky
+        for typ, kod in (("kodobce", obec), ("kodmomc", momc), ("kodcobce", cast_obce))
+        if kod
+    }
 
 
 def porovnat_tabulky(
@@ -81,7 +91,13 @@ def porovnat_tabulky(
         if not novy.is_file():
             vysledek["chybejici_nove"].append(nazev)
         if puvodni.is_file() and novy.is_file():
-            if nacist_pouzivane_hodnoty(puvodni) == nacist_pouzivane_hodnoty(novy):
+            stare = nacist_pouzivane_hodnoty(puvodni)
+            nove = nacist_pouzivane_hodnoty(novy)
+            if nazev == "psc_ruian.csv":
+                shoda = vazby_psc(stare) == vazby_psc(nove)
+            else:
+                shoda = stare == nove
+            if shoda:
                 vysledek["nezmenene"].append(nazev)
             else:
                 vysledek["zmenene"].append(nazev)
