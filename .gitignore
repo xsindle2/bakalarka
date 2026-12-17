@@ -5,6 +5,7 @@ testy/
 /tabulky_temp
 /obec-finder-v1/tabulky_old/
 /obec-finder-v1/tabulky_nove/*.csv
+/obec-finder-v1/tabulky_nove/psc_ruian.csv.verze
 /obec-finder-v1/tabulky_nove/chybejici_mesta_obce.txt
 /.vscode/settings.json
 /obec-finder-v1/AKTUALIZACE_DAT.md
