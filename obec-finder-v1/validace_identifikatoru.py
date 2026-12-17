@@ -7,9 +7,11 @@ from pydantic import BaseModel, StrictStr
 
 
 TypIdentifikatoru = Literal[
-    "ico", "zuj", "nuts3", "lau1", "ruian_kraj", "ruian_okres", "qcode",
-    "geonames", "momc", "kod_cobce", "psc", "mesta_obce", "kod_ku",
-    "csu_obec", "ruian_obec", "lau", "kod_obce", "csu_kraj", "csu_okres",
+    "nuts3", "csu_kraj", "ruian_kraj",
+    "lau1", "csu_okres", "ruian_okres",
+    "kod_obce", "csu_obec", "ruian_obec", "lau",
+    "momc", "kod_cobce", "kod_ku", "zuj",
+    "ico", "psc", "qcode", "geonames", "mesta_obce",
 ]
 
 TYPY_KODU_OBCE = ("csu_obec", "ruian_obec", "lau", "kod_obce")

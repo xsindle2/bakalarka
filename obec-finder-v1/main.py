@@ -35,7 +35,7 @@ from sprava_dat.importy.nahradit_psc import nahradit_psc
 from sprava_dat.importy.nahradit_mesta_obce import nahradit_mesta_obce
 
 SLOZKA_TABULEK = Path(__file__).resolve().parent / "tabulky"
-VZOR_TYPU_UZEMNI_JEDNOTKY = "^(kraj|okres|obec|mestska_cast|cast_obce|katastralni_uzemi)$"
+TypUzemniJednotky = Literal["kraj", "okres", "obec", "mestska_cast", "cast_obce", "katastralni_uzemi"]
 VELKA_PISMENA_KODU = str.maketrans(ascii_lowercase, ascii_uppercase)
 PRIORITY_IDENTIFIKATORU = {
     "KOD_OBCE": 100,
@@ -64,6 +64,7 @@ for typ_identifikatoru, priorita in PRIORITY_IDENTIFIKATORU.items():
 app = FastAPI(
     title="Identifikátory územních jednotek ČR",
     description="Služba vyhledává české územní jednotky, převádí jejich identifikátory a ověřuje jejich zápis.",
+    swagger_ui_parameters={"tryItOutEnabled": True},
 )
 
 
@@ -305,9 +306,8 @@ def search_id(
     search_type: Optional[TypIdentifikatoru] = Query(
         None, description="Typ hledaného identifikátoru. Bez zadání se zkoušejí všechny podporované typy.",
     ),
-    location_type: Optional[str] = Query(
-        None, regex=VZOR_TYPU_UZEMNI_JEDNOTKY,
-        description="Vrátit pouze jednotky zadaného typu, například okresy.",
+    location_type: Optional[TypUzemniJednotky] = Query(
+        None, description="Vrátit pouze jednotky zadaného typu, například okresy.",
     ),
     fuzzy: bool = Query(True, description="Při nenalezení přesné shody zkusit přibližné hledání."),
     fuzzy_limit: int = Query(
@@ -387,9 +387,8 @@ def convert_id(
     source_type: Annotated[
         Optional[TypIdentifikatoru], Query(description="Typ vstupního identifikátoru, pokud je známý."),
     ] = None,
-    target_unit_type: Optional[str] = Query(
-        None, regex=VZOR_TYPU_UZEMNI_JEDNOTKY,
-        description="Omezit převod na cílovou jednotku zadaného typu.",
+    target_unit_type: Optional[TypUzemniJednotky] = Query(
+        None, description="Omezit převod na cílovou jednotku zadaného typu.",
     ),
 ) -> OdpovedPrevodu:
     """Převede přesně nalezený identifikátor na kód téže jednotky nebo jejího předka.
